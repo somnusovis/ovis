@@ -1,0 +1,73 @@
+{
+  "selected": 29163,
+  "dominant_count": 73,
+  "ancestors_examined": 261,
+  "founder_reached": true,
+  "transitions": [
+    {
+      "id": 1159,
+      "parent": 1033,
+      "generation": 18,
+      "offspring": 5,
+      "code": [
+        "READ",
+        "XOR",
+        "EMIT",
+        "RESERVE",
+        "COPY",
+        "DIVIDE"
+      ],
+      "parent_code": [
+        "READ",
+        "XOR",
+        "EMIT",
+        "RESERVE",
+        "COPY",
+        "DIVIDE",
+        "RESTART"
+      ]
+    },
+    {
+      "id": 272,
+      "parent": 198,
+      "generation": 8,
+      "offspring": 3,
+      "code": [
+        "READ",
+        "XOR",
+        "EMIT",
+        "RESERVE",
+        "COPY",
+        "DIVIDE",
+        "RESTART"
+      ],
+      "parent_code": [
+        "READ",
+        "XOR",
+        "EMIT",
+        "RESERVE",
+        "COPY",
+        "COPY_LOOP",
+        "DIVIDE",
+        "RESTART"
+      ]
+    },
+    {
+      "id": 8,
+      "parent": null,
+      "generation": 0,
+      "offspring": 6,
+      "code": [
+        "READ",
+        "XOR",
+        "EMIT",
+        "RESERVE",
+        "COPY",
+        "COPY_LOOP",
+        "DIVIDE",
+        "RESTART"
+      ],
+      "parent_code": null
+    }
+  ]
+}

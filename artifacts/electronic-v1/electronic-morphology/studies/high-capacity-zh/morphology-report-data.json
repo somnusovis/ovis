@@ -1,0 +1,386 @@
+{
+  "common_tick": 275696,
+  "ticks": [
+    0,
+    34462,
+    68924,
+    103386,
+    137848,
+    172310,
+    206772,
+    241234,
+    275696
+  ],
+  "trajectory": [
+    {
+      "tick": 0,
+      "world": "大型生态A",
+      "forms": 1,
+      "population": 64,
+      "dominant": {
+        "id": "9fba353405",
+        "count": 64,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-环-分-控"
+      }
+    },
+    {
+      "tick": 0,
+      "world": "大型生态B",
+      "forms": 1,
+      "population": 64,
+      "dominant": {
+        "id": "9fba353405",
+        "count": 64,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-环-分-控"
+      }
+    },
+    {
+      "tick": 34462,
+      "world": "大型生态A",
+      "forms": 102,
+      "population": 991,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 508,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 34462,
+      "world": "大型生态B",
+      "forms": 46,
+      "population": 1024,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 847,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 68924,
+      "world": "大型生态A",
+      "forms": 127,
+      "population": 1010,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 489,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 68924,
+      "world": "大型生态B",
+      "forms": 36,
+      "population": 1043,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 847,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 103386,
+      "world": "大型生态A",
+      "forms": 154,
+      "population": 1009,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 473,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 103386,
+      "world": "大型生态B",
+      "forms": 35,
+      "population": 1019,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 818,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 137848,
+      "world": "大型生态A",
+      "forms": 155,
+      "population": 1020,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 468,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 137848,
+      "world": "大型生态B",
+      "forms": 38,
+      "population": 1030,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 811,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 172310,
+      "world": "大型生态A",
+      "forms": 171,
+      "population": 1040,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 470,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 172310,
+      "world": "大型生态B",
+      "forms": 38,
+      "population": 1044,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 843,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 206772,
+      "world": "大型生态A",
+      "forms": 154,
+      "population": 1029,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 461,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 206772,
+      "world": "大型生态B",
+      "forms": 34,
+      "population": 1020,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 810,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 241234,
+      "world": "大型生态A",
+      "forms": 161,
+      "population": 1026,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 425,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 241234,
+      "world": "大型生态B",
+      "forms": 36,
+      "population": 1043,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 833,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 275696,
+      "world": "大型生态A",
+      "forms": 153,
+      "population": 1026,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 400,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 275696,
+      "world": "大型生态B",
+      "forms": 42,
+      "population": 1031,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 777,
+        "genotypes": 2,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    }
+  ],
+  "transitions": {
+    "大型生态A": {
+      "window_start_id": 548411,
+      "changed": 316,
+      "retained": 3,
+      "top": [
+        {
+          "parent": "52941e5de3",
+          "child": "b28b0098a1",
+          "count": 23
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "44dfbd4f82",
+          "count": 16
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "dc143c0d14",
+          "count": 16
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "656785d3f9",
+          "count": 12
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "027ebb3a1f",
+          "count": 11
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "cf40c6a350",
+          "count": 8
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "f4a75b68c4",
+          "count": 8
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "8e093393b8",
+          "count": 8
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "a628ca4b64",
+          "count": 6
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "479a51bb13",
+          "count": 5
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "84cec7ab11",
+          "count": 5
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "7983e198e3",
+          "count": 5
+        }
+      ]
+    },
+    "大型生态B": {
+      "window_start_id": 706927,
+      "changed": 269,
+      "retained": 2,
+      "top": [
+        {
+          "parent": "52941e5de3",
+          "child": "656785d3f9",
+          "count": 18
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "dc143c0d14",
+          "count": 16
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "f4a75b68c4",
+          "count": 13
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "b28b0098a1",
+          "count": 10
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "027ebb3a1f",
+          "count": 10
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "a628ca4b64",
+          "count": 10
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "312352daad",
+          "count": 8
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "cf40c6a350",
+          "count": 6
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "44dfbd4f82",
+          "count": 6
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "fb24ed98bd",
+          "count": 6
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "f7cb461e6c",
+          "count": 6
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "7983e198e3",
+          "count": 5
+        }
+      ]
+    }
+  }
+}

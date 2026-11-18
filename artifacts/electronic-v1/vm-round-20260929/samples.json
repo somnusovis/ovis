@@ -1,0 +1,499 @@
+[
+  {
+    "time": 1790632304.149937,
+    "metrics": {
+      "tick": 97272,
+      "alive": 126,
+      "births": 29045,
+      "deaths": 28919,
+      "mutated_births": 2355,
+      "descendant_births": 29033,
+      "max_generation": 262,
+      "living_generation": 261,
+      "genotypes": 23,
+      "diversity": 2.41412,
+      "memory_used": 1714,
+      "memory_limit": 4096,
+      "cpu_used": 1008,
+      "cpu_limit": 1536,
+      "instructions": 97790184,
+      "services": 9397064,
+      "credits": 4090.728,
+      "credits_issued": 4669002.00000016,
+      "credits_spent": 4665391.275082996,
+      "credits_lost": 0.0,
+      "initial_credits": 480.0,
+      "births_tick": 0,
+      "deaths_tick": 0,
+      "services_tick": 116,
+      "mean_length": 6.87
+    },
+    "runtime": {
+      "pid": 4213,
+      "status": "running",
+      "error": "",
+      "rate": 8.0,
+      "heartbeat": 1790632303.722756,
+      "started_at": 1790609604.3762155,
+      "committed_tick": 97264,
+      "host": {
+        "rss_mb": 26.77,
+        "cpu_percent": 5.0,
+        "disk_mb": 18.04,
+        "free_mb": 62602,
+        "rss_limit_mb": 256,
+        "disk_limit_mb": 512,
+        "platform": "posix",
+        "hostname": "<host-name>",
+        "python": "3.10.12",
+        "sampled_at": 1790632303.7227452
+      },
+      "resumed": true
+    },
+    "evidence": {
+      "size": 2048,
+      "first_tick": 90459,
+      "last_tick": 97272,
+      "changed": 168,
+      "reproducing": 2,
+      "retained": 2,
+      "alive_without_children": 9,
+      "examples": [
+        [
+          27480,
+          27517
+        ],
+        [
+          27199,
+          27261
+        ]
+      ]
+    }
+  },
+  {
+    "time": 1790632314.1651566,
+    "metrics": {
+      "tick": 97352,
+      "alive": 130,
+      "births": 29073,
+      "deaths": 28943,
+      "mutated_births": 2357,
+      "descendant_births": 29061,
+      "max_generation": 262,
+      "living_generation": 262,
+      "genotypes": 24,
+      "diversity": 2.45663,
+      "memory_used": 1776,
+      "memory_limit": 4096,
+      "cpu_used": 1032,
+      "cpu_limit": 1536,
+      "instructions": 97872995,
+      "services": 9405852,
+      "credits": 3998.204,
+      "credits_issued": 4672842.00000016,
+      "credits_spent": 4669323.799086514,
+      "credits_lost": 0.0,
+      "initial_credits": 480.0,
+      "births_tick": 1,
+      "deaths_tick": 0,
+      "services_tick": 117,
+      "mean_length": 6.83
+    },
+    "runtime": {
+      "pid": 4213,
+      "status": "running",
+      "error": "",
+      "rate": 8.0,
+      "heartbeat": 1790632313.744983,
+      "started_at": 1790609604.3762155,
+      "committed_tick": 97344,
+      "host": {
+        "rss_mb": 26.77,
+        "cpu_percent": 4.0,
+        "disk_mb": 18.06,
+        "free_mb": 62602,
+        "rss_limit_mb": 256,
+        "disk_limit_mb": 512,
+        "platform": "posix",
+        "hostname": "<host-name>",
+        "python": "3.10.12",
+        "sampled_at": 1790632313.7449749
+      },
+      "resumed": true
+    },
+    "evidence": {
+      "size": 2048,
+      "first_tick": 90569,
+      "last_tick": 97352,
+      "changed": 167,
+      "reproducing": 2,
+      "retained": 2,
+      "alive_without_children": 11,
+      "examples": [
+        [
+          27480,
+          27517
+        ],
+        [
+          27199,
+          27261
+        ]
+      ]
+    }
+  },
+  {
+    "time": 1790632324.1795363,
+    "metrics": {
+      "tick": 97432,
+      "alive": 131,
+      "births": 29096,
+      "deaths": 28965,
+      "mutated_births": 2359,
+      "descendant_births": 29084,
+      "max_generation": 262,
+      "living_generation": 261,
+      "genotypes": 22,
+      "diversity": 2.32053,
+      "memory_used": 1652,
+      "memory_limit": 4096,
+      "cpu_used": 1032,
+      "cpu_limit": 1536,
+      "instructions": 97957275,
+      "services": 9414728,
+      "credits": 3845.432,
+      "credits_issued": 4676682.00000016,
+      "credits_spent": 4673316.571090099,
+      "credits_lost": 0.0,
+      "initial_credits": 480.0,
+      "births_tick": 2,
+      "deaths_tick": 1,
+      "services_tick": 118,
+      "mean_length": 6.89
+    },
+    "runtime": {
+      "pid": 4213,
+      "status": "running",
+      "error": "",
+      "rate": 8.0,
+      "heartbeat": 1790632323.768217,
+      "started_at": 1790609604.3762155,
+      "committed_tick": 97424,
+      "host": {
+        "rss_mb": 26.77,
+        "cpu_percent": 4.0,
+        "disk_mb": 18.06,
+        "free_mb": 62602,
+        "rss_limit_mb": 256,
+        "disk_limit_mb": 512,
+        "platform": "posix",
+        "hostname": "<host-name>",
+        "python": "3.10.12",
+        "sampled_at": 1790632323.768207
+      },
+      "resumed": true
+    },
+    "evidence": {
+      "size": 2048,
+      "first_tick": 90651,
+      "last_tick": 97432,
+      "changed": 169,
+      "reproducing": 2,
+      "retained": 2,
+      "alive_without_children": 8,
+      "examples": [
+        [
+          27480,
+          27517
+        ],
+        [
+          27199,
+          27261
+        ]
+      ]
+    }
+  },
+  {
+    "time": 1790632334.1972404,
+    "metrics": {
+      "tick": 97512,
+      "alive": 118,
+      "births": 29111,
+      "deaths": 28993,
+      "mutated_births": 2359,
+      "descendant_births": 29099,
+      "max_generation": 262,
+      "living_generation": 261,
+      "genotypes": 22,
+      "diversity": 2.42869,
+      "memory_used": 1634,
+      "memory_limit": 4096,
+      "cpu_used": 944,
+      "cpu_limit": 1536,
+      "instructions": 98037068,
+      "services": 9423141,
+      "credits": 3919.656,
+      "credits_issued": 4680522.000000159,
+      "credits_spent": 4677082.347093536,
+      "credits_lost": 0.0,
+      "initial_credits": 480.0,
+      "births_tick": 0,
+      "deaths_tick": 0,
+      "services_tick": 98,
+      "mean_length": 6.86
+    },
+    "runtime": {
+      "pid": 4213,
+      "status": "running",
+      "error": "",
+      "rate": 8.0,
+      "heartbeat": 1790632333.7908928,
+      "started_at": 1790609604.3762155,
+      "committed_tick": 97504,
+      "host": {
+        "rss_mb": 26.77,
+        "cpu_percent": 5.0,
+        "disk_mb": 18.08,
+        "free_mb": 62602,
+        "rss_limit_mb": 256,
+        "disk_limit_mb": 512,
+        "platform": "posix",
+        "hostname": "<host-name>",
+        "python": "3.10.12",
+        "sampled_at": 1790632333.7908762
+      },
+      "resumed": true
+    },
+    "evidence": {
+      "size": 2048,
+      "first_tick": 90695,
+      "last_tick": 97512,
+      "changed": 168,
+      "reproducing": 2,
+      "retained": 2,
+      "alive_without_children": 8,
+      "examples": [
+        [
+          27480,
+          27517
+        ],
+        [
+          27199,
+          27261
+        ]
+      ]
+    }
+  },
+  {
+    "time": 1790632344.2138965,
+    "metrics": {
+      "tick": 97592,
+      "alive": 123,
+      "births": 29137,
+      "deaths": 29014,
+      "mutated_births": 2361,
+      "descendant_births": 29125,
+      "max_generation": 262,
+      "living_generation": 260,
+      "genotypes": 24,
+      "diversity": 2.50055,
+      "memory_used": 1745,
+      "memory_limit": 4096,
+      "cpu_used": 984,
+      "cpu_limit": 1536,
+      "instructions": 98116990,
+      "services": 9431576,
+      "credits": 3963.916,
+      "credits_issued": 4684362.000000159,
+      "credits_spent": 4680878.087096976,
+      "credits_lost": 0.0,
+      "initial_credits": 480.0,
+      "births_tick": 0,
+      "deaths_tick": 0,
+      "services_tick": 104,
+      "mean_length": 6.89
+    },
+    "runtime": {
+      "pid": 4213,
+      "status": "running",
+      "error": "",
+      "rate": 8.0,
+      "heartbeat": 1790632343.8143067,
+      "started_at": 1790609604.3762155,
+      "committed_tick": 97584,
+      "host": {
+        "rss_mb": 26.77,
+        "cpu_percent": 3.0,
+        "disk_mb": 18.08,
+        "free_mb": 62602,
+        "rss_limit_mb": 256,
+        "disk_limit_mb": 512,
+        "platform": "posix",
+        "hostname": "<host-name>",
+        "python": "3.10.12",
+        "sampled_at": 1790632343.8142984
+      },
+      "resumed": true
+    },
+    "evidence": {
+      "size": 2048,
+      "first_tick": 90793,
+      "last_tick": 97592,
+      "changed": 169,
+      "reproducing": 2,
+      "retained": 2,
+      "alive_without_children": 10,
+      "examples": [
+        [
+          27480,
+          27517
+        ],
+        [
+          27199,
+          27261
+        ]
+      ]
+    }
+  },
+  {
+    "time": 1790632354.217596,
+    "metrics": {
+      "tick": 97672,
+      "alive": 126,
+      "births": 29164,
+      "deaths": 29038,
+      "mutated_births": 2364,
+      "descendant_births": 29152,
+      "max_generation": 262,
+      "living_generation": 260,
+      "genotypes": 26,
+      "diversity": 2.56509,
+      "memory_used": 1733,
+      "memory_limit": 4096,
+      "cpu_used": 1008,
+      "cpu_limit": 1536,
+      "instructions": 98196550,
+      "services": 9440051,
+      "credits": 4029.308,
+      "credits_issued": 4688202.000000159,
+      "credits_spent": 4684652.695100356,
+      "credits_lost": 0.0,
+      "initial_credits": 480.0,
+      "births_tick": 0,
+      "deaths_tick": 0,
+      "services_tick": 111,
+      "mean_length": 6.83
+    },
+    "runtime": {
+      "pid": 4213,
+      "status": "running",
+      "error": "",
+      "rate": 8.0,
+      "heartbeat": 1790632353.8357632,
+      "started_at": 1790609604.3762155,
+      "committed_tick": 97664,
+      "host": {
+        "rss_mb": 26.77,
+        "cpu_percent": 4.0,
+        "disk_mb": 18.08,
+        "free_mb": 62602,
+        "rss_limit_mb": 256,
+        "disk_limit_mb": 512,
+        "platform": "posix",
+        "hostname": "<host-name>",
+        "python": "3.10.12",
+        "sampled_at": 1790632353.8357544
+      },
+      "resumed": true
+    },
+    "evidence": {
+      "size": 2048,
+      "first_tick": 90869,
+      "last_tick": 97672,
+      "changed": 170,
+      "reproducing": 2,
+      "retained": 2,
+      "alive_without_children": 12,
+      "examples": [
+        [
+          27480,
+          27517
+        ],
+        [
+          27199,
+          27261
+        ]
+      ]
+    }
+  },
+  {
+    "time": 1790632364.2324877,
+    "metrics": {
+      "tick": 97752,
+      "alive": 123,
+      "births": 29188,
+      "deaths": 29065,
+      "mutated_births": 2368,
+      "descendant_births": 29176,
+      "max_generation": 262,
+      "living_generation": 260,
+      "genotypes": 24,
+      "diversity": 2.49022,
+      "memory_used": 1566,
+      "memory_limit": 4096,
+      "cpu_used": 976,
+      "cpu_limit": 1536,
+      "instructions": 98276087,
+      "services": 9448509,
+      "credits": 4103.108,
+      "credits_issued": 4692042.000000159,
+      "credits_spent": 4688418.895103766,
+      "credits_lost": 0.0,
+      "initial_credits": 480.0,
+      "births_tick": 1,
+      "deaths_tick": 0,
+      "services_tick": 106,
+      "mean_length": 6.8
+    },
+    "runtime": {
+      "pid": 4213,
+      "status": "running",
+      "error": "",
+      "rate": 8.0,
+      "heartbeat": 1790632363.8590007,
+      "started_at": 1790609604.3762155,
+      "committed_tick": 97744,
+      "host": {
+        "rss_mb": 26.77,
+        "cpu_percent": 4.5,
+        "disk_mb": 18.1,
+        "free_mb": 62602,
+        "rss_limit_mb": 256,
+        "disk_limit_mb": 512,
+        "platform": "posix",
+        "hostname": "<host-name>",
+        "python": "3.10.12",
+        "sampled_at": 1790632363.858991
+      },
+      "resumed": true
+    },
+    "evidence": {
+      "size": 2048,
+      "first_tick": 90942,
+      "last_tick": 97752,
+      "changed": 172,
+      "reproducing": 2,
+      "retained": 2,
+      "alive_without_children": 11,
+      "examples": [
+        [
+          27480,
+          27517
+        ],
+        [
+          27199,
+          27261
+        ]
+      ]
+    }
+  }
+]

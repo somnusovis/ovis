@@ -1,0 +1,8 @@
+{
+  "type": "object",
+  "properties": {
+    "command": {"type": "string"},
+    "timeout_s": {"type": "integer"}
+  },
+  "required": ["command"]
+}

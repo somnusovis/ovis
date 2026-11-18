@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "path": {"type": "string"},
+    "offset": {"type": "integer"},
+    "limit": {"type": "integer"}
+  },
+  "required": ["path"]
+}

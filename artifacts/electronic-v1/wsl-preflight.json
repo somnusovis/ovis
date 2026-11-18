@@ -1,0 +1,19 @@
+{
+  "hostname": "<host-name>",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/usr/bin/python3",
+  "cpus": 24,
+  "ram_gib": 7.62,
+  "available_ram_gib": 6.6,
+  "disk_free_gib": 363.14,
+  "probe_rss_mb": 14.2,
+  "psutil": "5.9.8",
+  "stdin_tty": false,
+  "expected_vm_record": "Ubuntu 22.04.5 / 2 vCPU / 7.7 GiB / Python 3.10.12",
+  "checks": {
+    "python_ge_310": true,
+    "free_ram_ge_512mb": true,
+    "free_disk_ge_2gb": true
+  }
+}

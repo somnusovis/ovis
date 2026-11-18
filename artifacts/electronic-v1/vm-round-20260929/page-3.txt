@@ -1,0 +1,70 @@
+OVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                              
+T 96,920 committed | alive 120/192 | G262 | genotypes 24 | mutated births 2345                                  
+Born 28,936  Ended 28,816  Executed 97,435,548  Verified outputs 9,360,013                                      
+----------------------------------------------------------------------------------------------------------------
+[1] WORLD [2] PROGRAM [3] LINEAGE [4] EVENTS [5] RESOURCES [6] HEREDITY                                         
+----------------------------------------------------------------------------------------------------------------
+SELECTED #28773 ANCESTOR PATH (j/k selects a living program)                                                    
+     ID   Parent    Gen  Children  State   Program type                                                         
+  28773    28721   260         1  alive   ad120857bba0                                                          
+  28721    28618   259         3  alive   ad120857bba0                                                          
+  28618    28614   258         5  ended   ad120857bba0                                                          
+  28614    28562   257         1  ended   ad120857bba0                                                          
+  28562    28333   256         1  ended   ad120857bba0                                                          
+  28333    28216   255         2  ended   ad120857bba0                                                          
+  28216    28024   254         5  ended   ad120857bba0                                                          
+  28024    27997   253         3  ended   ad120857bba0                                                          
+  27997    27860   252         4  ended   ad120857bba0                                                          
+  27860    27784   251         3  ended   ad120857bba0                                                          
+  27784    27742   250         3  ended   ad120857bba0                                                          
+  27742    27727   249         1  ended   ad120857bba0                                                          
+  27727    27578   248         3  ended   ad120857bba0                                                          
+  27578    27515   247         4  ended   ad120857bba0                                                          
+  27515    27265   246         6  ended   ad120857bba0                                                          
+  27265    27258   245        10  ended   ad120857bba0                                                          
+  27258    27076   244         1  ended   ad120857bba0                                                          
+  27076    26905   243         4  ended   ad120857bba0                                                          
+  26905    26821   242         3  ended   ad120857bba0                                                          
+  26821    26726   241         3  ended   ad120857bba0                                                          
+  26726    26702   240         1  ended   ad120857bba0                                                          
+  26702    26698   239         2  ended   ad120857bba0                                                          
+  26698    26469   238         1  ended   ad120857bba0                                                          
+  26469    26436   237        12  ended   ad120857bba0                                                          
+Older ancestors omitted; 24-entry display limit.                                                                
+                                                                                                                
+RECENT LINEAGE  (complete ancestry retained in the database)                                                    
+     ID   Parent    Gen   Born    Ended   Changes  Children  Genotype                                           
+  28936    28784    252  96919   alive      0         0   ad120857bba0                                          
+  28935    28870    255  96917   alive      0         0   ad120857bba0                                          
+  28934    28904    252  96910   alive      0         0   ad120857bba0                                          
+  28933    28929    222  96910   alive      1         0   fc3ef740074e                                          
+  28932    28914    253  96902   alive      0         0   ad120857bba0                                          
+  28931    28785    251  96902   alive      0         0   ad120857bba0                                          
+  28930    28901    256  96881   alive      0         0   ad120857bba0                                          
+  28929    28875    221  96872   alive      0         1   05b1a309134e                                          
+  28928    28921    255  96868   alive      0         0   ad120857bba0                                          
+  28927    28923    257  96864   alive      0         0   ad120857bba0                                          
+  28926    28815    219  96853   alive      0         0   05b1a309134e                                          
+  28925    28864    250  96848   alive      3         0   49ac6ed789a6                                          
+  28924    28901    256  96845   alive      0         0   ad120857bba0                                          
+  28923    28892    256  96841   alive      0         1   ad120857bba0                                          
+  28922    28854    221  96838   alive      0         0   05b1a309134e                                          
+  28921    28845    254  96836   alive      0         1   ad120857bba0                                          
+  28920    28769    246  96832   96892      0         0   ad120857bba0                                          
+  28919    28882    258  96830   96890      0         0   ad120857bba0                                          
+  28918    28837    252  96829   alive      0         0   ad120857bba0                                          
+  28917    28870    255  96827   alive      0         0   ad120857bba0                                          
+  28916    28678    254  96826   alive      1         0   028c4c33f7a0                                          
+  28915    28836    220  96826   alive      0         0   05b1a309134e                                          
+  28914    28804    252  96825   alive      0         1   ad120857bba0                                          
+  28913    28881    249  96820   96863      0         0   ad120857bba0                                          
+  28912    28823    219  96819   alive      0         0   05b1a309134e                                          
+  28911    28807    249  96811   alive      0         0   ad120857bba0                                          
+  28910    28887    260  96808   alive      0         0   ad120857bba0                                          
+  28909    28866    258  96808   alive      0         0   ad120857bba0                                          
+  28908    28594    217  96806   96920      0         0   05b1a309134e                                          
+  28907    28877    219  96803   96917      0         0   05b1a309134e                                          
+  28906    28842    253  96802   96878      0         0   ad120857bba0                                          
+----------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                   

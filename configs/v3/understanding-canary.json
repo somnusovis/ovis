@@ -1,0 +1,118 @@
+{
+  "project": {
+    "version": "electronic-understanding-canary-v1",
+    "scenario": "understanding-canary",
+    "seed": 20261026,
+    "mode": "understanding-canary",
+    "external_llm_enabled": false,
+    "transformer_enabled": false,
+    "backprop_enabled": false
+  },
+  "budget": {
+    "checkpoint_every_world_ticks": 100,
+    "keep_checkpoints": 2,
+    "max_events_in_memory": 10000,
+    "soft_rss_mb": 1024,
+    "hard_rss_mb": 1800
+  },
+  "world": {
+    "x_accuracy": 0.85,
+    "z_correlation": 0.9,
+    "success_prob": 0.9,
+    "success_prob_mismatch": 0.1,
+    "energy_start": 20.0,
+    "energy_floor": 0.0,
+    "gain_delta": 0.45,
+    "loss_delta": -0.35,
+    "probe_cost": -0.15,
+    "reversal_tick": 600,
+    "context_switch_tick": 900,
+    "context_return_tick": 1100,
+    "mechanism_flip_tick": 1200,
+    "train_contexts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test_contexts": [
+      6,
+      7,
+      8
+    ],
+    "observation_schema": 1,
+    "outcome_schema": 1
+  },
+  "brain": {
+    "num_neurons": 256,
+    "connection_probability": 0.08,
+    "microsteps_per_world_tick": 4,
+    "plasticity_mode": "predictive_error",
+    "learning_rate": 0.8,
+    "eligibility_decay": 0.95,
+    "prediction_neurons_per_channel": 3,
+    "prediction_bias": 0.15,
+    "homeostasis_enabled": false,
+    "structured_readout_projection": true,
+    "prediction_adaptation_scale": 0.25,
+    "weight_init_min": 0.2,
+    "weight_init_max": 0.6,
+    "projection_competition": true,
+    "projection_sum": 2.7,
+    "projection_floor": 0.03,
+    "conjunctive_inputs": true,
+    "projection_cap": 0.72,
+    "projection_uniform_reply": 0.05
+  },
+  "runtime": {
+    "predictor_kind": "counting",
+    "temperature": 1.0,
+    "max_experience": 4096,
+    "score_window": 256,
+    "error_gate_scale": 1.5,
+    "energy_comfort": 40.0,
+    "affect": {
+      "enabled": false,
+      "influence_action_selection": false,
+      "influence_plasticity": false
+    },
+    "replay": {
+      "enabled": false,
+      "interval_ticks": 100,
+      "items_per_interval": 2
+    },
+    "utility": {
+      "need": 1.0,
+      "novelty": 0.2,
+      "affect": 0.3,
+      "cost": 1.0
+    },
+    "readout_sharpness": 1.2,
+    "readout_source": "drive",
+    "exploration_epsilon": 0.0
+  },
+  "experiment": {
+    "smoke_seeds": [
+      11,
+      29,
+      47
+    ],
+    "formal_seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "recovery_threshold_ratio": 1.25,
+    "calibration_bins": 5,
+    "ticks": 1500
+  }
+}

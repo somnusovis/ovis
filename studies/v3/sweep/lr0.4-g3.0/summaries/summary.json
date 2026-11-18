@@ -1,0 +1,1 @@
+{"snn":{"flip_tail_success":0.4548944565507021,"generalization_gap":-0.006563854083107852,"net_energy":-13.19985580444336,"regret_mean":0.43166665891806283,"rev_drop_success":0.5240664807828987,"rev_recover_brier":0.7582554707347436,"seeds":3,"train_tail_brier":0.7544227781811464,"train_tail_success":0.5167417282171382,"unseen_brier":0.7478589240980386}}

@@ -1,0 +1,570 @@
+{
+  "common_tick": 356728,
+  "ticks": [
+    0,
+    44591,
+    89182,
+    133773,
+    178364,
+    222955,
+    267546,
+    312137,
+    356728
+  ],
+  "trajectory": [
+    {
+      "tick": 0,
+      "world": "original",
+      "forms": 1,
+      "population": 12,
+      "dominant": {
+        "id": "9fba353405",
+        "count": 12,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-环-分-控"
+      }
+    },
+    {
+      "tick": 0,
+      "world": "seed-7",
+      "forms": 1,
+      "population": 12,
+      "dominant": {
+        "id": "9fba353405",
+        "count": 12,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-环-分-控"
+      }
+    },
+    {
+      "tick": 0,
+      "world": "seed-19",
+      "forms": 1,
+      "population": 12,
+      "dominant": {
+        "id": "9fba353405",
+        "count": 12,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-环-分-控"
+      }
+    },
+    {
+      "tick": 44591,
+      "world": "original",
+      "forms": 20,
+      "population": 124,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 74,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 44591,
+      "world": "seed-7",
+      "forms": 24,
+      "population": 124,
+      "dominant": {
+        "id": "fe3dde25a1",
+        "count": 77,
+        "genotypes": 1,
+        "role": "迁移／异或+加法复制体",
+        "architecture": "感-算-出-算-迁-拷-预-感-分-控"
+      }
+    },
+    {
+      "tick": 44591,
+      "world": "seed-19",
+      "forms": 17,
+      "population": 128,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 85,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 89182,
+      "world": "original",
+      "forms": 24,
+      "population": 124,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 71,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 89182,
+      "world": "seed-7",
+      "forms": 30,
+      "population": 120,
+      "dominant": {
+        "id": "3f4f8add52",
+        "count": 82,
+        "genotypes": 2,
+        "role": "迁移／异或+加法复制体",
+        "architecture": "迁-算-出-算-迁-拷-预-感-分-控"
+      }
+    },
+    {
+      "tick": 89182,
+      "world": "seed-19",
+      "forms": 20,
+      "population": 128,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 77,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 133773,
+      "world": "original",
+      "forms": 22,
+      "population": 121,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 66,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 133773,
+      "world": "seed-7",
+      "forms": 26,
+      "population": 119,
+      "dominant": {
+        "id": "3f4f8add52",
+        "count": 72,
+        "genotypes": 1,
+        "role": "迁移／异或+加法复制体",
+        "architecture": "迁-算-出-算-迁-拷-预-感-分-控"
+      }
+    },
+    {
+      "tick": 133773,
+      "world": "seed-19",
+      "forms": 23,
+      "population": 126,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 74,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 178364,
+      "world": "original",
+      "forms": 23,
+      "population": 128,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 71,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 178364,
+      "world": "seed-7",
+      "forms": 34,
+      "population": 121,
+      "dominant": {
+        "id": "3f4f8add52",
+        "count": 68,
+        "genotypes": 1,
+        "role": "迁移／异或+加法复制体",
+        "architecture": "迁-算-出-算-迁-拷-预-感-分-控"
+      }
+    },
+    {
+      "tick": 178364,
+      "world": "seed-19",
+      "forms": 29,
+      "population": 133,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 70,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 222955,
+      "world": "original",
+      "forms": 14,
+      "population": 126,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 84,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 222955,
+      "world": "seed-7",
+      "forms": 26,
+      "population": 127,
+      "dominant": {
+        "id": "3f4f8add52",
+        "count": 78,
+        "genotypes": 2,
+        "role": "迁移／异或复制体",
+        "architecture": "迁-算-出-算-迁-拷-预-感-分-控"
+      }
+    },
+    {
+      "tick": 222955,
+      "world": "seed-19",
+      "forms": 25,
+      "population": 125,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 65,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 267546,
+      "world": "original",
+      "forms": 16,
+      "population": 121,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 78,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 267546,
+      "world": "seed-7",
+      "forms": 28,
+      "population": 123,
+      "dominant": {
+        "id": "3f4f8add52",
+        "count": 64,
+        "genotypes": 1,
+        "role": "迁移／异或复制体",
+        "architecture": "迁-算-出-算-迁-拷-预-感-分-控"
+      }
+    },
+    {
+      "tick": 267546,
+      "world": "seed-19",
+      "forms": 25,
+      "population": 133,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 74,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 312137,
+      "world": "original",
+      "forms": 22,
+      "population": 130,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 80,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 312137,
+      "world": "seed-7",
+      "forms": 30,
+      "population": 124,
+      "dominant": {
+        "id": "3f4f8add52",
+        "count": 63,
+        "genotypes": 1,
+        "role": "迁移／异或复制体",
+        "architecture": "迁-算-出-算-迁-拷-预-感-分-控"
+      }
+    },
+    {
+      "tick": 312137,
+      "world": "seed-19",
+      "forms": 23,
+      "population": 128,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 73,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 356728,
+      "world": "original",
+      "forms": 24,
+      "population": 130,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 79,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    },
+    {
+      "tick": 356728,
+      "world": "seed-7",
+      "forms": 30,
+      "population": 123,
+      "dominant": {
+        "id": "c6188b4862",
+        "count": 56,
+        "genotypes": 1,
+        "role": "迁移／异或复制体",
+        "architecture": "迁-算-出-算-迁-拷-预-感-分-感"
+      }
+    },
+    {
+      "tick": 356728,
+      "world": "seed-19",
+      "forms": 25,
+      "population": 125,
+      "dominant": {
+        "id": "52941e5de3",
+        "count": 66,
+        "genotypes": 1,
+        "role": "定居／异或复制体",
+        "architecture": "感-算-出-预-拷-分"
+      }
+    }
+  ],
+  "transitions": {
+    "original": {
+      "window_start_id": 136887,
+      "changed": 332,
+      "retained": 4,
+      "top": [
+        {
+          "parent": "52941e5de3",
+          "child": "dc143c0d14",
+          "count": 19
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "b28b0098a1",
+          "count": 18
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "f4a75b68c4",
+          "count": 15
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "44dfbd4f82",
+          "count": 12
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "027ebb3a1f",
+          "count": 11
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "656785d3f9",
+          "count": 11
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "c4be9f6eb2",
+          "count": 8
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "4435563b58",
+          "count": 5
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "3f50864a8e",
+          "count": 5
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "8e093393b8",
+          "count": 5
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "72b156977f",
+          "count": 4
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "f7cb461e6c",
+          "count": 4
+        }
+      ]
+    },
+    "seed-7": {
+      "window_start_id": 74550,
+      "changed": 470,
+      "retained": 5,
+      "top": [
+        {
+          "parent": "3f4f8add52",
+          "child": "e6a12c5fb9",
+          "count": 17
+        },
+        {
+          "parent": "3f4f8add52",
+          "child": "68569a4fbf",
+          "count": 14
+        },
+        {
+          "parent": "3f4f8add52",
+          "child": "a37cc11954",
+          "count": 12
+        },
+        {
+          "parent": "3f4f8add52",
+          "child": "f97adf9958",
+          "count": 12
+        },
+        {
+          "parent": "3f4f8add52",
+          "child": "c247091e50",
+          "count": 12
+        },
+        {
+          "parent": "3f4f8add52",
+          "child": "d2d26bf178",
+          "count": 11
+        },
+        {
+          "parent": "3f4f8add52",
+          "child": "5cf2fd7bee",
+          "count": 11
+        },
+        {
+          "parent": "3f4f8add52",
+          "child": "6ca5906ca0",
+          "count": 9
+        },
+        {
+          "parent": "3f4f8add52",
+          "child": "913334991f",
+          "count": 8
+        },
+        {
+          "parent": "c6188b4862",
+          "child": "a0cfe87fb2",
+          "count": 7
+        },
+        {
+          "parent": "c6188b4862",
+          "child": "d6656a244b",
+          "count": 6
+        },
+        {
+          "parent": "3f4f8add52",
+          "child": "98a537310e",
+          "count": 5
+        }
+      ]
+    },
+    "seed-19": {
+      "window_start_id": 97625,
+      "changed": 293,
+      "retained": 3,
+      "top": [
+        {
+          "parent": "52941e5de3",
+          "child": "b28b0098a1",
+          "count": 18
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "44dfbd4f82",
+          "count": 16
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "dc143c0d14",
+          "count": 16
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "f4a75b68c4",
+          "count": 9
+        },
+        {
+          "parent": "53defa8c67",
+          "child": "c2590ee0f8",
+          "count": 8
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "656785d3f9",
+          "count": 7
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "a628ca4b64",
+          "count": 7
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "cf40c6a350",
+          "count": 6
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "fb24ed98bd",
+          "count": 6
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "1753dac6f3",
+          "count": 6
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "479a51bb13",
+          "count": 5
+        },
+        {
+          "parent": "52941e5de3",
+          "child": "e9a701b610",
+          "count": 5
+        }
+      ]
+    }
+  }
+}

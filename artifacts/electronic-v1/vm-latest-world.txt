@@ -1,0 +1,38 @@
+OVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                              
+T 42,128 committed | alive 125/192 | G111 | genotypes 25 | mutated births 1042                                  
+Born 11,953  Ended 11,828  Executed 42,111,190  Verified outputs 3,899,879                                      
+----------------------------------------------------------------------------------------------------------------
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                              
+----------------------------------------------------------------------------------------------------------------
+EXECUTION PARTITIONS   (logical resource pools, not biological bodies)                                          
+Zone   Programs   Credits available    Demand: XOR / ADD / NAND                                                 
+ 01        31           0.00            50% / 10% / 40%                                                         
+ 02        31           0.00            80% / 10% / 10%                                                         
+ 03        32           0.00            50% / 40% / 10%                                                         
+ 04        31           0.00            50% / 10% / 40%                                                         
+                                                                                                                
+POPULATION  =-#**#%%#=++-=--#*+##*#****=**=*=-=-.=--=****+**%#**####*+*=. -=*%%@%@%%%**==::==-                  
+DIVERSITY   :-:-=---+*#++###**=***=:-=-=-:-. :.:--===-:.:-==--=====--=:-=++=+++==*++#*@@%#****                  
+Sample window: T41336 -> T42128; each series scaled to its own range.                                           
+                                                                                                                
+LIVING PROGRAM TYPES     Count   Generation range    Instructions                                               
+ ad120857bba0             70      G93 -G111     READ XOR EMIT RESERVE COPY DIVIDE                               
+ 75643082259e             22      G103-G110     READ XOR EMIT RESERVE COPY READ COPY NAND DIVIDE RESTART        
+ a2ed1f2cf4de              4      G33 -G98      READ XOR EMIT SWAP COPY DIVIDE                                  
+ 1302c41254c9              4      G44 -G105     READ XOR EMIT EMIT COPY DIVIDE                                  
+ 875689226999              2      G40 -G87      READ XOR EMIT INC COPY READ COPY NAND DIVIDE RESTART            
+ 6ce0c9cd932f              2      G29 -G68      READ XOR EMIT HOP COPY DIVIDE                                   
+ 4715c6e642ed              2      G56 -G86      READ XOR EMIT RESERVE HOP DIVIDE                                
+ 50537bab459b              2      G79 -G80      READ XOR EMIT READ COPY DIVIDE                                  
+                                                                                                                
+The initial replicator is engineered. Mutation and descendants are observed,                                    
+not proof of open-ended evolution or improved adaptation.                                                       
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+----------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                   

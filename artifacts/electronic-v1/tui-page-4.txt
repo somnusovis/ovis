@@ -1,0 +1,38 @@
+OVIS | ELECTRONIC LIFE | PAUSED | ATTACHED VIEWER                                                               
+T 4,680 committed | alive 125/192 | G28 | genotypes 20 | mutated births 150                                     
+Born 1,690  Ended 1,565  Executed 4,529,638  Verified outputs 324,263                                           
+----------------------------------------------------------------------------------------------------------------
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                              
+----------------------------------------------------------------------------------------------------------------
+WORLD EVENTS (latest first; no synthetic activity)                                                              
+ T4680    BIRTH          #1690 <- #1627 G11 changes=0 code=65e68cd435bc                                         
+ T4679    DEATH          #1563 credit exhausted; age=343 offspring=0                                            
+ T4678    BIRTH          #1689 <- #1545 G19 changes=0 code=1b0ed57a9782                                         
+ T4676    DEATH          #1625 credit exhausted; age=163 offspring=0                                            
+ T4674    DEATH          #1539 credit exhausted; age=432 offspring=2                                            
+ T4674    BIRTH          #1688 <- #1513 G18 changes=0 code=65e68cd435bc                                         
+ T4670    DEATH          #1667 credit exhausted; age=53 offspring=0                                             
+ T4667    DEATH          #1331 credit exhausted; age=1078 offspring=3                                           
+ T4663    BIRTH          #1687 <- #1494 G23 changes=0 code=ad120857bba0                                         
+ T4662    BIRTH          #1686 <- #1652 G12 changes=0 code=65e68cd435bc                                         
+ T4661    BIRTH          #1685 <- #1321 G21 changes=0 code=75643082259e                                         
+ T4661    BIRTH          #1684 <- #1627 G11 changes=0 code=65e68cd435bc                                         
+ T4661    BIRTH          #1683 <- #1598 G9 changes=0 code=65e68cd435bc                                          
+ T4658    BIRTH          #1682 <- #1647 G28 changes=0 code=75643082259e                                         
+ T4657    DEATH          #1560 credit exhausted; age=331 offspring=0                                            
+ T4655    BIRTH          #1681 <- #1659 G10 changes=0 code=65e68cd435bc                                         
+ T4655    BIRTH          #1680 <- #1488 G24 changes=0 code=75643082259e                                         
+ T4654    BIRTH          #1679 <- #1614 G9 changes=0 code=65e68cd435bc                                          
+ T4652    DEATH          #1578 credit exhausted; age=272 offspring=0                                            
+ T4650    DEATH          #1531 credit exhausted; age=435 offspring=4                                            
+ T4649    BIRTH          #1678 <- #1650 G25 changes=0 code=75643082259e                                         
+ T4649    BIRTH          #1677 <- #1616 G10 changes=0 code=65e68cd435bc                                         
+ T4648    DEATH          #1623 credit exhausted; age=139 offspring=0                                            
+ T4642    BIRTH          #1676 <- #1658 G10 changes=0 code=65e68cd435bc                                         
+ T4640    BIRTH          #1675 <- #1432 G21 changes=0 code=ad120857bba0                                         
+ T4637    DEATH          #1619 credit exhausted; age=145 offspring=1                                            
+ T4637    DEATH          #1431 credit exhausted; age=756 offspring=2                                            
+ T4636    BIRTH          #1674 <- #1646 G23 changes=0 code=08f6f105b545                                         
+----------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                   

@@ -1,0 +1,12 @@
+[package]
+name = "ovis-runtime"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ovis-core = { path = "../ovis-core" }
+ovis-brain = { path = "../ovis-brain" }
+
+[[example]]
+name = "drive_probe"
+path = "examples/drive_probe.rs"

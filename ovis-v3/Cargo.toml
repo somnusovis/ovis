@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ovis-core",
+    "crates/ovis-brain",
+    "crates/ovis-world",
+    "crates/ovis-runtime",
+    "crates/ovis-store",
+    "crates/ovis-experiment",
+    "crates/ovis-cli",
+]
+
+# Zero external dependencies by design: the build host and the target VM are
+# offline, so the whole runtime is std-only.  Adding any crates.io dependency
+# requires a documented justification and a vendored copy.
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[profile.release]
+debug = false
+lto = false

@@ -1,0 +1,38 @@
+OVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                              
+T 48,224 committed | alive 131/192 | G128 | genotypes 24 | mutated births 1172                                  
+Born 13,740  Ended 13,609  Executed 48,283,806  Verified outputs 4,506,796                                      
+----------------------------------------------------------------------------------------------------------------
+[1] WORLD [2] PROGRAM [3] LINEAGE [4] EVENTS [5] RESOURCES [6] HEREDITY                                         
+----------------------------------------------------------------------------------------------------------------
+OBSERVED HEREDITY (birth records, not a fitness score)                                                          
+Cohort: latest 2048 births (limit 2048), T41241 -> T48224                                                       
+Born with changed code                 152                                                                      
+Changed programs that produced children 6                                                                       
+With an identical-code direct child     6                                                                       
+Still alive, no children yet            8                                                                       
+                                                                                                                
+RETAINED CODE EXAMPLES: changed parent -> identical-code child                                                  
+ #13250 -> #13284                                                                                               
+ #13214 -> #13263                                                                                               
+ #12956 -> #12991                                                                                               
+ #12912 -> #12999                                                                                               
+ #12118 -> #12247                                                                                               
+ #12040 -> #12064                                                                                               
+                                                                                                                
+Counts are parents, not children; descendants may fall outside the cohort.                                      
+Living programs have incomplete lifetimes; zero children is not sterility.                                      
+This shows code inheritance, not improved adaptation or open-ended evolution.                                   
+Seed and execution rules are engineered; the observer does not select survivors.                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+----------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                   

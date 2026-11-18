@@ -1,0 +1,38 @@
+OVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                              
+T 42,128 committed | alive 125/192 | G111 | genotypes 25 | mutated births 1042                                  
+Born 11,953  Ended 11,828  Executed 42,111,190  Verified outputs 3,899,879                                      
+----------------------------------------------------------------------------------------------------------------
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                              
+----------------------------------------------------------------------------------------------------------------
+LOGICAL SUBSTRATE                                                                                               
+ Instructions this tick 1000 / 1536                                                                             
+ Allocated words       1735 / 4096 (includes copy buffers)                                                      
+ Execution credit      4104.152000                                                                              
+ Credit ledger error   -0.001182526 (floating-point accumulation)                                               
+                                                                                                                
+MEASURED HOST (separate from logical accounting)                                                                
+ Process RSS           27.81 / 256 MB                                                                           
+ Process CPU           4.5%                                                                                     
+ Experiment disk       11.06 / 512 MB                                                                           
+ Available disk        62610 MB                                                                                 
+                                                                                                                
+CHECKPOINT / EXECUTION                                                                                          
+ Rate                  8.0 ticks/s (no end time)                                                                
+ Runtime PID           4213                                                                                     
+ Checkpoint SHA256      dbf51be9a5498afabd5b56744cf2db0eec5e94996231268b0ff7f1489290cb02                        
+ Autosave every 8 ticks; unexpected termination loses at most 7 ticks.                                          
+ Resource limit pauses the world; extinction never auto-reseeds.                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+----------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                   

@@ -1,0 +1,145 @@
+[?1049h[?25l[HOVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                             [K
+T 11,320 committed | alive 121/192 | G41 | genotypes 21 | mutated births 312                                   [K
+Born 3,605  Ended 3,484  Executed 11,102,931  Verified outputs 921,258                                         [K
+---------------------------------------------------------------------------------------------------------------[K
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                             [K
+---------------------------------------------------------------------------------------------------------------[K
+EXECUTION PARTITIONS   (logical resource pools, not biological bodies)                                         [K
+Zone   Programs   Credits available    Demand: XOR / ADD / NAND                                                [K
+ 01        25           0.00            80% / 10% / 10%                                                        [K
+ 02        31           0.00            50% / 40% / 10%                                                        [K
+ 03        33           0.00            50% / 10% / 40%                                                        [K
+ 04        32           0.00            80% / 10% / 10%                                                        [K
+                                                                                                               [K
+POPULATION   .:::=*##%##+=+-=+==####%%#*#%#*:-=##***#+=*=*-*++**%#*%%@%#*+==**####+++=+===#**                  [K
+DIVERSITY   ::..:::.    ..:-==++++++##*%+=**#*#++*+**#%%#@%@@#####*++++++====-====+=+****+***                  [K
+Sample window: T10528 -> T11320; each series scaled to its own range.                                          [K
+                                                                                                               [K
+LIVING PROGRAM TYPES     Count   Generation range    Instructions                                              [K
+ 65e68cd435bc             43      G18 -G38      READ XOR EMIT RESERVE COPY DIVIDE RESTART                      [K
+ ad120857bba0             26      G33 -G41      READ XOR EMIT RESERVE COPY DIVIDE                              [K
+ 75643082259e             17      G34 -G38      READ XOR EMIT RESERVE COPY READ COPY NAND DIVIDE RESTART       [K
+ a65779c85bb1              7      G9  -G24      READ XOR EMIT RESERVE DIVIDE RESTART                           [K
+ 1056601335fa              5      G5  -G27      READ XOR EMIT RESERVE COPY RESTART                             [K
+ 93aeeb27f44c              4      G38 -G40      READ XOR EMIT RESERVE COPY READ COPY EMIT DIVIDE RESTART       [K
+ fc30a68220f5              3      G7  -G15      READ XOR EMIT COPY DIVIDE RESTART                              [K
+ c2db3d0ce9ff              2      G7  -G7       READ XOR EMIT RESERVE COPY COPY_LOOP RESTART                   [K
+                                                                                                               [K
+The initial replicator is engineered. Mutation and descendants are observed,                                   [K
+not proof of open-ended evolution or improved adaptation.                                                      [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+---------------------------------------------------------------------------------------------------------------[K
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                          [K
+q: detach (world continues) | Engineered seed; evolution remains under study.                                  [J[HOVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                             [K
+T 11,320 committed | alive 121/192 | G41 | genotypes 21 | mutated births 312                                   [K
+Born 3,605  Ended 3,484  Executed 11,102,931  Verified outputs 921,258                                         [K
+---------------------------------------------------------------------------------------------------------------[K
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                             [K
+---------------------------------------------------------------------------------------------------------------[K
+PROGRAM #43   parent=29   G2   zone=4                                                                          [K
+Credit 99.328   age 11300 ticks   offspring 0   verified 7364                                                  [K
+IP=2  A=46 B=74 R=100  last=XOR  request=XOR                                                                   [K
+Copy head 8/8  reserved=10  buffer=[1, 2, 5, 6, 7, 8, 1, 10]                                                   [K
+                                                                                                               [K
+ > = next instruction; * = differs from parent's same address                                                  [K
+ ADDR  OPCODE       PARENT                                                                                     [K
+   00  READ           READ                                                                                     [K
+   01  XOR            XOR                                                                                      [K
+ > 02  EMIT           EMIT                                                                                     [K
+   03  RESERVE        RESERVE                                                                                  [K
+   04  COPY           COPY                                                                                     [K
+   05  COPY_LOOP      COPY_LOOP                                                                                [K
+   06  READ         * DIVIDE                                                                                   [K
+   07  RESTART        RESTART                                                                                  [K
+Parent #29: 8 instructions -> 8; parent offspring 1                                                            [K
+                                                                                                               [K
+j/k: select previous/next living program. Initial program is not a learned brain.                              [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+---------------------------------------------------------------------------------------------------------------[K
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                          [K
+q: detach (world continues) | Engineered seed; evolution remains under study.                                  [J[HOVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                             [K
+T 11,320 committed | alive 121/192 | G41 | genotypes 21 | mutated births 312                                   [K
+Born 3,605  Ended 3,484  Executed 11,102,931  Verified outputs 921,258                                         [K
+---------------------------------------------------------------------------------------------------------------[K
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                             [K
+---------------------------------------------------------------------------------------------------------------[K
+LOGICAL SUBSTRATE                                                                                              [K
+ Instructions this tick 968 / 1536                                                                             [K
+ Allocated words       1837 / 4096 (includes copy buffers)                                                     [K
+ Execution credit      4276.916000                                                                             [K
+ Credit ledger error   0.000089850 (floating-point accumulation)                                               [K
+                                                                                                               [K
+MEASURED HOST (separate from logical accounting)                                                               [K
+ Process RSS           23.0 / 256 MB                                                                           [K
+ Process CPU           3.5%                                                                                    [K
+ Experiment disk       6.45 / 512 MB                                                                           [K
+ Available disk        62619 MB                                                                                [K
+                                                                                                               [K
+CHECKPOINT / EXECUTION                                                                                         [K
+ Rate                  8.0 ticks/s (no end time)                                                               [K
+ Runtime PID           4134                                                                                    [K
+ Checkpoint SHA256      7e171ecdd00ab821d5d3e1cec68af70e0564c337a7c8c165c1111b3cce4b3436                       [K
+ Autosave every 8 ticks; unexpected termination loses at most 7 ticks.                                         [K
+ Resource limit pauses the world; extinction never auto-reseeds.                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+---------------------------------------------------------------------------------------------------------------[K
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                          [K
+q: detach (world continues) | Engineered seed; evolution remains under study.                                  [J[HOVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                             [K
+T 11,320 committed | alive 121/192 | G41 | genotypes 21 | mutated births 312                                   [K
+Born 3,605  Ended 3,484  Executed 11,102,931  Verified outputs 921,258                                         [K
+---------------------------------------------------------------------------------------------------------------[K
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                             [K
+---------------------------------------------------------------------------------------------------------------[K
+LOGICAL SUBSTRATE                                                                                              [K
+ Instructions this tick 968 / 1536                                                                             [K
+ Allocated words       1837 / 4096 (includes copy buffers)                                                     [K
+ Execution credit      4276.916000                                                                             [K
+ Credit ledger error   0.000089850 (floating-point accumulation)                                               [K
+                                                                                                               [K
+MEASURED HOST (separate from logical accounting)                                                               [K
+ Process RSS           23.0 / 256 MB                                                                           [K
+ Process CPU           3.5%                                                                                    [K
+ Experiment disk       6.45 / 512 MB                                                                           [K
+ Available disk        62619 MB                                                                                [K
+                                                                                                               [K
+CHECKPOINT / EXECUTION                                                                                         [K
+ Rate                  8.0 ticks/s (no end time)                                                               [K
+ Runtime PID           4134                                                                                    [K
+ Checkpoint SHA256      7e171ecdd00ab821d5d3e1cec68af70e0564c337a7c8c165c1111b3cce4b3436                       [K
+ Autosave every 8 ticks; unexpected termination loses at most 7 ticks.                                         [K
+ Resource limit pauses the world; extinction never auto-reseeds.                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+                                                                                                               [K
+---------------------------------------------------------------------------------------------------------------[K
+Request #5 pause queued; awaiting owner                                                                        [K
+q: detach (world continues) | Engineered seed; evolution remains under study.                                  [J[HOVIS | ELECTRONIC LIFE | PAUSED | ATTACHED VIEWER                                                              [K

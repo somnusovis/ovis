@@ -1,0 +1,16 @@
+{
+  "tool_id": "system.command",
+  "description": "Run an allow-listed system command (list argv, no shell, timeout, output capped)",
+  "version": "1.0",
+  "entry": "run_command.py",
+  "permissions": ["execute"],
+  "risk_level": "high",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "command": {"type": "string", "description": "Command line, will be split into argv (no shell)"},
+      "timeout_s": {"type": "integer", "description": "Timeout seconds, default 10"}
+    },
+    "required": ["command"]
+  }
+}

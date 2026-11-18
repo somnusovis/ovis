@@ -1,0 +1,91 @@
+{
+  "elapsed_hours": 11.977536313732465,
+  "coverage": {
+    "original": {
+      "samples": 115,
+      "max_gap_seconds": 10465.2,
+      "errors": 0,
+      "nonrunning_samples": 0,
+      "stalled_intervals": 0,
+      "restart_intervals": 1,
+      "gap_intervals": 1,
+      "clock_reversals": 0,
+      "unobserved_gap_seconds": 10465.2,
+      "supported_span_seconds": 32653.9,
+      "current_supported_span_seconds": 370.7,
+      "longest_supported_span_seconds": 32283.2,
+      "incidents": [
+        {
+          "from": 1790665205.748102,
+          "to": 1790675670.9882743,
+          "seconds": 10465.24017238617,
+          "reasons": [
+            "sampling_gap",
+            "process_changed"
+          ],
+          "tick_before": 358608,
+          "tick_after": 359128
+        }
+      ]
+    },
+    "seed-7": {
+      "samples": 115,
+      "max_gap_seconds": 10465.2,
+      "errors": 0,
+      "nonrunning_samples": 0,
+      "stalled_intervals": 0,
+      "restart_intervals": 1,
+      "gap_intervals": 1,
+      "clock_reversals": 0,
+      "unobserved_gap_seconds": 10465.2,
+      "supported_span_seconds": 32653.9,
+      "current_supported_span_seconds": 370.7,
+      "longest_supported_span_seconds": 32283.2,
+      "incidents": [
+        {
+          "from": 1790665205.748102,
+          "to": 1790675670.9882743,
+          "seconds": 10465.24017238617,
+          "reasons": [
+            "sampling_gap",
+            "process_changed"
+          ],
+          "tick_before": 256400,
+          "tick_after": 256928
+        }
+      ]
+    },
+    "seed-19": {
+      "samples": 115,
+      "max_gap_seconds": 10465.2,
+      "errors": 0,
+      "nonrunning_samples": 0,
+      "stalled_intervals": 0,
+      "restart_intervals": 1,
+      "gap_intervals": 1,
+      "clock_reversals": 0,
+      "unobserved_gap_seconds": 10465.2,
+      "supported_span_seconds": 32653.9,
+      "current_supported_span_seconds": 370.7,
+      "longest_supported_span_seconds": 32283.2,
+      "incidents": [
+        {
+          "from": 1790665205.748102,
+          "to": 1790675670.9882743,
+          "seconds": 10465.24017238617,
+          "reasons": [
+            "sampling_gap",
+            "process_changed"
+          ],
+          "tick_before": 256400,
+          "tick_after": 256928
+        }
+      ]
+    }
+  },
+  "historical_warnings": [
+    "original: gaps=1, process changes=1, errors=0, unhealthy samples=0, stalls=0, clock reversals=0",
+    "seed-7: gaps=1, process changes=1, errors=0, unhealthy samples=0, stalls=0, clock reversals=0",
+    "seed-19: gaps=1, process changes=1, errors=0, unhealthy samples=0, stalls=0, clock reversals=0"
+  ]
+}

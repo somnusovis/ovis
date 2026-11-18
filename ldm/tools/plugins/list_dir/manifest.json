@@ -1,0 +1,17 @@
+{
+  "tool_id": "filesystem.list",
+  "description": "List directory contents (names, types, sizes)",
+  "version": "1.0",
+  "entry": "list_dir.py",
+  "permissions": ["read"],
+  "risk_level": "low",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "path": {"type": "string", "description": "Directory path, defaults to cwd"},
+      "depth": {"type": "integer", "description": "Scan depth, default 1"},
+      "max_entries": {"type": "integer", "description": "Max entries returned"}
+    },
+    "required": []
+  }
+}

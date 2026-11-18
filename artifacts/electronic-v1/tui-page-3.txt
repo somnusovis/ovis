@@ -1,0 +1,38 @@
+OVIS | ELECTRONIC LIFE | PAUSED | ATTACHED VIEWER                                                               
+T 4,680 committed | alive 125/192 | G28 | genotypes 20 | mutated births 150                                     
+Born 1,690  Ended 1,565  Executed 4,529,638  Verified outputs 324,263                                           
+----------------------------------------------------------------------------------------------------------------
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                              
+----------------------------------------------------------------------------------------------------------------
+RECENT LINEAGE  (complete ancestry retained in the database)                                                    
+     ID   Parent    Gen   Born    Ended   Changes  Children  Genotype                                           
+   1690     1627     11   4680   alive      0         0   65e68cd435bc                                          
+   1689     1545     19   4678   alive      0         0   1b0ed57a9782                                          
+   1688     1513     18   4674   alive      0         0   65e68cd435bc                                          
+   1687     1494     23   4663   alive      0         0   ad120857bba0                                          
+   1686     1652     12   4662   alive      0         0   65e68cd435bc                                          
+   1685     1321     21   4661   alive      0         0   75643082259e                                          
+   1684     1627     11   4661   alive      0         0   65e68cd435bc                                          
+   1683     1598      9   4661   alive      0         0   65e68cd435bc                                          
+   1682     1647     28   4658   alive      0         0   75643082259e                                          
+   1681     1659     10   4655   alive      0         0   65e68cd435bc                                          
+   1680     1488     24   4655   alive      0         0   75643082259e                                          
+   1679     1614      9   4654   alive      0         0   65e68cd435bc                                          
+   1678     1650     25   4649   alive      0         0   75643082259e                                          
+   1677     1616     10   4649   alive      0         0   65e68cd435bc                                          
+   1676     1658     10   4642   alive      0         0   65e68cd435bc                                          
+   1675     1432     21   4640   alive      0         0   ad120857bba0                                          
+   1674     1646     23   4636   alive      0         0   08f6f105b545                                          
+   1673     1573     16   4630   alive      0         0   65e68cd435bc                                          
+   1672     1652     12   4625   alive      0         0   65e68cd435bc                                          
+   1671     1526     20   4624   alive      0         0   65e68cd435bc                                          
+   1670     1557     15   4624   alive      0         0   65e68cd435bc                                          
+   1669     1022     14   4623   alive      0         0   65e68cd435bc                                          
+   1668     1643     24   4623   alive      0         0   ad120857bba0                                          
+   1667     1630     15   4617    4670      0         0   65e68cd435bc                                          
+   1666     1627     11   4612   alive      0         0   65e68cd435bc                                          
+   1665     1506     23   4612   alive      0         0   75643082259e                                          
+   1664     1655     10   4612   alive      0         0   65e68cd435bc                                          
+----------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                   

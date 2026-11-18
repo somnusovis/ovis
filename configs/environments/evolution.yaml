@@ -1,0 +1,30 @@
+# 进化环境：学习 + 进化同时开。
+# Phase 9 之前 evolution 同样是占位开关。
+env_id: evolution
+seed: 2002
+
+population:
+  initial: 8
+
+resources:
+  food_initial: 48
+  food_max: 96
+
+processes:
+  initial: 12
+  max: 48
+  enforce_budget: false
+
+simulation:
+  tick_interval: 0.0
+  ticks: 0
+  trajectory_every: 10
+  heartbeat_every: 50
+
+pressure:
+  mode: simulated
+
+brain:
+  type: tiny
+  learning: true
+  evolution: true

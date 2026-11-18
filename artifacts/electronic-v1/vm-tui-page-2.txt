@@ -1,0 +1,42 @@
+OVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                                              
+T 13,232 committed | alive 125/192 | G44 | genotypes 26 | mutated births 355                                                    
+Born 4,100  Ended 3,975  Executed 13,000,938  Verified outputs 1,096,042                                                        
+--------------------------------------------------------------------------------------------------------------------------------
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                                              
+--------------------------------------------------------------------------------------------------------------------------------
+PROGRAM #43   parent=29   G2   zone=4                                                                                           
+Credit 98.056   age 13212 ticks   offspring 0   verified 8589                                                                   
+IP=2  A=21 B=4 R=17  last=XOR  request=NAND                                                                                     
+Copy head 8/8  reserved=10  buffer=[1, 2, 5, 6, 7, 8, 1, 10]                                                                    
+                                                                                                                                
+ > = next instruction; * = differs from parent's same address                                                                   
+ ADDR  OPCODE       PARENT                                                                                                      
+   00  READ           READ                                                                                                      
+   01  XOR            XOR                                                                                                       
+ > 02  EMIT           EMIT                                                                                                      
+   03  RESERVE        RESERVE                                                                                                   
+   04  COPY           COPY                                                                                                      
+   05  COPY_LOOP      COPY_LOOP                                                                                                 
+   06  READ         * DIVIDE                                                                                                    
+   07  RESTART        RESTART                                                                                                   
+Parent #29: 8 instructions -> 8; parent offspring 1                                                                             
+                                                                                                                                
+j/k: select previous/next living program. Initial program is not a learned brain.                                               
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+                                                                                                                                
+--------------------------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                                   

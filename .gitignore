@@ -1,0 +1,46 @@
+# ---- Local machine / private agent state (never publish) ----
+.workbuddy-ai/
+.digital-organism-py
+.zcode/
+
+# ---- Python caches ----
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.tmp_pytest_cache/
+.tmp_pytest_*/
+.tmp-*/
+.tmp-v2-longrun-*/
+
+# ---- World databases and runtime worlds (large, machine-local) ----
+runs/
+data/
+data_v2/
+data_v3_mine/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+
+# ---- Rust build output ----
+ovis-v3/target/
+
+# ---- Per-run raw evidence ledgers (regenerable; huge) ----
+# Metrics JSON, summaries, reports and manifests are kept.
+studies/**/raw/*.jsonl
+studies/v3/sweep/*/raw/
+studies/v3/understanding-canary-20s/raw/
+studies/**/runs/
+studies/**/worlds/
+studies/.v3-baseline-pytest-full.log
+
+# ---- Rebuildable archives ----
+artifacts/**/*.zip
+artifacts/**/*.tgz
+
+# ---- Old ad-hoc run logs (superseded by studies/) ----
+runs_*.log
+
+# ---- OS-locked temp dirs inside artifacts (unreadable, never tracked) ----
+artifacts/pytest-v2-regression/
+artifacts/test-tmp-*/

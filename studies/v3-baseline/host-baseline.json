@@ -1,0 +1,22 @@
+{
+  "purpose": "phase-0 resource baseline; disposable in-memory v2.4 world",
+  "rules": "electronic-substrate-2.4",
+  "schema": 3,
+  "config_path": "configs\\electronic-v24\\vm-canary.json",
+  "seed": 20261023,
+  "ticks": 2000,
+  "reached_tick": 2000,
+  "population_final": 252,
+  "population_min": 16,
+  "population_max": 278,
+  "wall_seconds": 42.461,
+  "ticks_per_second": 47.102,
+  "cpu_seconds_process": 37.516,
+  "rss_mb_before": 25.32,
+  "rss_mb_after": 91.33,
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "note": "executed_total counts the cumulative metric reset behaviour of World.metrics and is informational only."
+}

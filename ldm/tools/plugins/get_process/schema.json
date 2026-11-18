@@ -1,0 +1,7 @@
+{
+  "type": "object",
+  "properties": {
+    "pid": {"type": "integer"}
+  },
+  "required": []
+}

@@ -1,0 +1,9 @@
+{
+  "before_tick": 12056,
+  "after_tick": 12064,
+  "old_pid": 4134,
+  "new_pid": 4155,
+  "expected_fingerprint": "6efbee919d3875ce4303afd08ef7b48eb623403d006270f127cda8757e4d4e56",
+  "actual_fingerprint": "6efbee919d3875ce4303afd08ef7b48eb623403d006270f127cda8757e4d4e56",
+  "exact_continuation_match": true
+}

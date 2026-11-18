@@ -1,0 +1,43 @@
+# 基线环境：纯规则、不学习、不进化。
+# 用途：作为所有对照实验的参照点。任何改动只要让这个环境的行为变了，
+#       就说明改动影响了"生命能否存活"这个最底层的问题。
+env_id: baseline
+seed: 0
+
+population:
+  initial: 4
+
+resources:
+  food_initial: 32
+  food_max: 64
+  # 留空 = 满池成本（见 soft_environment/config.py derive_budgets）
+  cpu_budget: null
+  memory_budget: null
+
+processes:
+  initial: 8
+  max: 32
+  # 默认 false：与 Phase 2a 行为逐位一致（指纹不变）。
+  # 打开它才是真正的行为变更，必须重新记录基线。
+  enforce_budget: false
+
+simulation:
+  tick_interval: 0.0        # 全速（Fast Mode）
+  ticks: 0                  # 0 = 一直跑
+  trajectory_every: 10      # Q9：默认降采样（完整轨迹用 1）
+  heartbeat_every: 50
+  snapshot_every: 0
+
+logging:
+  events: true
+  population: true
+  metrics: true
+  trajectory: true
+
+pressure:
+  mode: simulated
+
+brain:
+  type: rule
+  learning: false
+  evolution: false

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "simulation/electronic/tui.py": "038e5cb62651cb7c41fa1f065fffd7c1e870f4a576bc029b7dd55467dd241cf6",
+    "simulation/electronic/__main__.py": "b4acaba42c00cc7da15575b9b71d5f51a1f347910b9bfadef93cd688996731db",
+    "tests/test_electronic.py": "12035d3dd0aedb2e489ab09ea4448d3983d5b97f05632bcb7e18d1a0e5c426eb",
+    "scripts/electronic-tui-smoke.py": "995f89dc833c6f487d0edc22f64978a62af205e14118e4b8ef60940caa963acf",
+    "docs/electronic-life.md": "49c944d1f0d54d44f2e66e68f2a76e8f5998c764493fe8c290a2d4d9c66cacce",
+    "docs/electronic-vm.md": "04c9f040792824132c8b5075f788c49a43a10972fdbae4217e4f5361a373b9bc"
+  },
+  "core_unchanged": true,
+  "world_restarted": false,
+  "backup": "/home/<vm-user>/ovis-electronic-v1/updates/observer-v2/before-update"
+}

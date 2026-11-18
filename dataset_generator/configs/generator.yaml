@@ -1,0 +1,9 @@
+# dataset_generator 默认配置(CLI --config 可覆盖)
+seed: 20260919
+max_attempts_factor: 1.6   # 每个切分允许的尝试次数 = quota * factor + 100
+
+sampler:
+  fault_probability: 0.30   # episode 级故障注入概率(按难度再放大)
+  finish_slice_rate: 0.10   # FINISH_DECISION 切片 episode 比例
+  # goal_weights:            # 覆盖默认任务权重(见 generator/sampler.py)
+  # difficulty_weights:      # 覆盖默认难度权重

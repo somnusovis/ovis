@@ -1,0 +1,11 @@
+[package]
+name = "ovis-experiment"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ovis-core = { path = "../ovis-core" }
+ovis-brain = { path = "../ovis-brain" }
+ovis-world = { path = "../ovis-world" }
+ovis-runtime = { path = "../ovis-runtime" }
+ovis-store = { path = "../ovis-store" }

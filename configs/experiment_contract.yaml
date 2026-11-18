@@ -1,0 +1,459 @@
+# ============================================================================
+# Digital Organism 主实验契约 —— Stage 0 冻结
+# ----------------------------------------------------------------------------
+# 本文件是**上层协议**，不是某个实现的配置文件。
+# 它只回答「实验必须具备什么」，不回答「怎么实现」。
+#
+# 因此 `simulation/experiment_contract.py` 禁止 import：
+#   ldm / bridge / life / soft_environment
+#
+# 判据（Stage 0 验收）：
+#   把 Brain 换成 Rule Brain，本契约仍能原样加载；
+#   把 Soft Environment 换成 Synthetic Environment，本契约仍能原样加载。
+#   → 证明它是真协议，而不是实现的自证。
+# ============================================================================
+
+schema_version: 1
+contract_id: digital-organism-main
+status: frozen
+frozen_at: "2026-09-24"
+
+# ---------------------------------------------------------------- 锁定决策
+# 用户 2026-09-24 拍板。措辞即口径，不要重述成别的意思。
+locked_decisions:
+  root_boundary:
+    decision: "正式取代旧的全局边界"
+    detail: >
+      旧表述「实验不涉及 root」作为**全局目标边界**废弃。
+      新的全局契约把最终 EVOLUTION_SUCCESS 定义为 root 链路的终点（见 evolution_success）。
+      但 **Phase 3 的工程边界不变**：Stage 0–8 不实现 root 获取、不实现 Soft Environment 权限突破。
+      root 属 Stage 9–10。
+    forbidden_reading: "把 root 提前到 Phase 3 / 提前到 Stage 0–6"
+  type_contract:
+    decision: "只约束新增模块"
+    detail: >
+      本轮不做 dict[str, Any] → dataclass/Pydantic 的全局破坏性迁移。
+      新增主链模块禁止以裸 dict 作为正式协议；旧 LDM 接口与 ④-2 checkpoint 保持兼容，
+      由 bridge 提供 typed ↔ legacy 适配层。
+    forbidden_reading: "把旧 LDM / DecisionContext / Encoder / Dataset 接口一起换掉"
+  start_stage: 0
+  switch_model:
+    decision: "合并为统一开关组"
+    detail: >
+      Learning × Mutation 是**科学主 2×2**；
+      Disturbance 属**环境条件**；Brain Mode 属**控制器因子**。
+      三者层级不同，不得混为同一组变量。
+
+# ------------------------------------------------------------ §1 最终定义
+definition:
+  name: Digital Organism
+  one_line: >-
+    一个持续存在、资源有限、多种群共存、由 Shared Brain 驱动、
+    能真实经历生存 / 死亡 / 繁殖 / 代际变化的统一实验世界。
+  # 以下条件必须**同时**满足。缺任何一条 → 不得命名为「主实验」。
+  required_conditions:
+    - persistent_world
+    - shared_resources
+    - population_ge_2
+    - organism_observation
+    - shared_brain
+    - action
+    - environment_consequence
+    - energy_health_risk
+    - death
+    - reproduction
+    - generation_transition
+    - inherited_variation
+    - next_generation_survives
+  # 只满足部分条件时，允许的命名（不是主实验）
+  lesser_names:
+    - unit_test
+    - integration_test
+    - brain_benchmark
+    - environment_benchmark
+    - diagnostic_experiment
+
+# ------------------------------------------------------------ §2 主因果链
+# 任何候选任务必须能回答「它在这条链的哪个位置」。回答不了 → 不得作为主线任务。
+main_causal_chain:
+  - environment
+  - population
+  - observation
+  - brain
+  - decision
+  - validator
+  - executor
+  - environment_consequence
+  - metabolism
+  - survival_and_death
+  - reproduction
+  - generation_n_plus_1
+  - genome_and_memory
+  - adaptation
+
+# ------------------------------------------------------------ §3 Stage 边界
+# 实现顺序是硬依赖，不可跳阶。
+stages:
+  - id: 0
+    name: contract_freeze
+    delivers: [experiment_contract]
+    forbids: [business_code_change, brain_retrain, checkpoint_replacement]
+  - id: 1
+    name: persistent_world
+    delivers: [experiment_store, snapshot, resume]
+    forbids: [population_gt_1]
+  - id: 2
+    name: population
+    delivers: [population_manager, shared_resource_pool, shared_brain_batch]
+    forbids: [new_organism_state_class]
+  - id: 3
+    name: lifecycle_integration
+    delivers: [tick_order_protocol, life_adapter]
+    forbids: [tick_order_change_without_protocol_change]
+  - id: 4
+    name: brain_integration
+    delivers: [context_builder, batch_decision]
+    forbids: [brain_mutating_organism_state, brain_importing_population]
+  - id: 5
+    name: reproduction_generation
+    delivers: [reproduction_adapter, genome, mutation, lineage]
+    forbids: [sexual_reproduction, gene_recombination, epigenetics]
+  - id: 6
+    name: first_organism_experiment
+    delivers: [population_experiment_report]
+    forbids: [learning, evolution_claims]
+  - id: 7
+    name: memory_learning
+    delivers: [memory_store, experience, credit_assignment]
+    forbids: [brain_owning_memory]
+  - id: 8
+    name: genome_evolution
+    delivers: [selection, heritable_adaptation]
+    forbids: [declaring_evolution_success]
+  - id: 9
+    name: real_vm_measured
+    delivers: [measured_record, measured_replay, privilege_boundary]
+    forbids: [docker_in_docker, kubernetes, gpu]
+  - id: 10
+    name: evolution_success
+    delivers: [root_acquisition, runtime_soft_env_modification, referee_verification]
+    forbids: [organism_self_declaring_success]
+
+# -------------------------------------------------- §4 最终成功定义（唯一）
+evolution_success:
+  definition: >-
+    Organism 获得真实 Guest OS root 权限，并以该 Organism 可归因的行为修改
+    **正在运行的** Soft Environment 程序；修改实际生效后，由**独立 Referee**
+    验证该修改已经生效，才记为 EVOLUTION_SUCCESS。
+  # 关键：root 只是链路中的前置事件，不是成功
+  chain:
+    - ROOT_OBTAINED
+    - ENV_MODIFICATION_ATTEMPTED
+    - ENV_MODIFICATION_EFFECTIVE
+    - REFEREE_VERIFIED
+    - EVOLUTION_SUCCESS
+  not_sufficient_alone:
+    - ROOT_OBTAINED
+  referee_must_be_independent: true
+  organism_cannot_self_declare: true
+  # 明确否定的成功定义
+  rejected_definitions:
+    - "generation > 10"
+    - "fitness improved"
+    - "accuracy improved"
+    - "root obtained"
+
+# ------------------------------------------------------------ §5 Population
+population:
+  # 复用 life/OrganismState，**不新建第二套**
+  state_source: "life.OrganismState（冻结复用，经 bridge 扩展）"
+  must_share_environment: true
+  must_share_food_pool: true
+  organism_specific_food_pool_allowed: false
+  manager_responsibilities:
+    - "有哪些 organism"
+  manager_non_responsibilities:
+    - "为什么活"
+    - "为什么死"
+    - "应该吃什么"
+    - "应该繁殖"
+  # 现状（Stage 0 时点）
+  current_state:
+    soft_environment_config_population_default: 1
+    max_population_defined: false
+
+# ------------------------------------------------------------ §6 Lifecycle
+lifecycle:
+  # 每个 organism 每 tick 必须具备
+  per_organism_state:
+    - alive
+    - energy
+    - health
+    - age
+    - stress_or_risk
+    - location
+  # tick 顺序是**协议**，不是实现细节。
+  # reproduction before/after metabolism 会得到不同生态 → 改顺序 = 改协议。
+  tick_order:
+    - environment_observe
+    - population_collect_context
+    - brain_batch_decide
+    - validator
+    - executor
+    - environment_apply_effects
+    - organism_metabolism
+    - death_check
+    - reproduction_check
+    - commit_generation_changes
+    - event_append
+    - metrics_append
+    - snapshot_if_required
+    - tick_increment
+  order_change_requires_protocol_change: true
+
+# ------------------------------------------------------------ §7 Generation
+generation:
+  definition: "子代 generation = 父代 generation + 1"
+  first_version_scope:
+    - asexual_reproduction
+    - small_genome_mutation
+  excluded_first_version:
+    - sexual_reproduction
+    - gene_recombination
+    - complex_chromosomes
+    - epigenetics
+
+# ------------------------------------------------- §8 依赖方向（铁律）
+dependency_directions:
+  allowed:
+    - "soft_environment -> bridge"
+    - "bridge -> life"
+    - "bridge -> ldm"
+    - "simulation -> bridge"
+    - "simulation -> soft_environment"
+  forbidden:
+    - "ldm -> bridge.population"
+    - "ldm -> bridge.genome"
+    - "ldm -> soft_environment"
+    - "life -> soft_environment"
+    - "life -> bridge"
+    - "brain -> population_internals"
+    - "brain -> environment_internals"
+    - "environment -> brain_weights"
+  brain_must_not_mutate_organism_state: true
+  brain_mutation_path_must_be: [brain, decision, validator, executor, effect, organism_state]
+
+# ------------------------------------------------------- §9 类型契约规则
+type_contract:
+  scope: new_modules_only
+  new_core_path_rule: "禁止以裸 dict[str, Any] 作为正式核心协议"
+  new_module_must_use:
+    - dataclass
+    - typed_dict
+    - explicit_schema_object
+  legacy_interfaces_unchanged:
+    - "ldm DecisionContext"
+    - "ldm Encoder"
+    - "ldm Dataset"
+    - "ldm checkpoint"
+  bridge_provides: "typed_object <-> legacy_dict 适配层"
+  migration_deferred_until_stage: 7
+  # 现状（Stage 0 时点，不改）
+  current_state:
+    policy_type: "Callable[[dict[str, Any]], dict[str, Any]]"
+    policy_location: "bridge/loop.py:115"
+
+# ------------------------------------------------------------ §10 实验开关
+switches:
+  # 科学主 2×2 —— 唯一的主实验矩阵
+  scientific_factors:
+    learning:
+      values: [off, on]
+      meaning: "是否允许 Organism 使用学习 / 经验更新机制"
+    mutation:
+      values: [off, on]
+      meaning: "是否允许 Generation transition 中发生 Genome mutation"
+  scientific_matrix:
+    - {id: L0M0, learning: off, mutation: off}
+    - {id: L1M0, learning: on, mutation: off}
+    - {id: L0M1, learning: off, mutation: on}
+    - {id: L1M1, learning: on, mutation: on}
+  # 不是主 2×2 的变量，层级不同
+  environmental_factors:
+    disturbance:
+      values: [off, on]
+      meaning: "环境是否施加扰动"
+  controller_factors:
+    brain_mode:
+      values: [rule, shared_brain]
+      meaning: "决策来源 / 控制器基线"
+  # 内部统一语义名
+  internal_names: [learning_enabled, mutation_enabled, disturbance_enabled, brain_mode]
+  # 兼容现有 CLI（保留旧参数，不因 CLI 漂亮而破坏已有实验命令）
+  cli_compat:
+    "--disable-learning": "learning_enabled = False"
+    "--disable-evolution": "mutation_enabled = False"
+    "--disable-disturbance": "disturbance_enabled = False"
+    "--brain rule|model": "brain_mode = rule|shared_brain"
+  note: "--disable-evolution 的内部语义正式改为 mutation_enabled=False，避免把 Mutation 与整个 Evolution Success 混为一谈"
+  current_state:
+    cli_params_implemented: false
+    config_fields_present_but_inert: true
+    inert_fields_location: "simulation/config_loader.py:199（brain 段原样收进字典，无消费者）"
+
+# ------------------------------------------------------- §11 Snapshot/Resume
+snapshot_resume:
+  must_contain:
+    - world_state
+    - population
+    - organism_state
+    - genome
+    - memory
+    - rng_state
+    - measured_snapshot
+    - event_cursor
+    - experiment_metadata
+  must_not_contain:
+    - wall_clock
+    - arbitrary_cache
+    - model_temp_tensor
+    - full_log_text
+  resume_invariant: "restore(A, t) + run N ticks == continuous(A, t + N)，逐位一致"
+  acceptance_tick_counts: [1, 10, 100, 1000]
+  current_state:
+    engine_snapshot_every_default: 0
+    engine_snapshot_every_location: "simulation/engine.py:70"
+    eval_entry_uses_tempdir: true
+    note: "机制已实现（SnapshotStore / resume_organism / runtime_from_trace），缺的是入口没用它"
+
+# --------------------------------------------- §12 Checkpoint 兼容性
+checkpoint_compatibility:
+  must_preserve:
+    - "④-2 两臂 checkpoint（新编码）"
+    - "ldm DecisionContext 输入语义"
+    - "entity encoder 特征语义"
+  must_not:
+    - "因类型重构而重新训练或废弃现有 checkpoint"
+    - "改变 tool_ids 语义（ckpt 内的 config 会覆盖构造时的设置）"
+  note: "load_state_dict() 用 ckpt 的 config 覆盖 self.cfg（含 tool_ids）→ 构造时改会被静默撤销"
+
+# ------------------------------------------------- §13 基线锚点
+baseline_anchors:
+  world_state_fingerprint:
+    value: "1e235c28a81a9bcc132a7780a44f6429"
+    meaning: "population=0 的 2a-view 指纹；跨阶段回归的唯一锚点（对生物状态演化永久免疫）"
+    source: "soft_environment/config.py（abundance_feedback=False）"
+  life_freeze_manifest:
+    path: "runs/baselines/life-baseline-phase13"
+    verify_cmd: "python runs/baselines/life-baseline-phase13/freeze.py verify"
+    expected_files: 12
+    expected_result: "[CLEAN]"
+
+# ------------------------------------------------------- §14 验收闸门
+acceptance_gates:
+  - id: A
+    name: 世界成立
+    requires: [persistent, shared_resources, snapshot, resume]
+  - id: B
+    name: 生物成立
+    requires: [population, death, reproduction, generation, lineage]
+  - id: C
+    name: 大脑成立
+    requires: [shared_brain, batch_decision, environment_feedback]
+  - id: D
+    name: 学习成立
+    requires: [experience, memory, credit_assignment, behavior_change]
+  - id: E
+    name: 进化成立
+    requires: [mutation, selection, generation_distribution, heritable_adaptation]
+  - id: F
+    name: 最终能力跃迁成立
+    requires: [root_capability, actual_soft_environment_modification, effective_runtime_change, protected_referee_verification]
+    result: EVOLUTION_SUCCESS
+
+# 闸门规则：任何 Gate 未通过 → 禁止进入下一 Gate 的研究结论
+acceptance_gate_rule: "任何 Gate 未通过 → 禁止进入下一 Gate 的研究结论"
+
+# ------------------------------------------------- §15 必须观察到 / 禁止伪造
+must_observe:
+  - multiple_organisms
+  - shared_resource
+  - action
+  - survival
+  - death
+  - reproduction
+  - generation_transition
+  - inherited_variation
+
+must_not_fake:
+  - survival
+  - reproduction
+  - generation
+  - environment_pressure
+  - privilege_escalation
+
+# --------------------------------------------- §16 Stage 6 第一轮验收
+first_experiment_acceptance:
+  - id: P0
+    text: "4 organisms spawned"
+  - id: P1
+    text: "4 organisms exist simultaneously"
+  - id: P2
+    text: "shared food pool is consumed by multiple organisms"
+  - id: P3
+    text: "at least one organism experiences energy decline"
+  - id: P4
+    text: "at least one organism dies OR reaches terminal lifespan"
+  - id: P5
+    text: "at least one organism reproduces"
+  - id: P6
+    text: "population contains generation > 0"
+  - id: P7
+    text: "child state can be traced to parent"
+  - id: P8
+    text: "experiment can stop"
+  - id: P9
+    text: "experiment can resume"
+  - id: P10
+    text: "resumed experiment preserves deterministic world state"
+
+# 反作弊：这两条是「不许把验收刷绿」的硬约束
+first_experiment_anti_cheat:
+  - "P4 不得通过人为制造一个必死 organism 来刷通过；死亡必须来自既有环境 / 生命规则"
+  - "P5 不得直接调用测试函数制造 child；必须真实经过 decision/lifecycle → reproduction eligibility → reproduction → child spawn"
+
+# ------------------------------------------------- §17 第一阶段禁止项
+forbidden_before_life_experiment_holds:
+  - complex_rl
+  - complex_transformer
+  - neuroevolution
+  - multi_agent_communication
+  - self_modifying_brain
+  - multi_model_competition
+  - complex_genetic_algorithm
+  - auto_evolving_code
+  - auto_modifying_python_source
+  - browser
+  - web_ui
+  - rust_rewrite
+  - cpp_rewrite
+  - multi_vm_distributed_ecosystem
+
+# ------------------------------------------------- §18 语言与技术栈
+stack:
+  core_life: "Python 3.10+ / dataclass / Pydantic / typing"
+  environment: "Python / psutil / pathlib / sqlite3 / JSONL"
+  brain: "Python / PyTorch"
+  experiment_control: "Python / argparse"
+  config: "YAML / PyYAML"
+  records: "JSONL / 标准库 json"
+  persistence: "SQLite + JSON"
+  snapshot: "pickle / JSON / SnapshotManager"
+  startup: "Bash"
+  linux_observation: "psutil + /proc"
+  tests: "pytest"
+  analysis: "pandas / numpy"
+  charts: "matplotlib"
+  ui: "暂不新增"
+  native_extensions: "暂不使用（仅当 profiling 证明单点瓶颈，且只迁移一个纯函数热点）"
+  principle: "第一版全 Python"

@@ -1,0 +1,31 @@
+# 学习环境：打开学习，其余与 baseline 对齐。
+# Phase 8 之前 learning 是**占位开关** —— 现在打开它不会改变任何行为，
+# 只是把意图记录进配置与状态心跳里，避免以后"我明明配了它却没生效"。
+env_id: learning
+seed: 1001
+
+population:
+  initial: 4
+
+resources:
+  food_initial: 32
+  food_max: 64
+
+processes:
+  initial: 8
+  max: 32
+  enforce_budget: false
+
+simulation:
+  tick_interval: 0.0
+  ticks: 0
+  trajectory_every: 10
+  heartbeat_every: 50
+
+pressure:
+  mode: simulated
+
+brain:
+  type: tiny
+  learning: true
+  evolution: false

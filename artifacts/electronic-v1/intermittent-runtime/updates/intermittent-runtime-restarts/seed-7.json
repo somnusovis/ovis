@@ -1,0 +1,10 @@
+{
+  "service": "ovis-electronic-seed-7.service",
+  "before_tick": 348763,
+  "after_tick": 348768,
+  "old_pid": 1124,
+  "new_pid": 4858,
+  "expected_fingerprint": "0e6bf08b451f001b715448f52bd5ce08087ed71bf48287a26fa13648f5cf68f0",
+  "actual_fingerprint": "0e6bf08b451f001b715448f52bd5ce08087ed71bf48287a26fa13648f5cf68f0",
+  "exact_continuation_match": true
+}

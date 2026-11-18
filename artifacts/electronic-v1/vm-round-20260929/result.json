@@ -1,0 +1,42 @@
+{
+  "elapsed_seconds": 150.0,
+  "before_tick": 96920,
+  "after_tick": 98112,
+  "new_births": 344,
+  "new_mutated_births": 29,
+  "alive": 125,
+  "genotypes": 25,
+  "historical_max_generation": 263,
+  "living_max_generation": 263,
+  "same_pid": true,
+  "status": "running",
+  "rss_mb_range": [
+    26.77,
+    26.77
+  ],
+  "cpu_percent_range": [
+    3.0,
+    5.0
+  ],
+  "uptime_hours": 6.33,
+  "disk_mb": 18.14,
+  "evidence": {
+    "size": 2048,
+    "first_tick": 91259,
+    "last_tick": 98112,
+    "changed": 170,
+    "reproducing": 2,
+    "retained": 2,
+    "alive_without_children": 10,
+    "examples": [
+      [
+        29243,
+        29267
+      ],
+      [
+        27480,
+        27517
+      ]
+    ]
+  }
+}

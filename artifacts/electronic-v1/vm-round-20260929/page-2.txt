@@ -1,0 +1,70 @@
+OVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                              
+T 96,920 committed | alive 120/192 | G262 | genotypes 24 | mutated births 2345                                  
+Born 28,936  Ended 28,816  Executed 97,435,548  Verified outputs 9,360,013                                      
+----------------------------------------------------------------------------------------------------------------
+[1] WORLD [2] PROGRAM [3] LINEAGE [4] EVENTS [5] RESOURCES [6] HEREDITY                                         
+----------------------------------------------------------------------------------------------------------------
+PROGRAM #28773   parent=28721   G260   zone=4                                                                   
+Credit 7.944   age 570 ticks   offspring 1   verified 424                                                       
+IP=0  A=154 B=118 R=236  last=DIVIDE  request=NAND                                                              
+Copy head 4/6  reserved=8  buffer=[1, 2, 5, 6]                                                                  
+                                                                                                                
+ > = next instruction; * = differs from parent's same address                                                   
+ ADDR  OPCODE       PARENT                                                                                      
+ > 00  READ           READ                                                                                      
+   01  XOR            XOR                                                                                       
+   02  EMIT           EMIT                                                                                      
+   03  RESERVE        RESERVE                                                                                   
+   04  COPY           COPY                                                                                      
+   05  DIVIDE         DIVIDE                                                                                    
+Parent #28721: 6 instructions -> 6; parent offspring 3                                                          
+SEQUENCE ALIGNMENT (one possible alignment, not mutation history)                                               
+Identical executable code inherited.                                                                            
+                                                                                                                
+j/k: select previous/next living program. Initial program is not a learned brain.                               
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+----------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                   

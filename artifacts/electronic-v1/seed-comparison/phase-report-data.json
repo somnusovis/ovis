@@ -1,0 +1,860 @@
+{
+  "sampled_at": 1790633306.2713401,
+  "resources": {
+    "original": {
+      "valid_samples": 4,
+      "first_tick": 102208,
+      "last_tick": 105264,
+      "rss_range": [
+        26.77,
+        26.77
+      ],
+      "cpu_range": [
+        3.0,
+        4.5
+      ]
+    },
+    "seed-7": {
+      "valid_samples": 4,
+      "first_tick": 0,
+      "last_tick": 3064,
+      "rss_range": [
+        20.79,
+        23.92
+      ],
+      "cpu_range": [
+        0.0,
+        4.0
+      ]
+    },
+    "seed-19": {
+      "valid_samples": 4,
+      "first_tick": 0,
+      "last_tick": 3064,
+      "rss_range": [
+        20.89,
+        23.77
+      ],
+      "cpu_range": [
+        0.0,
+        4.5
+      ]
+    }
+  },
+  "trajectory": [
+    {
+      "tick": 0,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 12,
+      "total": 12
+    },
+    {
+      "tick": 0,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 12,
+      "total": 12
+    },
+    {
+      "tick": 0,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 12,
+      "total": 12
+    },
+    {
+      "tick": 191,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 86,
+      "total": 124
+    },
+    {
+      "tick": 191,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 93,
+      "total": 128
+    },
+    {
+      "tick": 191,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 84,
+      "total": 114
+    },
+    {
+      "tick": 383,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 65,
+      "total": 119
+    },
+    {
+      "tick": 383,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 58,
+      "total": 119
+    },
+    {
+      "tick": 383,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 89,
+      "total": 122
+    },
+    {
+      "tick": 574,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 54,
+      "total": 126
+    },
+    {
+      "tick": 574,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 47,
+      "total": 116
+    },
+    {
+      "tick": 574,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 87,
+      "total": 120
+    },
+    {
+      "tick": 766,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 46,
+      "total": 122
+    },
+    {
+      "tick": 766,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 90,
+      "total": 120
+    },
+    {
+      "tick": 766,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 82,
+      "total": 118
+    },
+    {
+      "tick": 957,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 54,
+      "total": 119
+    },
+    {
+      "tick": 957,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 86,
+      "total": 114
+    },
+    {
+      "tick": 957,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 70,
+      "total": 125
+    },
+    {
+      "tick": 1149,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 54,
+      "total": 117
+    },
+    {
+      "tick": 1149,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 93,
+      "total": 119
+    },
+    {
+      "tick": 1149,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 76,
+      "total": 123
+    },
+    {
+      "tick": 1340,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 60,
+      "total": 126
+    },
+    {
+      "tick": 1340,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 95,
+      "total": 116
+    },
+    {
+      "tick": 1340,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 85,
+      "total": 127
+    },
+    {
+      "tick": 1532,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 56,
+      "total": 125
+    },
+    {
+      "tick": 1532,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 103,
+      "total": 125
+    },
+    {
+      "tick": 1532,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 83,
+      "total": 131
+    },
+    {
+      "tick": 1723,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 55,
+      "total": 121
+    },
+    {
+      "tick": 1723,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 98,
+      "total": 118
+    },
+    {
+      "tick": 1723,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 52,
+      "total": 126
+    },
+    {
+      "tick": 1915,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 51,
+      "total": 119
+    },
+    {
+      "tick": 1915,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 96,
+      "total": 118
+    },
+    {
+      "tick": 1915,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 62,
+      "total": 128
+    },
+    {
+      "tick": 2106,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 55,
+      "total": 124
+    },
+    {
+      "tick": 2106,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 82,
+      "total": 112
+    },
+    {
+      "tick": 2106,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 59,
+      "total": 124
+    },
+    {
+      "tick": 2298,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 53,
+      "total": 125
+    },
+    {
+      "tick": 2298,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 93,
+      "total": 117
+    },
+    {
+      "tick": 2298,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 59,
+      "total": 122
+    },
+    {
+      "tick": 2489,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 53,
+      "total": 117
+    },
+    {
+      "tick": 2489,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 92,
+      "total": 118
+    },
+    {
+      "tick": 2489,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 59,
+      "total": 121
+    },
+    {
+      "tick": 2681,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 54,
+      "total": 120
+    },
+    {
+      "tick": 2681,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 82,
+      "total": 111
+    },
+    {
+      "tick": 2681,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 56,
+      "total": 127
+    },
+    {
+      "tick": 2872,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 51,
+      "total": 118
+    },
+    {
+      "tick": 2872,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 85,
+      "total": 118
+    },
+    {
+      "tick": 2872,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 62,
+      "total": 126
+    },
+    {
+      "tick": 3064,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "count": 54,
+      "total": 121
+    },
+    {
+      "tick": 3064,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 73,
+      "total": 113
+    },
+    {
+      "tick": 3064,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 61,
+      "total": 131
+    }
+  ],
+  "source": "ancestry birth/death records"
+}

@@ -1,0 +1,42 @@
+OVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                                              
+T 13,232 committed | alive 125/192 | G44 | genotypes 26 | mutated births 355                                                    
+Born 4,100  Ended 3,975  Executed 13,000,938  Verified outputs 1,096,042                                                        
+--------------------------------------------------------------------------------------------------------------------------------
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                                              
+--------------------------------------------------------------------------------------------------------------------------------
+WORLD EVENTS (latest first; no synthetic activity)                                                                              
+ T13232   BIRTH          #4100 <- #3997 G40 changes=0 code=ad120857bba0                                                         
+ T13230   DEATH          #4027 credit exhausted; age=289 offspring=2                                                            
+ T13226   DEATH          #4029 credit exhausted; age=273 offspring=1                                                            
+ T13223   BIRTH          #4099 <- #4043 G42 changes=0 code=75643082259e                                                         
+ T13223   BIRTH          #4098 <- #4064 G27 changes=0 code=65e68cd435bc                                                         
+ T13217   DEATH          #4080 credit exhausted; age=43 offspring=0                                                             
+ T13214   BIRTH          #4097 <- #3997 G40 changes=0 code=ad120857bba0                                                         
+ T13213   DEATH          #3782 credit exhausted; age=1277 offspring=2                                                           
+ T13213   BIRTH          #4096 <- #4049 G39 changes=0 code=ad120857bba0                                                         
+ T13212   BIRTH          #4095 <- #3939 G35 changes=0 code=65e68cd435bc                                                         
+ T13211   DEATH          #4009 credit exhausted; age=358 offspring=0                                                            
+ T13211   BIRTH          #4094 <- #3931 G43 changes=0 code=75643082259e                                                         
+ T13210   DEATH          #3773 credit exhausted; age=1312 offspring=7                                                           
+ T13209   DEATH          #4078 credit exhausted; age=43 offspring=0                                                             
+ T13209   BIRTH          #4093 <- #3873 G39 changes=0 code=ad120857bba0                                                         
+ T13205   BIRTH          #4092 <- #4036 G27 changes=3 code=4db9a2fe4e0e                                                         
+ T13205   BIRTH          #4091 <- #3881 G42 changes=0 code=75643082259e                                                         
+ T13204   BIRTH          #4090 <- #4066 G40 changes=0 code=75643082259e                                                         
+ T13204   BIRTH          #4089 <- #3919 G25 changes=0 code=65e68cd435bc                                                         
+ T13204   BIRTH          #4088 <- #3927 G39 changes=0 code=75643082259e                                                         
+ T13203   DEATH          #4046 credit exhausted; age=181 offspring=0                                                            
+ T13202   DEATH          #3994 credit exhausted; age=402 offspring=4                                                            
+ T13201   DEATH          #4026 credit exhausted; age=266 offspring=0                                                            
+ T13200   DEATH          #3967 credit exhausted; age=515 offspring=1                                                            
+ T13200   DEMAND_SHIFT   {"weights":[[5,1,4],[8,1,1],[5,4,1],[5,1,4]]}                                                          
+ T13197   DEATH          #4058 credit exhausted; age=114 offspring=0                                                            
+ T13196   BIRTH          #4087 <- #4048 G40 changes=0 code=ad120857bba0                                                         
+ T13195   DEATH          #3979 credit exhausted; age=463 offspring=0                                                            
+ T13192   BIRTH          #4086 <- #4074 G32 changes=0 code=65e68cd435bc                                                         
+ T13192   BIRTH          #4085 <- #3903 G41 changes=0 code=75643082259e                                                         
+ T13191   DEATH          #4050 credit exhausted; age=144 offspring=0                                                            
+ T13191   BIRTH          #4084 <- #4034 G25 changes=0 code=65e68cd435bc                                                         
+--------------------------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                                   

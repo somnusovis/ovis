@@ -1,0 +1,19 @@
+# 架构验证用的最小配置(测试中快速前向)
+model:
+  arch: relation_transformer
+  layers: 2
+  hidden_size: 64
+  num_heads: 2
+  hash_buckets: 1024
+  max_actions: 16
+  max_entities: 32
+  dropout: 0.0
+  learning_rate: 0.005
+
+agent:
+  max_steps: 10
+  invalid_action_limit: 3
+  budget_chars: 2048
+
+security:
+  granted_permissions: [read, query]

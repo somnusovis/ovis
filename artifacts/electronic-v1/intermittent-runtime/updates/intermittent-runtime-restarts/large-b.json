@@ -1,0 +1,10 @@
+{
+  "service": "ovis-electronic-large-b.service",
+  "before_tick": 249896,
+  "after_tick": 249907,
+  "old_pid": 2936,
+  "new_pid": 4840,
+  "expected_fingerprint": "1e7889799f84adacebd02403bc29a146b052a7fa2ef79935fc28b35470240416",
+  "actual_fingerprint": "1e7889799f84adacebd02403bc29a146b052a7fa2ef79935fc28b35470240416",
+  "exact_continuation_match": true
+}

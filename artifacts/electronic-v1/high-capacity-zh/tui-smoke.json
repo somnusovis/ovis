@@ -1,0 +1,22 @@
+{
+  "pty_program_page": true,
+  "pty_resource_page": true,
+  "pty_heredity_page": true,
+  "pty_ancestor_path": true,
+  "keyboard_pause_resume": true,
+  "viewer_detach_keeps_world_running": true,
+  "paused_tick": 3031,
+  "after_detach_tick": 3040,
+  "host": {
+    "rss_mb": 29.89,
+    "cpu_percent": 80.1,
+    "disk_mb": 9.22,
+    "free_mb": 62060,
+    "rss_limit_mb": 768,
+    "disk_limit_mb": 8192,
+    "platform": "posix",
+    "hostname": "<host-name>",
+    "python": "3.10.12",
+    "sampled_at": 1790677041.9917967
+  }
+}

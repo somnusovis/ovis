@@ -1,0 +1,831 @@
+{
+  "sampled_at": 1790870106.0567083,
+  "resources": {
+    "original": {
+      "valid_samples": 149,
+      "first_tick": 102208,
+      "last_tick": 442224,
+      "rss_range": [
+        23.55,
+        26.77
+      ],
+      "cpu_range": [
+        2.0,
+        9.0
+      ]
+    },
+    "seed-7": {
+      "valid_samples": 149,
+      "first_tick": 0,
+      "last_tick": 340032,
+      "rss_range": [
+        20.79,
+        25.57
+      ],
+      "cpu_range": [
+        0.0,
+        8.0
+      ]
+    },
+    "seed-19": {
+      "valid_samples": 149,
+      "first_tick": 0,
+      "last_tick": 340016,
+      "rss_range": [
+        20.89,
+        25.38
+      ],
+      "cpu_range": [
+        0.0,
+        8.5
+      ]
+    }
+  },
+  "trajectory": [
+    {
+      "tick": 0,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 12,
+      "total": 12
+    },
+    {
+      "tick": 0,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 12,
+      "total": 12
+    },
+    {
+      "tick": 0,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "count": 12,
+      "total": 12
+    },
+    {
+      "tick": 21251,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 53,
+      "total": 124
+    },
+    {
+      "tick": 21251,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        3,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 73,
+      "total": 119
+    },
+    {
+      "tick": 21251,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 55,
+      "total": 121
+    },
+    {
+      "tick": 42502,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 75,
+      "total": 127
+    },
+    {
+      "tick": 42502,
+      "world": "seed-7",
+      "code": [
+        1,
+        2,
+        5,
+        3,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 80,
+      "total": 117
+    },
+    {
+      "tick": 42502,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 86,
+      "total": 126
+    },
+    {
+      "tick": 63753,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 80,
+      "total": 130
+    },
+    {
+      "tick": 63753,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        3,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 38,
+      "total": 116
+    },
+    {
+      "tick": 63753,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 73,
+      "total": 127
+    },
+    {
+      "tick": 85004,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 79,
+      "total": 125
+    },
+    {
+      "tick": 85004,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        3,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 91,
+      "total": 125
+    },
+    {
+      "tick": 85004,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 76,
+      "total": 126
+    },
+    {
+      "tick": 106255,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 77,
+      "total": 130
+    },
+    {
+      "tick": 106255,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        3,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 67,
+      "total": 123
+    },
+    {
+      "tick": 106255,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 78,
+      "total": 128
+    },
+    {
+      "tick": 127506,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 73,
+      "total": 129
+    },
+    {
+      "tick": 127506,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        3,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 82,
+      "total": 124
+    },
+    {
+      "tick": 127506,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 79,
+      "total": 125
+    },
+    {
+      "tick": 148757,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 70,
+      "total": 125
+    },
+    {
+      "tick": 148757,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        3,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 37,
+      "total": 115
+    },
+    {
+      "tick": 148757,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 79,
+      "total": 131
+    },
+    {
+      "tick": 170008,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 74,
+      "total": 125
+    },
+    {
+      "tick": 170008,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        3,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 73,
+      "total": 122
+    },
+    {
+      "tick": 170008,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 81,
+      "total": 131
+    },
+    {
+      "tick": 191259,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 65,
+      "total": 123
+    },
+    {
+      "tick": 191259,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        3,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 59,
+      "total": 117
+    },
+    {
+      "tick": 191259,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 71,
+      "total": 126
+    },
+    {
+      "tick": 212510,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 75,
+      "total": 128
+    },
+    {
+      "tick": 212510,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        3,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 48,
+      "total": 121
+    },
+    {
+      "tick": 212510,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 72,
+      "total": 129
+    },
+    {
+      "tick": 233761,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 86,
+      "total": 126
+    },
+    {
+      "tick": 233761,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        2,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 77,
+      "total": 127
+    },
+    {
+      "tick": 233761,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 74,
+      "total": 132
+    },
+    {
+      "tick": 255012,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 80,
+      "total": 124
+    },
+    {
+      "tick": 255012,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        2,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 67,
+      "total": 122
+    },
+    {
+      "tick": 255012,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 69,
+      "total": 130
+    },
+    {
+      "tick": 276263,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 75,
+      "total": 118
+    },
+    {
+      "tick": 276263,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        2,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 65,
+      "total": 121
+    },
+    {
+      "tick": 276263,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 65,
+      "total": 129
+    },
+    {
+      "tick": 297514,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 79,
+      "total": 122
+    },
+    {
+      "tick": 297514,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        2,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 64,
+      "total": 123
+    },
+    {
+      "tick": 297514,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 76,
+      "total": 133
+    },
+    {
+      "tick": 318765,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 82,
+      "total": 129
+    },
+    {
+      "tick": 318765,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        2,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 66,
+      "total": 120
+    },
+    {
+      "tick": 318765,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 69,
+      "total": 124
+    },
+    {
+      "tick": 340016,
+      "world": "original",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 79,
+      "total": 124
+    },
+    {
+      "tick": 340016,
+      "world": "seed-7",
+      "code": [
+        11,
+        2,
+        5,
+        2,
+        11,
+        7,
+        6,
+        1,
+        9,
+        10
+      ],
+      "count": 58,
+      "total": 123
+    },
+    {
+      "tick": 340016,
+      "world": "seed-19",
+      "code": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "count": 79,
+      "total": 129
+    }
+  ],
+  "source": "ancestry birth/death records"
+}

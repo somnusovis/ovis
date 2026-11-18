@@ -1,0 +1,42 @@
+OVIS | ELECTRONIC LIFE | RUNNING | ATTACHED VIEWER                                                                              
+T 13,232 committed | alive 125/192 | G44 | genotypes 26 | mutated births 355                                                    
+Born 4,100  Ended 3,975  Executed 13,000,938  Verified outputs 1,096,042                                                        
+--------------------------------------------------------------------------------------------------------------------------------
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                                              
+--------------------------------------------------------------------------------------------------------------------------------
+RECENT LINEAGE  (complete ancestry retained in the database)                                                                    
+     ID   Parent    Gen   Born    Ended   Changes  Children  Genotype                                                           
+   4100     3997     40  13232   alive      0         0   ad120857bba0                                                          
+   4099     4043     42  13223   alive      0         0   75643082259e                                                          
+   4098     4064     27  13223   alive      0         0   65e68cd435bc                                                          
+   4097     3997     40  13214   alive      0         0   ad120857bba0                                                          
+   4096     4049     39  13213   alive      0         0   ad120857bba0                                                          
+   4095     3939     35  13212   alive      0         0   65e68cd435bc                                                          
+   4094     3931     43  13211   alive      0         0   75643082259e                                                          
+   4093     3873     39  13209   alive      0         0   ad120857bba0                                                          
+   4092     4036     27  13205   alive      3         0   4db9a2fe4e0e                                                          
+   4091     3881     42  13205   alive      0         0   75643082259e                                                          
+   4090     4066     40  13204   alive      0         0   75643082259e                                                          
+   4089     3919     25  13204   alive      0         0   65e68cd435bc                                                          
+   4088     3927     39  13204   alive      0         0   75643082259e                                                          
+   4087     4048     40  13196   alive      0         0   ad120857bba0                                                          
+   4086     4074     32  13192   alive      0         0   65e68cd435bc                                                          
+   4085     3903     41  13192   alive      0         0   75643082259e                                                          
+   4084     4034     25  13191   alive      0         0   65e68cd435bc                                                          
+   4083     3997     40  13187   alive      0         0   ad120857bba0                                                          
+   4082     4073     36  13182   alive      0         0   65e68cd435bc                                                          
+   4081     4049     39  13177   alive      0         0   ad120857bba0                                                          
+   4080     4047     32  13174   13217      7         0   74a8efa823c3                                                          
+   4079     4066     40  13166   alive      1         0   4d7b810ac322                                                          
+   4078     3952     43  13166   13209      0         0   ad120857bba0                                                          
+   4077     3945     26  13162   alive      0         0   65e68cd435bc                                                          
+   4076     4013     40  13158   alive      0         0   75643082259e                                                          
+   4075     4027     30  13143   alive      0         0   65e68cd435bc                                                          
+   4074     3993     31  13143   alive      0         1   65e68cd435bc                                                          
+   4073     3939     35  13133   alive      0         1   65e68cd435bc                                                          
+   4072     3879     38  13127   alive      0         0   ad120857bba0                                                          
+   4071     4048     40  13124   alive      0         0   ad120857bba0                                                          
+   4070     4034     25  13123   alive      0         0   65e68cd435bc                                                          
+--------------------------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                                   

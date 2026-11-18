@@ -1,0 +1,15 @@
+{
+  "tool_id": "process.inspect",
+  "description": "Inspect process details (all top processes, or one by pid)",
+  "version": "1.0",
+  "entry": "get_process.py",
+  "permissions": ["query"],
+  "risk_level": "low",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "pid": {"type": "integer", "description": "Process id; omit to list top processes"}
+    },
+    "required": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "existing_python_changes": [
+    "bridge/tests/test_brain.py",
+    "simulation/tests/test_runtime.py"
+  ],
+  "electronic_source": {
+    "simulation/electronic/core.py": "34b4221163cc5e44680487bd071314b72d1d61236cd344f962c1195c83641d09",
+    "simulation/electronic/runtime.py": "e104faf61573e82dcf4a0260c553b4404c46631133842a6612c2530600305201",
+    "simulation/electronic/storage.py": "e685bcc8ff1c35ffcc5e2e314144e282cd2563e2244e575b4a8f2465f1521493",
+    "simulation/electronic/tui.py": "f62d7392eea35a78f678ff3af7aaae397e57ed021f4694bbf5677ce5e323d9b2",
+    "simulation/electronic/__init__.py": "db4013317a0f86c63c7fa38932b1b35c2a4e2fc73453dc5fbb83c72a446895e9",
+    "simulation/electronic/__main__.py": "0b71a03c23023a4647dc209990cf50217b6309205d1ed5ca957874582faaf696"
+  }
+}

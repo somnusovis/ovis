@@ -1,0 +1,38 @@
+OVIS | ELECTRONIC LIFE | PAUSED | ATTACHED VIEWER                                                               
+T 4,680 committed | alive 125/192 | G28 | genotypes 20 | mutated births 150                                     
+Born 1,690  Ended 1,565  Executed 4,529,638  Verified outputs 324,263                                           
+----------------------------------------------------------------------------------------------------------------
+[1] WORLD   [2] PROGRAM   [3] LINEAGE   [4] EVENTS   [5] RESOURCES                                              
+----------------------------------------------------------------------------------------------------------------
+PROGRAM #43   parent=29   G2   zone=4                                                                           
+Credit 93.960   age 4660 ticks   offspring 0   verified 3221                                                    
+IP=2  A=200 B=1 R=201  last=XOR  request=XOR                                                                    
+Copy head 8/8  reserved=10  buffer=[1, 2, 5, 6, 7, 8, 1, 10]                                                    
+                                                                                                                
+ > = next instruction; * = differs from parent's same address                                                   
+ ADDR  OPCODE       PARENT                                                                                      
+   00  READ           READ                                                                                      
+   01  XOR            XOR                                                                                       
+ > 02  EMIT           EMIT                                                                                      
+   03  RESERVE        RESERVE                                                                                   
+   04  COPY           COPY                                                                                      
+   05  COPY_LOOP      COPY_LOOP                                                                                 
+   06  READ           READ                                                                                      
+   07  RESTART        RESTART                                                                                   
+                                                                                                                
+j/k: select previous/next living program. Initial program is not a learned brain.                               
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+                                                                                                                
+----------------------------------------------------------------------------------------------------------------
+Space pause | +/- speed | s save | e export | j/k select | [/] scroll                                           
+q: detach (world continues) | Engineered seed; evolution remains under study.                                   

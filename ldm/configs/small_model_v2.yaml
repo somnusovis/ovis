@@ -1,0 +1,49 @@
+# Phase 10 §十六/§十七:Dataset v2(domain randomization)训练配置。
+# 与 small_model.yaml 唯一差别:训练数据指向 data_v2/(补 LIST_DIRECTORY + FIND_FILE.suffix)。
+model:
+  arch: relation_transformer
+  layers: 6
+  hidden_size: 256
+  num_heads: 4
+  ffn_multiplier: 10
+  hash_buckets: 4096
+  max_actions: 16
+  max_entities: 64
+  dropout: 0.1
+  learning_rate: 0.001
+  bc_target_weight: 0.5
+  bc_args_weight: 0.25
+  tool_ids:
+    - filesystem.list
+    - filesystem.stat
+    - filesystem.read
+    - process.list
+    - process.inspect
+    - network.sockets
+    - network.interfaces
+    - runtime.list
+    - service.list
+
+agent:
+  max_steps: 20
+  invalid_action_limit: 3
+  budget_chars: 4096
+  max_history_steps: 5
+
+executor:
+  default_timeout_s: 5
+  max_output_bytes: 65536
+
+security:
+  granted_permissions: [read, query]
+  sandbox_roots_env: LDM_SANDBOX_ROOTS
+  command_whitelist_env: LDM_ALLOWED_COMMANDS
+
+# §十七 EXP-B:Dataset v2 训练(不含错题回灌)
+training:
+  epochs: 4
+  batch_size: 64
+  seed: 20260919
+  hard_ratio: 0.0
+  train_data: data_v2/train.jsonl
+  valid_data: data_v2/valid.jsonl

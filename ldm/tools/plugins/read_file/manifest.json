@@ -1,0 +1,17 @@
+{
+  "tool_id": "filesystem.read",
+  "description": "Read a text file (UTF-8) within the sandbox roots",
+  "version": "1.0",
+  "entry": "read_file.py",
+  "permissions": ["read"],
+  "risk_level": "low",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "path": {"type": "string", "description": "File path (absolute or relative to cwd)"},
+      "offset": {"type": "integer", "description": "Byte offset to start reading from"},
+      "limit": {"type": "integer", "description": "Max bytes to read"}
+    },
+    "required": ["path"]
+  }
+}

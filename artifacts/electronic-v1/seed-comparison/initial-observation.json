@@ -1,0 +1,1259 @@
+{
+  "started_at": 1790632922.5824986,
+  "sampled_at": 1790633106.7412815,
+  "elapsed_hours": 0.05115521748860677,
+  "target_hours": 24,
+  "window_elapsed": false,
+  "worlds": {
+    "original": {
+      "tick": 103672,
+      "last_id": 30882,
+      "identity": {
+        "config": {
+          "bank_capacity": 60.0,
+          "child_credit": 16.0,
+          "cpu_slots": 1536,
+          "credit_cap": 100.0,
+          "divide_cost": 2.0,
+          "founders": 12,
+          "initial_credit": 40.0,
+          "instruction_cost": 0.04,
+          "max_genome": 48,
+          "max_population": 192,
+          "memory_rent": 0.004,
+          "memory_words": 4096,
+          "min_genome": 4,
+          "mutation_enabled": true,
+          "mutation_rate": 0.012,
+          "quantum": 8,
+          "season_ticks": 1200,
+          "seed": 20260928,
+          "supply_per_zone": 12.0,
+          "task_reward": 6.0,
+          "zones": 4
+        },
+        "rules": "electronic-substrate-1"
+      },
+      "fingerprint": "6fb21840a1b46f4ac4aa7d5ba3b55bbd4229cca117483f6c0fcda2333b09e49b",
+      "metrics": {
+        "tick": 103672,
+        "alive": 130,
+        "births": 30882,
+        "deaths": 30752,
+        "mutated_births": 2501,
+        "descendant_births": 30870,
+        "max_generation": 278,
+        "living_generation": 278,
+        "genotypes": 21,
+        "diversity": 2.41537,
+        "memory_used": 1676,
+        "memory_limit": 4096,
+        "cpu_used": 1032,
+        "cpu_limit": 1536,
+        "instructions": 104280062,
+        "services": 10065973,
+        "credits": 4256.776,
+        "credits_issued": 4976202.000000096,
+        "credits_spent": 4972425.227356477,
+        "credits_lost": 0.0,
+        "initial_credits": 480.0,
+        "births_tick": 1,
+        "deaths_tick": 0,
+        "services_tick": 105,
+        "mean_length": 6.83
+      },
+      "runtime": {
+        "pid": 4213,
+        "status": "running",
+        "error": "",
+        "rate": 8.0,
+        "heartbeat": 1790633105.6943638,
+        "started_at": 1790609604.3762155,
+        "committed_tick": 103664,
+        "host": {
+          "rss_mb": 26.77,
+          "cpu_percent": 3.5,
+          "disk_mb": 18.79,
+          "free_mb": 62590,
+          "rss_limit_mb": 256,
+          "disk_limit_mb": 512,
+          "platform": "posix",
+          "hostname": "<host-name>",
+          "python": "3.10.12",
+          "sampled_at": 1790633105.694355
+        },
+        "resumed": true
+      },
+      "types": [
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            9
+          ],
+          "count": 75
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            1,
+            7,
+            4,
+            9,
+            5
+          ],
+          "count": 21
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            11,
+            7,
+            9
+          ],
+          "count": 6
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            11,
+            9
+          ],
+          "count": 4
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            8,
+            7,
+            9
+          ],
+          "count": 4
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            12,
+            7,
+            9
+          ],
+          "count": 2
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            1,
+            7,
+            9
+          ],
+          "count": 2
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            3,
+            7,
+            9
+          ],
+          "count": 2
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            7,
+            7,
+            9
+          ],
+          "count": 2
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            1,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            11,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            10,
+            7,
+            14,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            13,
+            7,
+            1,
+            7,
+            4,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            9,
+            7,
+            1,
+            7,
+            4,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            7,
+            7,
+            1,
+            7,
+            4,
+            9,
+            9
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            13,
+            7,
+            9
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            0,
+            7,
+            9
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            13,
+            7,
+            1,
+            7,
+            4,
+            9,
+            5
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            2,
+            9
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            5,
+            7,
+            9
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            12,
+            9
+          ],
+          "count": 1
+        }
+      ],
+      "mutants_since_baseline": {
+        "changed": 33,
+        "reproduced": 0,
+        "alive_childless": 3,
+        "ended_childless": 30,
+        "identical_child": 0,
+        "identical_child_reproduced": 0
+      }
+    },
+    "seed-7": {
+      "tick": 1472,
+      "last_id": 731,
+      "identity": {
+        "config": {
+          "bank_capacity": 60.0,
+          "child_credit": 16.0,
+          "cpu_slots": 1536,
+          "credit_cap": 100.0,
+          "divide_cost": 2.0,
+          "founders": 12,
+          "initial_credit": 40.0,
+          "instruction_cost": 0.04,
+          "max_genome": 48,
+          "max_population": 192,
+          "memory_rent": 0.004,
+          "memory_words": 4096,
+          "min_genome": 4,
+          "mutation_enabled": true,
+          "mutation_rate": 0.012,
+          "quantum": 8,
+          "season_ticks": 1200,
+          "seed": 7,
+          "supply_per_zone": 12.0,
+          "task_reward": 6.0,
+          "zones": 4
+        },
+        "rules": "electronic-substrate-1"
+      },
+      "fingerprint": "5be3a3f1cf1a7ca9ceea6a716f77b77757851ec1486195c05785bf4ffc16b769",
+      "metrics": {
+        "tick": 1472,
+        "alive": 115,
+        "births": 731,
+        "deaths": 616,
+        "mutated_births": 68,
+        "descendant_births": 719,
+        "max_generation": 17,
+        "living_generation": 16,
+        "genotypes": 11,
+        "diversity": 0.98622,
+        "memory_used": 2505,
+        "memory_limit": 4096,
+        "cpu_used": 920,
+        "cpu_limit": 1536,
+        "instructions": 1354418,
+        "services": 80200,
+        "credits": 2235.036,
+        "credits_issued": 70536.0,
+        "credits_spent": 68780.96400083434,
+        "credits_lost": 0.0,
+        "initial_credits": 480.0,
+        "births_tick": 0,
+        "deaths_tick": 0,
+        "services_tick": 55,
+        "mean_length": 9.95
+      },
+      "runtime": {
+        "pid": 5299,
+        "status": "running",
+        "error": "",
+        "rate": 8.0,
+        "heartbeat": 1790633104.754959,
+        "started_at": 1790632922.342634,
+        "committed_tick": 1456,
+        "host": {
+          "rss_mb": 23.42,
+          "cpu_percent": 3.5,
+          "disk_mb": 4.7,
+          "free_mb": 62590,
+          "rss_limit_mb": 256,
+          "disk_limit_mb": 512,
+          "platform": "posix",
+          "hostname": "<host-name>",
+          "python": "3.10.12",
+          "sampled_at": 1790633104.7549517
+        },
+        "resumed": false
+      },
+      "types": [
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            11,
+            7,
+            6,
+            1,
+            9,
+            10
+          ],
+          "count": 99
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            11,
+            7,
+            13,
+            1,
+            9,
+            10
+          ],
+          "count": 6
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            11,
+            7,
+            4,
+            1,
+            9,
+            10
+          ],
+          "count": 2
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            6,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            3
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            3,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            13,
+            2,
+            5,
+            6,
+            11,
+            7,
+            6,
+            1,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            7,
+            13,
+            1,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            11,
+            11,
+            7,
+            6,
+            1,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            11,
+            7,
+            6,
+            1,
+            9,
+            6
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            5,
+            2,
+            5,
+            6,
+            11,
+            7,
+            4,
+            1,
+            9,
+            10
+          ],
+          "count": 1
+        }
+      ],
+      "mutants_since_baseline": {
+        "changed": 68,
+        "reproduced": 14,
+        "alive_childless": 6,
+        "ended_childless": 48,
+        "identical_child": 14,
+        "identical_child_reproduced": 11
+      }
+    },
+    "seed-19": {
+      "tick": 1472,
+      "last_id": 636,
+      "identity": {
+        "config": {
+          "bank_capacity": 60.0,
+          "child_credit": 16.0,
+          "cpu_slots": 1536,
+          "credit_cap": 100.0,
+          "divide_cost": 2.0,
+          "founders": 12,
+          "initial_credit": 40.0,
+          "instruction_cost": 0.04,
+          "max_genome": 48,
+          "max_population": 192,
+          "memory_rent": 0.004,
+          "memory_words": 4096,
+          "min_genome": 4,
+          "mutation_enabled": true,
+          "mutation_rate": 0.012,
+          "quantum": 8,
+          "season_ticks": 1200,
+          "seed": 19,
+          "supply_per_zone": 12.0,
+          "task_reward": 6.0,
+          "zones": 4
+        },
+        "rules": "electronic-substrate-1"
+      },
+      "fingerprint": "90189c9bc4d5eca78ad1bd8f7e1ad9bce4b30d024824a8bc83926a80e538ea08",
+      "metrics": {
+        "tick": 1472,
+        "alive": 123,
+        "births": 636,
+        "deaths": 513,
+        "mutated_births": 52,
+        "descendant_births": 624,
+        "max_generation": 11,
+        "living_generation": 11,
+        "genotypes": 10,
+        "diversity": 1.56536,
+        "memory_used": 1801,
+        "memory_limit": 4096,
+        "cpu_used": 984,
+        "cpu_limit": 1536,
+        "instructions": 1407482,
+        "services": 77530,
+        "credits": 2587.4,
+        "credits_issued": 70560.00000000001,
+        "credits_spent": 68452.60000055256,
+        "credits_lost": 0.0,
+        "initial_credits": 480.0,
+        "births_tick": 1,
+        "deaths_tick": 1,
+        "services_tick": 84,
+        "mean_length": 7.2
+      },
+      "runtime": {
+        "pid": 5300,
+        "status": "running",
+        "error": "",
+        "rate": 8.0,
+        "heartbeat": 1790633104.754959,
+        "started_at": 1790632922.3483129,
+        "committed_tick": 1456,
+        "host": {
+          "rss_mb": 23.14,
+          "cpu_percent": 3.0,
+          "disk_mb": 4.65,
+          "free_mb": 62590,
+          "rss_limit_mb": 256,
+          "disk_limit_mb": 512,
+          "platform": "posix",
+          "hostname": "<host-name>",
+          "python": "3.10.12",
+          "sampled_at": 1790633104.7549517
+        },
+        "resumed": false
+      },
+      "types": [
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "count": 80
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "count": 29
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            9
+          ],
+          "count": 4
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            7,
+            9,
+            10
+          ],
+          "count": 3
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
+          "count": 2
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            8
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            14,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            0,
+            10
+          ],
+          "count": 1
+        }
+      ],
+      "mutants_since_baseline": {
+        "changed": 52,
+        "reproduced": 8,
+        "alive_childless": 8,
+        "ended_childless": 36,
+        "identical_child": 7,
+        "identical_child_reproduced": 4
+      }
+    }
+  },
+  "equal_tick_comparison": {
+    "tick": 1472,
+    "populations": {
+      "original": [
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "count": 54
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "count": 30
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            1,
+            7,
+            14,
+            9,
+            10
+          ],
+          "count": 26
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            7,
+            14,
+            9,
+            10
+          ],
+          "count": 2
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "count": 2
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            1,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            11,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            7,
+            9,
+            10
+          ],
+          "count": 1
+        }
+      ],
+      "seed-7": [
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            11,
+            7,
+            6,
+            1,
+            9,
+            10
+          ],
+          "count": 99
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            11,
+            7,
+            13,
+            1,
+            9,
+            10
+          ],
+          "count": 6
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            11,
+            7,
+            4,
+            1,
+            9,
+            10
+          ],
+          "count": 2
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            11,
+            11,
+            7,
+            6,
+            1,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            7,
+            13,
+            1,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            11,
+            7,
+            6,
+            1,
+            9,
+            6
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            3,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            3
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            6,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            5,
+            2,
+            5,
+            6,
+            11,
+            7,
+            4,
+            1,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            13,
+            2,
+            5,
+            6,
+            11,
+            7,
+            6,
+            1,
+            9,
+            10
+          ],
+          "count": 1
+        }
+      ],
+      "seed-19": [
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "count": 80
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "count": 29
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            9
+          ],
+          "count": 4
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            7,
+            9,
+            10
+          ],
+          "count": 3
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
+          "count": 2
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            14,
+            9,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            0,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            8
+          ],
+          "count": 1
+        },
+        {
+          "code": [
+            1,
+            2,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "count": 1
+        }
+      ]
+    }
+  },
+  "coverage": {
+    "original": {
+      "samples": 3,
+      "max_gap_seconds": 104.6,
+      "errors": 0,
+      "nonrunning_samples": 0,
+      "stalled_intervals": 0
+    },
+    "seed-7": {
+      "samples": 3,
+      "max_gap_seconds": 104.6,
+      "errors": 0,
+      "nonrunning_samples": 0,
+      "stalled_intervals": 0
+    },
+    "seed-19": {
+      "samples": 3,
+      "max_gap_seconds": 104.6,
+      "errors": 0,
+      "nonrunning_samples": 0,
+      "stalled_intervals": 0
+    }
+  },
+  "alerts": [],
+  "note": "Elapsed time is not proof of uninterrupted execution or adaptation."
+}

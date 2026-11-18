@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ldm"
+version = "0.1.0"
+description = "Local Decision Model (LDM) — 模块化本地决策模型 Agent 系统(按 deep-research-report.md 方案实现)"
+readme = "ldm/README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.5",
+    "psutil>=5.9",
+    "PyYAML>=6.0",
+    "numpy>=1.24",          # life/ 生命层依赖(numpy 是 life 的硬依赖,不是可选)
+]
+
+[project.optional-dependencies]
+model = ["torch>=2.0"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+ldm = "ldm.cli.ldm_cli:main"
+ldm-train = "ldm.training.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ldm*", "dataset_generator*", "life*", "soft_environment*", "simulation*", "bridge*"]
+
+[tool.setuptools.package-data]
+"ldm.tools.plugins" = ["*/manifest.json", "*/schema.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["ldm/tests", "dataset_generator/tests", "life/tests", "soft_environment/tests", "simulation/tests", "bridge/tests"]
+addopts = "-q"

@@ -1,0 +1,562 @@
+{
+  "rules": "electronic-substrate-2.2",
+  "tick": 40992,
+  "fingerprint": "67d7e36fa5a40fb0cd4302fc979f91356abbc1448e90e9d491c67c46668c6bb9",
+  "alive": 251,
+  "births": 17912,
+  "basal_births": 15656,
+  "structural_births": 348,
+  "memory_stages": 43605,
+  "memory_services": 0,
+  "packet_stages": 0,
+  "fragments_exchanged": 0,
+  "lengths": {
+    "12": 250,
+    "13": 1
+  },
+  "long_alive": 251,
+  "long_with_verified_inserted_word_executed": 222,
+  "insertion_living": {
+    "carriers": 222,
+    "active_carriers": 222,
+    "origins": 2,
+    "max_retained_depth": 27
+  },
+  "verified_basal_insertions": 319,
+  "unresolved_insertions": 29,
+  "dominant": {
+    "count": 120,
+    "share": 0.478088,
+    "genotype": "05350e11f199",
+    "length": 12,
+    "morphology": {
+      "id": "77a18cff15",
+      "architecture": "感-忆-分-感-算-序-感-算-出-感-迁-算",
+      "collapsed_architecture": "感-忆-分-感-算-序-感-算-出-感-迁-算",
+      "role": "迁移／即时服务体",
+      "length": 12,
+      "unique_ops": 7,
+      "module_transitions": 11,
+      "has_private_state": true,
+      "conditional_control": false,
+      "temporal_capable": false,
+      "task_io": true,
+      "staged_task_capable": true,
+      "packet_receive": false,
+      "packet_transform": false,
+      "packet_send": false,
+      "fragment_sender": false,
+      "fragment_exchange": false,
+      "replication_modules": false,
+      "evolvable_copy_geometry": false,
+      "mobile": true
+    },
+    "members_with_verified_inserted_word_executed": 120,
+    "sample": {
+      "id": 14676,
+      "generation": 43,
+      "successes": 791,
+      "offspring": 28,
+      "offspring_modes": {
+        "basal": 28
+      },
+      "ip_counts": [
+        5874,
+        5874,
+        5874,
+        5874,
+        5874,
+        5874,
+        5874,
+        5874,
+        5874,
+        5874,
+        5874,
+        5874
+      ],
+      "traced_insertions": [
+        {
+          "origin": 2221,
+          "address": 10,
+          "word": 8139,
+          "depth": 17,
+          "executions": 5874
+        }
+      ]
+    },
+    "instructions": [
+      {
+        "address": 0,
+        "opcode": "SENSE",
+        "arg": 0
+      },
+      {
+        "address": 1,
+        "opcode": "STORE",
+        "arg": 0
+      },
+      {
+        "address": 2,
+        "opcode": "DIVIDE",
+        "arg": -12
+      },
+      {
+        "address": 3,
+        "opcode": "SENSE",
+        "arg": 0
+      },
+      {
+        "address": 4,
+        "opcode": "XOR",
+        "arg": 0
+      },
+      {
+        "address": 5,
+        "opcode": "TASK_NEXT",
+        "arg": -12
+      },
+      {
+        "address": 6,
+        "opcode": "SENSE",
+        "arg": 0
+      },
+      {
+        "address": 7,
+        "opcode": "XOR",
+        "arg": 0
+      },
+      {
+        "address": 8,
+        "opcode": "EMIT",
+        "arg": -12
+      },
+      {
+        "address": 9,
+        "opcode": "SENSE",
+        "arg": 64
+      },
+      {
+        "address": 10,
+        "opcode": "HOP",
+        "arg": -53
+      },
+      {
+        "address": 11,
+        "opcode": "XOR",
+        "arg": 0
+      }
+    ]
+  },
+  "sample_lineage": [
+    {
+      "id": 14676,
+      "parent": 14079,
+      "birth_mode": "basal",
+      "born": 32181,
+      "genotype": "05350e11f199",
+      "offspring": 28,
+      "length": 12
+    },
+    {
+      "id": 14079,
+      "parent": 13799,
+      "birth_mode": "basal",
+      "born": 30645,
+      "genotype": "05350e11f199",
+      "offspring": 21,
+      "length": 12
+    },
+    {
+      "id": 13799,
+      "parent": 12348,
+      "birth_mode": "basal",
+      "born": 30005,
+      "genotype": "05350e11f199",
+      "offspring": 7,
+      "length": 12
+    },
+    {
+      "id": 12348,
+      "parent": 10230,
+      "birth_mode": "basal",
+      "born": 26165,
+      "genotype": "05350e11f199",
+      "offspring": 23,
+      "length": 12
+    },
+    {
+      "id": 10230,
+      "parent": 10046,
+      "birth_mode": "basal",
+      "born": 20661,
+      "genotype": "59a41002cf4d",
+      "offspring": 25,
+      "length": 12
+    },
+    {
+      "id": 10046,
+      "parent": 9286,
+      "birth_mode": "basal",
+      "born": 20277,
+      "genotype": "59a41002cf4d",
+      "offspring": 16,
+      "length": 12
+    },
+    {
+      "id": 9286,
+      "parent": 8796,
+      "birth_mode": "basal",
+      "born": 18357,
+      "genotype": "59a41002cf4d",
+      "offspring": 26,
+      "length": 12
+    },
+    {
+      "id": 8796,
+      "parent": 7290,
+      "birth_mode": "basal",
+      "born": 17205,
+      "genotype": "59a41002cf4d",
+      "offspring": 26,
+      "length": 12
+    },
+    {
+      "id": 7290,
+      "parent": 7049,
+      "birth_mode": "basal",
+      "born": 13237,
+      "genotype": "5ba7417d9673",
+      "offspring": 21,
+      "length": 12
+    },
+    {
+      "id": 7049,
+      "parent": 6442,
+      "birth_mode": "basal",
+      "born": 12597,
+      "genotype": "5ba7417d9673",
+      "offspring": 29,
+      "length": 12
+    },
+    {
+      "id": 6442,
+      "parent": 5834,
+      "birth_mode": "basal",
+      "born": 11061,
+      "genotype": "5ba7417d9673",
+      "offspring": 21,
+      "length": 12
+    },
+    {
+      "id": 5834,
+      "parent": 5627,
+      "birth_mode": "basal",
+      "born": 9525,
+      "genotype": "4f80384c8843",
+      "offspring": 12,
+      "length": 12
+    },
+    {
+      "id": 5627,
+      "parent": 5163,
+      "birth_mode": "basal",
+      "born": 9013,
+      "genotype": "4f80384c8843",
+      "offspring": 4,
+      "length": 12
+    },
+    {
+      "id": 5163,
+      "parent": 3119,
+      "birth_mode": "basal",
+      "born": 7989,
+      "genotype": "4f80384c8843",
+      "offspring": 3,
+      "length": 12
+    },
+    {
+      "id": 3119,
+      "parent": 2977,
+      "birth_mode": "basal",
+      "born": 2741,
+      "genotype": "4f80384c8843",
+      "offspring": 40,
+      "length": 12
+    },
+    {
+      "id": 2977,
+      "parent": 2606,
+      "birth_mode": "basal",
+      "born": 2357,
+      "genotype": "4f80384c8843",
+      "offspring": 10,
+      "length": 12
+    },
+    {
+      "id": 2606,
+      "parent": 2221,
+      "birth_mode": "basal",
+      "born": 1461,
+      "genotype": "4f80384c8843",
+      "offspring": 26,
+      "length": 12
+    },
+    {
+      "id": 2221,
+      "parent": 1638,
+      "birth_mode": "basal",
+      "born": 949,
+      "genotype": "4f80384c8843",
+      "offspring": 26,
+      "length": 12
+    },
+    {
+      "id": 1638,
+      "parent": 1627,
+      "birth_mode": "programmed",
+      "born": 565,
+      "genotype": "b89a33351fe1",
+      "offspring": 19,
+      "length": 11
+    },
+    {
+      "id": 1627,
+      "parent": 1487,
+      "birth_mode": "programmed",
+      "born": 561,
+      "genotype": "e9a39c0b984f",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 1487,
+      "parent": 1473,
+      "birth_mode": "programmed",
+      "born": 491,
+      "genotype": "93da1a5896fa",
+      "offspring": 2,
+      "length": 11
+    },
+    {
+      "id": 1473,
+      "parent": 1450,
+      "birth_mode": "programmed",
+      "born": 487,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 1450,
+      "parent": 1372,
+      "birth_mode": "programmed",
+      "born": 479,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 1372,
+      "parent": 1346,
+      "birth_mode": "programmed",
+      "born": 448,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 1346,
+      "parent": 1256,
+      "birth_mode": "programmed",
+      "born": 440,
+      "genotype": "93da1a5896fa",
+      "offspring": 2,
+      "length": 11
+    },
+    {
+      "id": 1256,
+      "parent": 1241,
+      "birth_mode": "programmed",
+      "born": 397,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 1241,
+      "parent": 1214,
+      "birth_mode": "programmed",
+      "born": 389,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 1214,
+      "parent": 1167,
+      "birth_mode": "programmed",
+      "born": 377,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 1167,
+      "parent": 967,
+      "birth_mode": "programmed",
+      "born": 361,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 967,
+      "parent": 920,
+      "birth_mode": "programmed",
+      "born": 279,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 920,
+      "parent": 766,
+      "birth_mode": "programmed",
+      "born": 259,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 766,
+      "parent": 636,
+      "birth_mode": "programmed",
+      "born": 212,
+      "genotype": "93da1a5896fa",
+      "offspring": 3,
+      "length": 11
+    },
+    {
+      "id": 636,
+      "parent": 536,
+      "birth_mode": "programmed",
+      "born": 177,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 536,
+      "parent": 426,
+      "birth_mode": "programmed",
+      "born": 146,
+      "genotype": "93da1a5896fa",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 426,
+      "parent": 412,
+      "birth_mode": "programmed",
+      "born": 107,
+      "genotype": "93da1a5896fa",
+      "offspring": 2,
+      "length": 11
+    },
+    {
+      "id": 412,
+      "parent": 398,
+      "birth_mode": "programmed",
+      "born": 103,
+      "genotype": "93da1a5896fa",
+      "offspring": 2,
+      "length": 11
+    },
+    {
+      "id": 398,
+      "parent": 357,
+      "birth_mode": "programmed",
+      "born": 99,
+      "genotype": "d3330a1c6129",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 357,
+      "parent": 228,
+      "birth_mode": "programmed",
+      "born": 87,
+      "genotype": "d3330a1c6129",
+      "offspring": 2,
+      "length": 11
+    },
+    {
+      "id": 228,
+      "parent": 174,
+      "birth_mode": "programmed",
+      "born": 48,
+      "genotype": "d3330a1c6129",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 174,
+      "parent": 137,
+      "birth_mode": "programmed",
+      "born": 36,
+      "genotype": "d3330a1c6129",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 137,
+      "parent": 70,
+      "birth_mode": "programmed",
+      "born": 28,
+      "genotype": "d3330a1c6129",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 70,
+      "parent": 23,
+      "birth_mode": "programmed",
+      "born": 12,
+      "genotype": "d3330a1c6129",
+      "offspring": 1,
+      "length": 11
+    },
+    {
+      "id": 23,
+      "parent": 15,
+      "birth_mode": "programmed",
+      "born": 4,
+      "genotype": "d3330a1c6129",
+      "offspring": 3,
+      "length": 11
+    },
+    {
+      "id": 15,
+      "parent": null,
+      "birth_mode": "engineered",
+      "born": 0,
+      "genotype": "d3330a1c6129",
+      "offspring": 3,
+      "length": 11
+    }
+  ],
+  "host": {
+    "cpu_percent": 14.8,
+    "cpu_seconds": 27.16,
+    "disk_limit_mb": 2048,
+    "disk_mb": 295.7,
+    "free_mb": 56999,
+    "hostname": "<host-name>",
+    "platform": "posix",
+    "python": "3.10.12",
+    "rss_limit_mb": 512,
+    "rss_mb": 38.5,
+    "sampled_at": 1790970751.4074922
+  },
+  "interpretation": "An engineered substrate with observed inheritance and execution. Dominance alone does not prove causally superior adaptation or open-ended evolution."
+}

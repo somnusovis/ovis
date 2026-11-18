@@ -1,0 +1,64 @@
+{
+  "project": {
+    "version": "electronic-substrate-3.0-eps",
+    "seed": 20261024,
+    "mode": "canary",
+    "external_llm_enabled": false,
+    "transformer_enabled": false,
+    "backprop_enabled": false
+  },
+  "budget": {
+    "checkpoint_every_world_ticks": 100,
+    "keep_checkpoints": 2,
+    "max_events_in_memory": 10000,
+    "soft_rss_mb": 1024,
+    "hard_rss_mb": 1800
+  },
+  "world": {
+    "num_signals": 4,
+    "num_actions": 3,
+    "noise_prob": 0.05,
+    "reward_gain": 0.5,
+    "penalty": 0.3,
+    "action_cost": 0.05,
+    "rest_gain": 0.15,
+    "energy_start": 20.0,
+    "energy_floor": 0.0,
+    "rule_shift_tick": 500,
+    "observation_schema": 1,
+    "outcome_schema": 1
+  },
+  "runtime": {
+    "predictor_kind": "counting",
+    "temperature": 1.0,
+    "max_experience": 4096,
+    "score_window": 256,
+    "error_gate_scale": 2.0,
+    "readout_sharpness": 6.0,
+    "readout_source": "drive"
+  },
+  "experiment": {
+    "smoke_seeds": [
+      11,
+      29,
+      47
+    ],
+    "formal_seed_count": 10,
+    "rule_shift_tick": 500,
+    "log_predictions": true,
+    "log_full_spike_raster": false
+  },
+  "brain": {
+    "num_neurons": 256,
+    "connection_probability": 0.08,
+    "microsteps_per_world_tick": 4,
+    "plasticity_mode": "predictive_error",
+    "learning_rate": 0.05,
+    "eligibility_decay": 0.95,
+    "prediction_neurons_per_channel": 3,
+    "prediction_bias": 0.18,
+    "homeostasis_enabled": false,
+    "structured_readout_projection": true,
+    "prediction_adaptation_scale": 0.25
+  }
+}

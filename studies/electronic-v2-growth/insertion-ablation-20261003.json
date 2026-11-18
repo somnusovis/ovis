@@ -1,0 +1,1119 @@
+{
+  "rule": "electronic-substrate-2.2",
+  "mode": "disposable matched insertion ablation, not persistent VM evidence",
+  "source_selection": "offspring>0, marker depth, offspring, services, lowest id",
+  "ablation": "replace exact traced word by NOP at same address; preserve length and tape",
+  "base_config": {
+    "seed": 20261002,
+    "founders": 16,
+    "max_population": 384,
+    "memory_words": 16384,
+    "cpu_slots": 3072,
+    "quantum": 8,
+    "zones": 4,
+    "tape_words": 16,
+    "min_genome": 4,
+    "max_genome": 96,
+    "max_fragment_words": 24,
+    "packet_capacity": 96,
+    "packet_payload_words": 12,
+    "packet_ttl": 24,
+    "packet_send_limit": 64,
+    "trace_edge_limit": 32,
+    "private_tape_enabled": true,
+    "tape_inheritance_enabled": true,
+    "stateful_tasks_enabled": true,
+    "packets_enabled": true,
+    "fragment_exchange_enabled": true,
+    "variable_copy_enabled": true,
+    "supply_per_zone": 18.0,
+    "bank_capacity": 120.0,
+    "task_reward": 7.0,
+    "instruction_cost": 0.03,
+    "memory_rent": 0.001,
+    "initial_credit": 48.0,
+    "credit_cap": 128.0,
+    "child_credit": 12.0,
+    "divide_cost": 1.5,
+    "packet_credit": 1.0,
+    "packet_delivery_reward": 2.0,
+    "packet_stage_reward": 0.75,
+    "fragment_delivery_reward": 0.75,
+    "memory_task_reward": 14.0,
+    "memory_stage_reward": 2.0,
+    "mutation_rate": 0.008,
+    "tape_mutation_rate": 0.004,
+    "mutation_enabled": true,
+    "season_ticks": 1600,
+    "task_window": 12,
+    "temporal_delay": 2,
+    "checkpoint_interval": 16,
+    "basal_replication_interval": 128,
+    "basal_replication_threshold": 64.0,
+    "basal_replication_enabled": true,
+    "structural_mutation_rate": 0.02
+  },
+  "source_seeds": [
+    20261007,
+    20261019
+  ],
+  "trial_seeds": [
+    20261103,
+    20261119
+  ],
+  "source_ticks": 5000,
+  "trial_ticks": 2000,
+  "candidates": [
+    {
+      "candidate": {
+        "source_seed": 20261007,
+        "source_tick": 5000,
+        "source_world_fingerprint": "30cca0c2465b35d340859b89b989fe72e63ede1114827bc02f4208a6aac7189b",
+        "source_alive": 276,
+        "source_insertion_evidence": {
+          "carriers": 17,
+          "active_carriers": 17,
+          "origins": 5,
+          "max_retained_depth": 3,
+          "verified_insertions": 32,
+          "unresolved_insertions": 10,
+          "insertions_with_executed_word": 27,
+          "executed_carrier_count": 44,
+          "insertions_with_executed_service_carrier": 24,
+          "insertions_with_executed_reproducer": 2,
+          "insertions_with_active_retained_parent": 2,
+          "verified_retained_descendant_births": 19,
+          "insertions_with_grandchild_retention": 1,
+          "insertions_with_active_lineage_at_1000_ticks": 2,
+          "insertions_with_active_lineage_at_2000_ticks": 2
+        },
+        "organism": 3164,
+        "generation": 7,
+        "offspring": 2,
+        "services": 55,
+        "genotype": "604da26fd7be",
+        "code": [
+          2816,
+          2048,
+          3328,
+          404,
+          5888
+        ],
+        "tape": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "marker": {
+          "origin": 2115,
+          "birth_tick": 1770,
+          "address": 3,
+          "word": 404,
+          "opcode": "LIT",
+          "argument": -108,
+          "retained_depth": 2,
+          "executions": 662
+        }
+      },
+      "trials": [
+        {
+          "trial_seed": 20261103,
+          "swap": 0,
+          "sham": false,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.511479,
+          "total_instructions": 3254375,
+          "intact": {
+            "alive": 143,
+            "births": 434,
+            "birth_modes": {
+              "basal": 434
+            },
+            "basal_births_retaining_test_word": 434,
+            "program_ticks": 209731,
+            "births_per_1000_program_ticks": 2.069317,
+            "instructions": 1675841,
+            "task_services": 20370,
+            "task_services_per_1000_instructions": 12.155091,
+            "task_reward": 60676.021,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5735.805
+          },
+          "ablated": {
+            "alive": 116,
+            "births": 398,
+            "birth_modes": {
+              "basal": 398
+            },
+            "basal_births_retaining_test_word": 398,
+            "program_ticks": 197521,
+            "births_per_1000_program_ticks": 2.014976,
+            "instructions": 1578534,
+            "task_services": 19818,
+            "task_services_per_1000_instructions": 12.554687,
+            "task_reward": 56656.817,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4945.832
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 117,
+              "ablated_alive": 123,
+              "intact_original_word_executed_alive": 117
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 143,
+              "ablated_alive": 116,
+              "intact_original_word_executed_alive": 143
+            }
+          ],
+          "fingerprint": "45d374e5bd19aac9fe0d9adcd258dadf99b6d2812aa74f06f5244c6280712d28"
+        },
+        {
+          "trial_seed": 20261103,
+          "swap": 1,
+          "sham": false,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.488521,
+          "total_instructions": 3254375,
+          "intact": {
+            "alive": 116,
+            "births": 398,
+            "birth_modes": {
+              "basal": 398
+            },
+            "basal_births_retaining_test_word": 398,
+            "program_ticks": 197521,
+            "births_per_1000_program_ticks": 2.014976,
+            "instructions": 1578534,
+            "task_services": 19818,
+            "task_services_per_1000_instructions": 12.554687,
+            "task_reward": 56656.817,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4945.832
+          },
+          "ablated": {
+            "alive": 143,
+            "births": 434,
+            "birth_modes": {
+              "basal": 434
+            },
+            "basal_births_retaining_test_word": 434,
+            "program_ticks": 209731,
+            "births_per_1000_program_ticks": 2.069317,
+            "instructions": 1675841,
+            "task_services": 20370,
+            "task_services_per_1000_instructions": 12.155091,
+            "task_reward": 60676.021,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5735.805
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 123,
+              "ablated_alive": 117,
+              "intact_original_word_executed_alive": 123
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 116,
+              "ablated_alive": 143,
+              "intact_original_word_executed_alive": 116
+            }
+          ],
+          "fingerprint": "c035aafc508eeac52c15eace705b0360bbfeb7002ea1ee53556a7f8fcf6ec858"
+        },
+        {
+          "trial_seed": 20261119,
+          "swap": 0,
+          "sham": false,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.504397,
+          "total_instructions": 3288307,
+          "intact": {
+            "alive": 125,
+            "births": 437,
+            "birth_modes": {
+              "basal": 437
+            },
+            "basal_births_retaining_test_word": 437,
+            "program_ticks": 207702,
+            "births_per_1000_program_ticks": 2.103976,
+            "instructions": 1659835,
+            "task_services": 20283,
+            "task_services_per_1000_instructions": 12.219889,
+            "task_reward": 59260.856,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4839.091
+          },
+          "ablated": {
+            "alive": 136,
+            "births": 413,
+            "birth_modes": {
+              "basal": 413
+            },
+            "basal_births_retaining_test_word": 413,
+            "program_ticks": 203782,
+            "births_per_1000_program_ticks": 2.026676,
+            "instructions": 1628472,
+            "task_services": 20403,
+            "task_services_per_1000_instructions": 12.528923,
+            "task_reward": 58770.249,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5407.574
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 125,
+              "ablated_alive": 122,
+              "intact_original_word_executed_alive": 125
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 125,
+              "ablated_alive": 136,
+              "intact_original_word_executed_alive": 125
+            }
+          ],
+          "fingerprint": "2fcda214a3e3e7921db8b7113663449b7020b1126569ecffb8d035543f41fb8a"
+        },
+        {
+          "trial_seed": 20261119,
+          "swap": 1,
+          "sham": false,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.495603,
+          "total_instructions": 3288307,
+          "intact": {
+            "alive": 136,
+            "births": 413,
+            "birth_modes": {
+              "basal": 413
+            },
+            "basal_births_retaining_test_word": 413,
+            "program_ticks": 203782,
+            "births_per_1000_program_ticks": 2.026676,
+            "instructions": 1628472,
+            "task_services": 20403,
+            "task_services_per_1000_instructions": 12.528923,
+            "task_reward": 58770.249,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5407.574
+          },
+          "ablated": {
+            "alive": 125,
+            "births": 437,
+            "birth_modes": {
+              "basal": 437
+            },
+            "basal_births_retaining_test_word": 437,
+            "program_ticks": 207702,
+            "births_per_1000_program_ticks": 2.103976,
+            "instructions": 1659835,
+            "task_services": 20283,
+            "task_services_per_1000_instructions": 12.219889,
+            "task_reward": 59260.856,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4839.091
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 122,
+              "ablated_alive": 125,
+              "intact_original_word_executed_alive": 122
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 136,
+              "ablated_alive": 125,
+              "intact_original_word_executed_alive": 136
+            }
+          ],
+          "fingerprint": "4696127a494f141537fd33bbb08b4ab3b4bbe08c545bb77ef56b83b709187a4c"
+        }
+      ],
+      "sham_trials": [
+        {
+          "trial_seed": 20261103,
+          "swap": 0,
+          "sham": true,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.511479,
+          "total_instructions": 3254375,
+          "intact": {
+            "alive": 143,
+            "births": 434,
+            "birth_modes": {
+              "basal": 434
+            },
+            "basal_births_retaining_test_word": 434,
+            "program_ticks": 209731,
+            "births_per_1000_program_ticks": 2.069317,
+            "instructions": 1675841,
+            "task_services": 20370,
+            "task_services_per_1000_instructions": 12.155091,
+            "task_reward": 60676.021,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5735.805
+          },
+          "ablated": {
+            "alive": 116,
+            "births": 398,
+            "birth_modes": {
+              "basal": 398
+            },
+            "basal_births_retaining_test_word": 398,
+            "program_ticks": 197521,
+            "births_per_1000_program_ticks": 2.014976,
+            "instructions": 1578534,
+            "task_services": 19818,
+            "task_services_per_1000_instructions": 12.554687,
+            "task_reward": 56656.817,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4945.832
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 117,
+              "ablated_alive": 123,
+              "intact_original_word_executed_alive": 117
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 143,
+              "ablated_alive": 116,
+              "intact_original_word_executed_alive": 143
+            }
+          ],
+          "fingerprint": "7a463218b804ce008dddcd844ed5bda2e8c1eafafc613ed44a00af6e44227722"
+        },
+        {
+          "trial_seed": 20261103,
+          "swap": 1,
+          "sham": true,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.488521,
+          "total_instructions": 3254375,
+          "intact": {
+            "alive": 116,
+            "births": 398,
+            "birth_modes": {
+              "basal": 398
+            },
+            "basal_births_retaining_test_word": 398,
+            "program_ticks": 197521,
+            "births_per_1000_program_ticks": 2.014976,
+            "instructions": 1578534,
+            "task_services": 19818,
+            "task_services_per_1000_instructions": 12.554687,
+            "task_reward": 56656.817,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4945.832
+          },
+          "ablated": {
+            "alive": 143,
+            "births": 434,
+            "birth_modes": {
+              "basal": 434
+            },
+            "basal_births_retaining_test_word": 434,
+            "program_ticks": 209731,
+            "births_per_1000_program_ticks": 2.069317,
+            "instructions": 1675841,
+            "task_services": 20370,
+            "task_services_per_1000_instructions": 12.155091,
+            "task_reward": 60676.021,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5735.805
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 123,
+              "ablated_alive": 117,
+              "intact_original_word_executed_alive": 123
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 116,
+              "ablated_alive": 143,
+              "intact_original_word_executed_alive": 116
+            }
+          ],
+          "fingerprint": "7a463218b804ce008dddcd844ed5bda2e8c1eafafc613ed44a00af6e44227722"
+        },
+        {
+          "trial_seed": 20261119,
+          "swap": 0,
+          "sham": true,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.504397,
+          "total_instructions": 3288307,
+          "intact": {
+            "alive": 125,
+            "births": 437,
+            "birth_modes": {
+              "basal": 437
+            },
+            "basal_births_retaining_test_word": 437,
+            "program_ticks": 207702,
+            "births_per_1000_program_ticks": 2.103976,
+            "instructions": 1659835,
+            "task_services": 20283,
+            "task_services_per_1000_instructions": 12.219889,
+            "task_reward": 59260.856,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4839.091
+          },
+          "ablated": {
+            "alive": 136,
+            "births": 413,
+            "birth_modes": {
+              "basal": 413
+            },
+            "basal_births_retaining_test_word": 413,
+            "program_ticks": 203782,
+            "births_per_1000_program_ticks": 2.026676,
+            "instructions": 1628472,
+            "task_services": 20403,
+            "task_services_per_1000_instructions": 12.528923,
+            "task_reward": 58770.249,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5407.574
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 125,
+              "ablated_alive": 122,
+              "intact_original_word_executed_alive": 125
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 125,
+              "ablated_alive": 136,
+              "intact_original_word_executed_alive": 125
+            }
+          ],
+          "fingerprint": "c05046e67fca06afd9e94834aca211ad2c02ac9cbbf66788a1a412b1979dc0f8"
+        },
+        {
+          "trial_seed": 20261119,
+          "swap": 1,
+          "sham": true,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.495603,
+          "total_instructions": 3288307,
+          "intact": {
+            "alive": 136,
+            "births": 413,
+            "birth_modes": {
+              "basal": 413
+            },
+            "basal_births_retaining_test_word": 413,
+            "program_ticks": 203782,
+            "births_per_1000_program_ticks": 2.026676,
+            "instructions": 1628472,
+            "task_services": 20403,
+            "task_services_per_1000_instructions": 12.528923,
+            "task_reward": 58770.249,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5407.574
+          },
+          "ablated": {
+            "alive": 125,
+            "births": 437,
+            "birth_modes": {
+              "basal": 437
+            },
+            "basal_births_retaining_test_word": 437,
+            "program_ticks": 207702,
+            "births_per_1000_program_ticks": 2.103976,
+            "instructions": 1659835,
+            "task_services": 20283,
+            "task_services_per_1000_instructions": 12.219889,
+            "task_reward": 59260.856,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4839.091
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 122,
+              "ablated_alive": 125,
+              "intact_original_word_executed_alive": 122
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 136,
+              "ablated_alive": 125,
+              "intact_original_word_executed_alive": 136
+            }
+          ],
+          "fingerprint": "c05046e67fca06afd9e94834aca211ad2c02ac9cbbf66788a1a412b1979dc0f8"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "source_seed": 20261019,
+        "source_tick": 5000,
+        "source_world_fingerprint": "dbecdc1a03b131d3a995e0d1c5fbc0bd9169a16d8153c03896d3eb4d28e1f104",
+        "source_alive": 198,
+        "source_insertion_evidence": {
+          "carriers": 6,
+          "active_carriers": 6,
+          "origins": 3,
+          "max_retained_depth": 1,
+          "verified_insertions": 16,
+          "unresolved_insertions": 16,
+          "insertions_with_executed_word": 14,
+          "executed_carrier_count": 23,
+          "insertions_with_executed_service_carrier": 13,
+          "insertions_with_executed_reproducer": 1,
+          "insertions_with_active_retained_parent": 1,
+          "verified_retained_descendant_births": 9,
+          "insertions_with_grandchild_retention": 0,
+          "insertions_with_active_lineage_at_1000_ticks": 2,
+          "insertions_with_active_lineage_at_2000_ticks": 1
+        },
+        "organism": 2391,
+        "generation": 19,
+        "offspring": 9,
+        "services": 159,
+        "genotype": "428ed12de1a0",
+        "code": [
+          2816,
+          2048,
+          3328,
+          1254,
+          5888
+        ],
+        "tape": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          64,
+          0,
+          0,
+          0
+        ],
+        "marker": {
+          "origin": 2391,
+          "birth_tick": 3113,
+          "address": 3,
+          "word": 1254,
+          "opcode": "SEEK",
+          "argument": -26,
+          "retained_depth": 0,
+          "executions": 3019
+        }
+      },
+      "trials": [
+        {
+          "trial_seed": 20261103,
+          "swap": 0,
+          "sham": false,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.511479,
+          "total_instructions": 3254375,
+          "intact": {
+            "alive": 143,
+            "births": 434,
+            "birth_modes": {
+              "basal": 434
+            },
+            "basal_births_retaining_test_word": 434,
+            "program_ticks": 209731,
+            "births_per_1000_program_ticks": 2.069317,
+            "instructions": 1675841,
+            "task_services": 20370,
+            "task_services_per_1000_instructions": 12.155091,
+            "task_reward": 60676.021,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5735.805
+          },
+          "ablated": {
+            "alive": 116,
+            "births": 398,
+            "birth_modes": {
+              "basal": 398
+            },
+            "basal_births_retaining_test_word": 398,
+            "program_ticks": 197521,
+            "births_per_1000_program_ticks": 2.014976,
+            "instructions": 1578534,
+            "task_services": 19818,
+            "task_services_per_1000_instructions": 12.554687,
+            "task_reward": 56656.817,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4945.832
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 117,
+              "ablated_alive": 123,
+              "intact_original_word_executed_alive": 117
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 143,
+              "ablated_alive": 116,
+              "intact_original_word_executed_alive": 143
+            }
+          ],
+          "fingerprint": "eebf0093eef4625fafd46660b70f1aee5624170724fd689284214e030e5e3d00"
+        },
+        {
+          "trial_seed": 20261103,
+          "swap": 1,
+          "sham": false,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.488521,
+          "total_instructions": 3254375,
+          "intact": {
+            "alive": 116,
+            "births": 398,
+            "birth_modes": {
+              "basal": 398
+            },
+            "basal_births_retaining_test_word": 398,
+            "program_ticks": 197521,
+            "births_per_1000_program_ticks": 2.014976,
+            "instructions": 1578534,
+            "task_services": 19818,
+            "task_services_per_1000_instructions": 12.554687,
+            "task_reward": 56656.817,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4945.832
+          },
+          "ablated": {
+            "alive": 143,
+            "births": 434,
+            "birth_modes": {
+              "basal": 434
+            },
+            "basal_births_retaining_test_word": 434,
+            "program_ticks": 209731,
+            "births_per_1000_program_ticks": 2.069317,
+            "instructions": 1675841,
+            "task_services": 20370,
+            "task_services_per_1000_instructions": 12.155091,
+            "task_reward": 60676.021,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5735.805
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 123,
+              "ablated_alive": 117,
+              "intact_original_word_executed_alive": 123
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 116,
+              "ablated_alive": 143,
+              "intact_original_word_executed_alive": 116
+            }
+          ],
+          "fingerprint": "6f3bccaa34cde5853d93a31aac1f5e9cfa06dd89fed538a0e266c30056b8ed10"
+        },
+        {
+          "trial_seed": 20261119,
+          "swap": 0,
+          "sham": false,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.504397,
+          "total_instructions": 3288307,
+          "intact": {
+            "alive": 125,
+            "births": 437,
+            "birth_modes": {
+              "basal": 437
+            },
+            "basal_births_retaining_test_word": 437,
+            "program_ticks": 207702,
+            "births_per_1000_program_ticks": 2.103976,
+            "instructions": 1659835,
+            "task_services": 20283,
+            "task_services_per_1000_instructions": 12.219889,
+            "task_reward": 59260.856,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4839.091
+          },
+          "ablated": {
+            "alive": 136,
+            "births": 413,
+            "birth_modes": {
+              "basal": 413
+            },
+            "basal_births_retaining_test_word": 413,
+            "program_ticks": 203782,
+            "births_per_1000_program_ticks": 2.026676,
+            "instructions": 1628472,
+            "task_services": 20403,
+            "task_services_per_1000_instructions": 12.528923,
+            "task_reward": 58770.249,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5407.574
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 125,
+              "ablated_alive": 122,
+              "intact_original_word_executed_alive": 125
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 125,
+              "ablated_alive": 136,
+              "intact_original_word_executed_alive": 125
+            }
+          ],
+          "fingerprint": "7708bb7138bcfca48d1d8cde6112954f1dfdc248129b38c88b228f6c16d9ee34"
+        },
+        {
+          "trial_seed": 20261119,
+          "swap": 1,
+          "sham": false,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.495603,
+          "total_instructions": 3288307,
+          "intact": {
+            "alive": 136,
+            "births": 413,
+            "birth_modes": {
+              "basal": 413
+            },
+            "basal_births_retaining_test_word": 413,
+            "program_ticks": 203782,
+            "births_per_1000_program_ticks": 2.026676,
+            "instructions": 1628472,
+            "task_services": 20403,
+            "task_services_per_1000_instructions": 12.528923,
+            "task_reward": 58770.249,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5407.574
+          },
+          "ablated": {
+            "alive": 125,
+            "births": 437,
+            "birth_modes": {
+              "basal": 437
+            },
+            "basal_births_retaining_test_word": 437,
+            "program_ticks": 207702,
+            "births_per_1000_program_ticks": 2.103976,
+            "instructions": 1659835,
+            "task_services": 20283,
+            "task_services_per_1000_instructions": 12.219889,
+            "task_reward": 59260.856,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4839.091
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 122,
+              "ablated_alive": 125,
+              "intact_original_word_executed_alive": 122
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 136,
+              "ablated_alive": 125,
+              "intact_original_word_executed_alive": 136
+            }
+          ],
+          "fingerprint": "bf925402d297a135d2d17c65b8e18d5602f5e304da8357a250010f4c2a361a05"
+        }
+      ],
+      "sham_trials": [
+        {
+          "trial_seed": 20261103,
+          "swap": 0,
+          "sham": true,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.511479,
+          "total_instructions": 3254375,
+          "intact": {
+            "alive": 143,
+            "births": 434,
+            "birth_modes": {
+              "basal": 434
+            },
+            "basal_births_retaining_test_word": 434,
+            "program_ticks": 209731,
+            "births_per_1000_program_ticks": 2.069317,
+            "instructions": 1675841,
+            "task_services": 20370,
+            "task_services_per_1000_instructions": 12.155091,
+            "task_reward": 60676.021,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5735.805
+          },
+          "ablated": {
+            "alive": 116,
+            "births": 398,
+            "birth_modes": {
+              "basal": 398
+            },
+            "basal_births_retaining_test_word": 398,
+            "program_ticks": 197521,
+            "births_per_1000_program_ticks": 2.014976,
+            "instructions": 1578534,
+            "task_services": 19818,
+            "task_services_per_1000_instructions": 12.554687,
+            "task_reward": 56656.817,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4945.832
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 117,
+              "ablated_alive": 123,
+              "intact_original_word_executed_alive": 117
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 143,
+              "ablated_alive": 116,
+              "intact_original_word_executed_alive": 143
+            }
+          ],
+          "fingerprint": "00c8a0528c73c2f64071be75f5339e87c49ae0b865338c76cb18988bc56c540f"
+        },
+        {
+          "trial_seed": 20261103,
+          "swap": 1,
+          "sham": true,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.488521,
+          "total_instructions": 3254375,
+          "intact": {
+            "alive": 116,
+            "births": 398,
+            "birth_modes": {
+              "basal": 398
+            },
+            "basal_births_retaining_test_word": 398,
+            "program_ticks": 197521,
+            "births_per_1000_program_ticks": 2.014976,
+            "instructions": 1578534,
+            "task_services": 19818,
+            "task_services_per_1000_instructions": 12.554687,
+            "task_reward": 56656.817,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4945.832
+          },
+          "ablated": {
+            "alive": 143,
+            "births": 434,
+            "birth_modes": {
+              "basal": 434
+            },
+            "basal_births_retaining_test_word": 434,
+            "program_ticks": 209731,
+            "births_per_1000_program_ticks": 2.069317,
+            "instructions": 1675841,
+            "task_services": 20370,
+            "task_services_per_1000_instructions": 12.155091,
+            "task_reward": 60676.021,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5735.805
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 123,
+              "ablated_alive": 117,
+              "intact_original_word_executed_alive": 123
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 116,
+              "ablated_alive": 143,
+              "intact_original_word_executed_alive": 116
+            }
+          ],
+          "fingerprint": "00c8a0528c73c2f64071be75f5339e87c49ae0b865338c76cb18988bc56c540f"
+        },
+        {
+          "trial_seed": 20261119,
+          "swap": 0,
+          "sham": true,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.504397,
+          "total_instructions": 3288307,
+          "intact": {
+            "alive": 125,
+            "births": 437,
+            "birth_modes": {
+              "basal": 437
+            },
+            "basal_births_retaining_test_word": 437,
+            "program_ticks": 207702,
+            "births_per_1000_program_ticks": 2.103976,
+            "instructions": 1659835,
+            "task_services": 20283,
+            "task_services_per_1000_instructions": 12.219889,
+            "task_reward": 59260.856,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4839.091
+          },
+          "ablated": {
+            "alive": 136,
+            "births": 413,
+            "birth_modes": {
+              "basal": 413
+            },
+            "basal_births_retaining_test_word": 413,
+            "program_ticks": 203782,
+            "births_per_1000_program_ticks": 2.026676,
+            "instructions": 1628472,
+            "task_services": 20403,
+            "task_services_per_1000_instructions": 12.528923,
+            "task_reward": 58770.249,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5407.574
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 125,
+              "ablated_alive": 122,
+              "intact_original_word_executed_alive": 125
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 125,
+              "ablated_alive": 136,
+              "intact_original_word_executed_alive": 125
+            }
+          ],
+          "fingerprint": "f64c6551a8d03905a505ce96886e9bf7daa986c62024614f72fb5f09e765bac7"
+        },
+        {
+          "trial_seed": 20261119,
+          "swap": 1,
+          "sham": true,
+          "ticks": 2000,
+          "intact_lineage_share_auc": 0.495603,
+          "total_instructions": 3288307,
+          "intact": {
+            "alive": 136,
+            "births": 413,
+            "birth_modes": {
+              "basal": 413
+            },
+            "basal_births_retaining_test_word": 413,
+            "program_ticks": 203782,
+            "births_per_1000_program_ticks": 2.026676,
+            "instructions": 1628472,
+            "task_services": 20403,
+            "task_services_per_1000_instructions": 12.528923,
+            "task_reward": 58770.249,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 5407.574
+          },
+          "ablated": {
+            "alive": 125,
+            "births": 437,
+            "birth_modes": {
+              "basal": 437
+            },
+            "basal_births_retaining_test_word": 437,
+            "program_ticks": 207702,
+            "births_per_1000_program_ticks": 2.103976,
+            "instructions": 1659835,
+            "task_services": 20283,
+            "task_services_per_1000_instructions": 12.219889,
+            "task_reward": 59260.856,
+            "memory_stages": 0,
+            "packet_stages": 0,
+            "living_credit": 4839.091
+          },
+          "milestones": [
+            {
+              "tick": 1000,
+              "intact_alive": 122,
+              "ablated_alive": 125,
+              "intact_original_word_executed_alive": 122
+            },
+            {
+              "tick": 2000,
+              "intact_alive": 136,
+              "ablated_alive": 125,
+              "intact_original_word_executed_alive": 136
+            }
+          ],
+          "fingerprint": "f64c6551a8d03905a505ce96886e9bf7daa986c62024614f72fb5f09e765bac7"
+        }
+      ]
+    }
+  ],
+  "interpretation": "A local instruction effect in a finite engineered assay is not proof of long-term adaptation or open-ended evolution."
+}

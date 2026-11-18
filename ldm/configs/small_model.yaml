@@ -1,0 +1,54 @@
+# 模型规模配置(方案 1 节模型规模表 / 4 节参数规模配置)
+# 10M(Tiny)档:6 层 x 256 隐藏维度,4 头,约 10M 参数,FP32 显存 <= 2GB
+model:
+  arch: relation_transformer
+  layers: 6
+  hidden_size: 256
+  num_heads: 4
+  ffn_multiplier: 10
+  hash_buckets: 4096
+  max_actions: 16
+  max_entities: 64
+  dropout: 0.1
+  learning_rate: 0.001
+  # 联合损失权重: total = action + target_weight*target + args_weight*args_key
+  bc_target_weight: 0.5
+  bc_args_weight: 0.25
+  # 工具词表(dataset_generator/tools/registry.py 顺序;action 0 = finish)
+  tool_ids:
+    - filesystem.list
+    - filesystem.stat
+    - filesystem.read
+    - process.list
+    - process.inspect
+    - network.sockets
+    - network.interfaces
+    - runtime.list
+    - service.list
+
+# Agent 主循环(运行时)
+agent:
+  max_steps: 20
+  invalid_action_limit: 3
+  budget_chars: 4096
+  max_history_steps: 5
+
+# 执行器
+executor:
+  default_timeout_s: 5
+  max_output_bytes: 65536
+
+# 安全策略:默认只授只读/查询权限;execute 需显式开启
+security:
+  granted_permissions: [read, query]
+  sandbox_roots_env: LDM_SANDBOX_ROOTS
+  command_whitelist_env: LDM_ALLOWED_COMMANDS
+
+# Phase 9 正式训练配置(runs/exp_large_001)
+training:
+  epochs: 4
+  batch_size: 64
+  seed: 20260919
+  hard_ratio: 0.0          # 第一轮训练不混入错题(错题回灌单独统计)
+  train_data: data/train.jsonl
+  valid_data: data/valid.jsonl

@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "path": {"type": "string"},
+    "depth": {"type": "integer"},
+    "max_entries": {"type": "integer"}
+  },
+  "required": []
+}

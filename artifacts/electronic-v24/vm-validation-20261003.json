@@ -1,0 +1,80 @@
+{
+  "date": "2026-10-03",
+  "scope": "new isolated v2.4 canary; existing v1/v2.2/v2.3 worlds preserved",
+  "target": {
+    "os": "Ubuntu 22.04.5",
+    "python": "3.10.12",
+    "cpu_logical": 2,
+    "memory_total_gib": 7.709,
+    "memory_available_gib_at_preflight": 6.225,
+    "disk_free_gib_at_preflight": 54.786
+  },
+  "artifact": {
+    "path": "artifacts/electronic-v24/ovis-electronic-v24.zip",
+    "sha256": "b3d938b4fe480172a75268fe2c72e72049cc2745065a10485147f018b9fea0c6",
+    "manifest_entries": 30,
+    "manifest_mismatches": []
+  },
+  "study": {
+    "path": "studies/electronic-v24-growth/placement-20261003.json",
+    "sha256": "a1d6690c8b9ba0a8f0a54163775cea4ded745cb9e9f38a4fd6bc3f1c57e00a95"
+  },
+  "vm_package_tests": {
+    "command": "python -B -m pytest simulation/tests/test_electronic_v24.py -q -p no:cacheprovider",
+    "passed": 13,
+    "failed": 0,
+    "seconds": 0.75
+  },
+  "identity": {
+    "rules": "electronic-substrate-2.4",
+    "format": "ovis-electronic-v24",
+    "schema": 3,
+    "instruction_set_sha256": "57d12678c16eb8078fd29d5bbd8ae2a81eb3770cc9b7fba2b3a7aec732a6b7e4",
+    "config_sha256": "c94492064c0c1f0af699d49cfcb6094e9b2b7faf6ebc4fc89c11608aac37de9f"
+  },
+  "recovery_check": {
+    "committed_tick_before_restart": 400,
+    "runtime_log_resumed": true,
+    "runtime_log_resumed_tick": 409,
+    "committed_tick_after_restart_sample": 432
+  },
+  "final_sample": {
+    "committed_tick": 2960,
+    "fingerprint": "e62c109524bbe82bcded3cc7a093dd695790135d619bcde388406f1fd3f621f7",
+    "alive": 269,
+    "genotypes": 38,
+    "heredity_types": 78,
+    "morphologies": 23,
+    "max_generation": 49,
+    "queued_packets": 0,
+    "credit_ledger_error": 0.000004363
+  },
+  "service": {
+    "name": "ovis-electronic-v24-canary.service",
+    "active_state": "active",
+    "sub_state": "running",
+    "main_pid_at_sample": 6490,
+    "memory_current_bytes": 33574912,
+    "memory_max_bytes": 671088640,
+    "cpu_usage_nanoseconds": 34181345000,
+    "cpu_quota_per_second_microseconds": 200000,
+    "unexpected_restarts": 0,
+    "world_directory_bytes": 9298297,
+    "study_directory_bytes": 144289
+  },
+  "preserved_active_services": [
+    "ovis-electronic.service",
+    "ovis-electronic-seed-7.service",
+    "ovis-electronic-seed-19.service",
+    "ovis-electronic-large.service",
+    "ovis-electronic-large-b.service",
+    "ovis-electronic-v2-canary.service",
+    "ovis-electronic-v23-canary.service"
+  ],
+  "claims": {
+    "persistent_vm_canary_deployed": true,
+    "checkpoint_restart_recovery_observed": true,
+    "older_worlds_modified": false,
+    "open_ended_evolution_demonstrated": false
+  }
+}

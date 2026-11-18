@@ -1,0 +1,18 @@
+{
+  "pty_program_page": true,
+  "pty_resource_page": true,
+  "keyboard_pause_resume": true,
+  "viewer_detach_keeps_world_running": true,
+  "paused_tick": 11320,
+  "after_detach_tick": 11328,
+  "host": {
+    "rss_mb": 23.0,
+    "cpu_percent": 0.0,
+    "disk_mb": 6.45,
+    "free_mb": 62619,
+    "rss_limit_mb": 256,
+    "disk_limit_mb": 512,
+    "platform": "posix",
+    "sampled_at": 1790609124.4229708
+  }
+}

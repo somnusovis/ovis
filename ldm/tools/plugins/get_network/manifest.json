@@ -1,0 +1,13 @@
+{
+  "tool_id": "network.sockets",
+  "description": "Get network connection status (listen/established sockets) and interfaces",
+  "version": "1.0",
+  "entry": "get_network.py",
+  "permissions": ["query"],
+  "risk_level": "low",
+  "schema": {
+    "type": "object",
+    "properties": {},
+    "required": []
+  }
+}

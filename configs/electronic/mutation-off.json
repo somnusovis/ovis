@@ -1,0 +1,23 @@
+{
+  "seed": 20260928,
+  "founders": 12,
+  "max_population": 192,
+  "memory_words": 4096,
+  "cpu_slots": 1536,
+  "quantum": 8,
+  "zones": 4,
+  "supply_per_zone": 12.0,
+  "bank_capacity": 60.0,
+  "task_reward": 6.0,
+  "instruction_cost": 0.04,
+  "memory_rent": 0.004,
+  "initial_credit": 40.0,
+  "credit_cap": 100.0,
+  "child_credit": 16.0,
+  "divide_cost": 2.0,
+  "mutation_rate": 0.012,
+  "mutation_enabled": false,
+  "min_genome": 4,
+  "max_genome": 48,
+  "season_ticks": 1200
+}

@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "kind": "paired-common-substrate-assay",
+  "interpretation": "Mutation is disabled and each pair uses the same declared substrate and random seed. Differences are repeatable performance evidence in this assay, not a universal fitness score or proof of open-ended evolution.",
+  "source": {
+    "world": "D:\\ovis1\\runs\\electronic\\first-world",
+    "tick": 10768,
+    "checkpoint": "ee456fec6be3238437fb5d16035a73f98e74be89072996947753f9df55be2fae",
+    "population": 129,
+    "count": 44,
+    "share": 0.34108527131782945,
+    "code": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "genotype": "65e68cd435bc",
+    "config": {
+      "bank_capacity": 60.0,
+      "child_credit": 16.0,
+      "cpu_slots": 1536,
+      "credit_cap": 100.0,
+      "divide_cost": 2.0,
+      "founders": 12,
+      "initial_credit": 40.0,
+      "instruction_cost": 0.04,
+      "max_genome": 48,
+      "max_population": 192,
+      "memory_rent": 0.004,
+      "memory_words": 4096,
+      "min_genome": 4,
+      "mutation_enabled": true,
+      "mutation_rate": 0.012,
+      "quantum": 8,
+      "season_ticks": 1200,
+      "seed": 20260928,
+      "supply_per_zone": 12.0,
+      "task_reward": 6.0,
+      "zones": 4
+    },
+    "rules": "electronic-substrate-1"
+  },
+  "ticks": 300,
+  "replicates": 3,
+  "seeds": [
+    92000,
+    92001,
+    92002
+  ],
+  "assay_configs": [
+    {
+      "seed": 92000,
+      "founders": 3,
+      "max_population": 48,
+      "memory_words": 1024,
+      "cpu_slots": 384,
+      "quantum": 8,
+      "zones": 4,
+      "supply_per_zone": 3.0,
+      "bank_capacity": 15.0,
+      "task_reward": 6.0,
+      "instruction_cost": 0.04,
+      "memory_rent": 0.004,
+      "initial_credit": 40.0,
+      "credit_cap": 100.0,
+      "child_credit": 16.0,
+      "divide_cost": 2.0,
+      "mutation_rate": 0.0,
+      "mutation_enabled": false,
+      "min_genome": 4,
+      "max_genome": 48,
+      "season_ticks": 1200
+    },
+    {
+      "seed": 92001,
+      "founders": 3,
+      "max_population": 48,
+      "memory_words": 1024,
+      "cpu_slots": 384,
+      "quantum": 8,
+      "zones": 4,
+      "supply_per_zone": 3.0,
+      "bank_capacity": 15.0,
+      "task_reward": 6.0,
+      "instruction_cost": 0.04,
+      "memory_rent": 0.004,
+      "initial_credit": 40.0,
+      "credit_cap": 100.0,
+      "child_credit": 16.0,
+      "divide_cost": 2.0,
+      "mutation_rate": 0.0,
+      "mutation_enabled": false,
+      "min_genome": 4,
+      "max_genome": 48,
+      "season_ticks": 1200
+    },
+    {
+      "seed": 92002,
+      "founders": 3,
+      "max_population": 48,
+      "memory_words": 1024,
+      "cpu_slots": 384,
+      "quantum": 8,
+      "zones": 4,
+      "supply_per_zone": 3.0,
+      "bank_capacity": 15.0,
+      "task_reward": 6.0,
+      "instruction_cost": 0.04,
+      "memory_rent": 0.004,
+      "initial_credit": 40.0,
+      "credit_cap": 100.0,
+      "child_credit": 16.0,
+      "divide_cost": 2.0,
+      "mutation_rate": 0.0,
+      "mutation_enabled": false,
+      "min_genome": 4,
+      "max_genome": 48,
+      "season_ticks": 1200
+    }
+  ],
+  "candidate": {
+    "genotype": "65e68cd435bc",
+    "code": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "runs": [
+      {
+        "tick": 300,
+        "extinct": false,
+        "alive": 20,
+        "descendants": 27,
+        "services": 4598,
+        "instructions": 49421,
+        "services_per_million_instructions": 93037.372777,
+        "credits": 443.192,
+        "max_generation": 4
+      },
+      {
+        "tick": 300,
+        "extinct": false,
+        "alive": 21,
+        "descendants": 30,
+        "services": 4629,
+        "instructions": 50442,
+        "services_per_million_instructions": 91768.764125,
+        "credits": 394.752,
+        "max_generation": 5
+      },
+      {
+        "tick": 300,
+        "extinct": false,
+        "alive": 24,
+        "descendants": 31,
+        "services": 4621,
+        "instructions": 49930,
+        "services_per_million_instructions": 92549.569397,
+        "credits": 414.336,
+        "max_generation": 4
+      }
+    ]
+  },
+  "engineered_ancestor": {
+    "genotype": "5d35cf23b570",
+    "code": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "runs": [
+      {
+        "tick": 300,
+        "extinct": false,
+        "alive": 23,
+        "descendants": 44,
+        "services": 1466,
+        "instructions": 49553,
+        "services_per_million_instructions": 29584.485299,
+        "credits": 337.848,
+        "max_generation": 5
+      },
+      {
+        "tick": 300,
+        "extinct": false,
+        "alive": 23,
+        "descendants": 48,
+        "services": 1449,
+        "instructions": 49087,
+        "services_per_million_instructions": 29519.017255,
+        "credits": 364.328,
+        "max_generation": 3
+      },
+      {
+        "tick": 300,
+        "extinct": false,
+        "alive": 25,
+        "descendants": 46,
+        "services": 1439,
+        "instructions": 49236,
+        "services_per_million_instructions": 29226.582176,
+        "credits": 343.144,
+        "max_generation": 4
+      }
+    ]
+  },
+  "comparison": {
+    "alive": {
+      "candidate_median": 21,
+      "ancestor_median": 23,
+      "paired_difference_median": -2,
+      "candidate_wins": 0,
+      "ties": 0,
+      "replicates": 3
+    },
+    "descendants": {
+      "candidate_median": 30,
+      "ancestor_median": 46,
+      "paired_difference_median": -17,
+      "candidate_wins": 0,
+      "ties": 0,
+      "replicates": 3
+    },
+    "services_per_million_instructions": {
+      "candidate_median": 92549.569397,
+      "ancestor_median": 29519.017255,
+      "paired_difference_median": 63322.987221,
+      "candidate_wins": 3,
+      "ties": 0,
+      "replicates": 3
+    },
+    "credits": {
+      "candidate_median": 414.336,
+      "ancestor_median": 343.144,
+      "paired_difference_median": 71.19200000000001,
+      "candidate_wins": 3,
+      "ties": 0,
+      "replicates": 3
+    }
+  }
+}

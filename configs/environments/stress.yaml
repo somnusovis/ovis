@@ -1,0 +1,44 @@
+# 压力环境：资源紧 + 预算闸门打开 + Debug Mode。
+#
+# 这个环境是 **2b-B 预算闸门的实验位**：
+# 预算收紧到满池成本的约 1/6，闸门会真正绑住生态（实测存活进程 40 → 9）。
+# 同时它是唯一一个 Debug Mode 环境（慢速 tick + 完整轨迹 + 周期快照），
+# 用来观察单个环境的行为，而不是批量刷 tick。
+env_id: stress
+seed: 3003
+
+population:
+  initial: 2
+
+resources:
+  food_initial: 8
+  food_max: 24
+  # 显式收紧预算：满池成本是 288 / 160（max_processes=32 × 均值 9.0 / 5.0）
+  cpu_budget: 48.0
+  memory_budget: 30.0
+
+processes:
+  initial: 8
+  max: 32
+  enforce_budget: true      # ← 预算真正约束生成
+
+simulation:
+  tick_interval: 0.05       # Debug Mode：慢速，可观察
+  ticks: 0
+  trajectory_every: 1       # 完整轨迹
+  heartbeat_every: 20
+  snapshot_every: 500
+
+logging:
+  events: true
+  population: true
+  metrics: true
+  trajectory: true
+
+pressure:
+  mode: simulated
+
+brain:
+  type: rule
+  learning: false
+  evolution: false

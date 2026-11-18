@@ -1,0 +1,64 @@
+{
+  "tick": 48224,
+  "alive": 131,
+  "max_generation": 128,
+  "runtime": {
+    "pid": 4213,
+    "status": "running",
+    "error": "",
+    "rate": 8.0,
+    "heartbeat": 1790626150.637895,
+    "started_at": 1790609604.3762155,
+    "committed_tick": 48216,
+    "host": {
+      "rss_mb": 26.77,
+      "cpu_percent": 6.0,
+      "disk_mb": 11.78,
+      "free_mb": 62609,
+      "rss_limit_mb": 256,
+      "disk_limit_mb": 512,
+      "platform": "posix",
+      "hostname": "<host-name>",
+      "python": "3.10.12",
+      "sampled_at": 1790626150.6378853
+    },
+    "resumed": true
+  },
+  "evidence": {
+    "size": 2048,
+    "first_tick": 41241,
+    "last_tick": 48224,
+    "changed": 152,
+    "reproducing": 6,
+    "retained": 6,
+    "alive_without_children": 8,
+    "examples": [
+      [
+        13250,
+        13284
+      ],
+      [
+        13214,
+        13263
+      ],
+      [
+        12956,
+        12991
+      ],
+      [
+        12912,
+        12999
+      ],
+      [
+        12118,
+        12247
+      ],
+      [
+        12040,
+        12064
+      ]
+    ]
+  },
+  "viewer_read_render_ms": 2.946,
+  "viewer_rss_mb": 21.62
+}

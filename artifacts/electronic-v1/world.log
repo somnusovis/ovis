@@ -1,0 +1,18 @@
+OVIS persistent electronic world: D:\ovis1\runs\electronic\first-world
+resumed=True; tick=1325; no end time; no network listener
+tick=1549 alive=126 generation=14 types=12 status=running
+tick=1770 alive=119 generation=14 types=11 status=running
+tick=1991 alive=124 generation=15 types=12 status=running
+tick=2213 alive=122 generation=16 types=14 status=running
+tick=2432 alive=123 generation=17 types=14 status=running
+tick=2652 alive=117 generation=18 types=12 status=running
+tick=2869 alive=115 generation=19 types=18 status=running
+tick=3088 alive=120 generation=19 types=17 status=running
+tick=3308 alive=126 generation=22 types=20 status=running
+tick=3529 alive=120 generation=24 types=22 status=running
+tick=3748 alive=125 generation=24 types=22 status=running
+tick=3968 alive=119 generation=25 types=19 status=running
+tick=4188 alive=127 generation=25 types=20 status=running
+tick=4409 alive=123 generation=27 types=22 status=running
+tick=4630 alive=120 generation=28 types=21 status=running
+tick=4680 alive=125 generation=28 types=20 status=paused

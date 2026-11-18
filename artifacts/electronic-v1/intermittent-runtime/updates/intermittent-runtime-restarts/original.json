@@ -1,0 +1,10 @@
+{
+  "service": "ovis-electronic.service",
+  "before_tick": 450605,
+  "after_tick": 450608,
+  "old_pid": 1125,
+  "new_pid": 4849,
+  "expected_fingerprint": "bf3c59228caa7c138ea19c93c27f7b5dd08570ad2b93a444f99f844b5e5d9d27",
+  "actual_fingerprint": "bf3c59228caa7c138ea19c93c27f7b5dd08570ad2b93a444f99f844b5e5d9d27",
+  "exact_continuation_match": true
+}

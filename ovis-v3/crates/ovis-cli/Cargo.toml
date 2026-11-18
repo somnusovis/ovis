@@ -1,0 +1,15 @@
+[package]
+name = "ovis-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ovis-v3"
+path = "src/main.rs"
+
+[dependencies]
+ovis-core = { path = "../ovis-core" }
+ovis-world = { path = "../ovis-world" }
+ovis-runtime = { path = "../ovis-runtime" }
+ovis-store = { path = "../ovis-store" }
+ovis-experiment = { path = "../ovis-experiment" }
