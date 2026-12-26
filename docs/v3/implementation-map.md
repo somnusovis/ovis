@@ -5,7 +5,7 @@
 
 ## 1. 仓库现状
 
-- 工作树 `D:\ovis1` **不是 git 仓库**(无 `.git/`)。因此"未提交改动"保护改用文件哈希清单实现(见 §4)。
+- 工作树 `<workspace>` **不是 git 仓库**(无 `.git/`)。因此"未提交改动"保护改用文件哈希清单实现(见 §4)。
 - 主线为 Python 实现 + SQLite 持久化,终端 TUI,无 Web/HTTP/GUI,与用户运行约束一致。
 - 旧研究线 `life/`(冻结)、`ldm/`、`dataset_generator/`、`bridge/`、`soft_environment/` 保留为历史基线。
 

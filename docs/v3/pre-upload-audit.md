@@ -1,6 +1,6 @@
 # 上传 GitHub 前安全审计(2026-11-18)
 
-范围:D:\ovis1 全库。方法:体积清点 + 密钥/口令模式扫描 + 内网地址/个人路径扫描 + 凭据文件搜寻 + Git 跟踪面规划。
+范围:<workspace> 全库。方法:体积清点 + 密钥/口令模式扫描 + 内网地址/个人路径扫描 + 凭据文件搜寻 + Git 跟踪面规划。
 
 ## 结论
 
@@ -37,7 +37,7 @@ scripts/watch-vm.ps1
 - `digital-organism-plan.md`:`C:\Users\<user>` → `<workspace>`;`pytest-of-<user>` → `pytest-of-<user>` 占位。
 - `.digital-organism-py`:本机 Python 解释器指针(含本机绝对路径),**已 gitignore**。
 - 复核:非私有目录内个人路径残留 = 0。
-- 复审注:历史测试报告(`full-regression*.xml` 等)中残留 `D:\Python\python.exe` 与 `D:\ovis1\...` 形式的路径——本机解释器位置与项目工作区路径,不含用户名/主机名,无身份泄露,保留。
+- 复审注:历史测试报告(`full-regression*.xml` 等)中残留 `python` 与 `<workspace>\...` 形式的路径——本机解释器位置与项目工作区路径,不含用户名/主机名,无身份泄露,保留。
 
 ## 4. 不进版本库的内容(已写入 `.gitignore`)
 
@@ -68,7 +68,7 @@ scripts/watch-vm.ps1
 
 ## 7. 当前仓库状态(本地)
 
-- 已 `git init -b main` 并完成首个提交 `Initial import`(尚未配置 remote、未推送)。
+- 仓库已推送到公开远端 `https://github.com/somnusovis/ovis`(分支 `main`,首个提交 `Initial import`)。
 - 跟踪文件 **712 个**;`.git` 体积(git gc 后实测)**pack 3.24 MiB / `.git` 目录共 3.38 MB**;`.gitignore` 排除约 3.3 GB 本地数据。
 - `git grep` 全历史终查:内网 IP / 主机名(含 VM 主机名,见 §9)/ 用户名 / 私钥模式 **0 命中**。
 
@@ -91,3 +91,16 @@ scripts/watch-vm.ps1
 4. **本地悬空对象清理**:首轮 3 次 amend 使脱敏前的原始文件(含真实 IP/主机名/用户名)以不可达对象形式留在本地 `.git/objects`——`git push` 不会推送它们,但**整目录打包上传会带上**。已执行 `git reflog expire --expire=now --all` + `git gc --prune=now`,并以 `git fsck --unreachable` 复核为 0。
 5. **补充核查(均通过)**:全量 IPv4 枚举(残留仅 127.0.0.1 / 0.0.0.0 / 合成 10.x / 合成 192.168.1.10)、MAC 地址(合成)、JSON `user`/`owner` 字段(数据集合成用户名)、URL 内嵌凭据、JWT、ssh 公钥、内网域名后缀、email、gitlink(嵌套仓库)、`.git/config` 与 `.git/info/exclude`、提交作者身份(`OVIS <ovis@local>`,无个人邮箱)。
 6. **已跟踪二进制归档未脱敏(第三轮,已修复)**:`git grep` 只查文本,第三轮二进制普查发现 3 个已跟踪 `*.tgz` 结果归档泄露三重:tar 头元数据 owner=VM 用户名、内部文件 `/home/<vm-user>/...` 路径、XML `hostname="<host-name>"`。已按 zip 同政策(`.gitignore` + `git rm --cached`)移出跟踪面,归档保留在本地磁盘;归档内各文件的脱敏版均以单文件形式在树中,证据无损失。其余二进制仅 6 个公共 pip wheel,无用户数据。
+
+## 10. 2026-12-26 复审修复记录(已推送)
+
+针对公开仓库复审提出的 6 项,逐项处理:
+
+1. **机制性泄漏修复(主机名/用户名)**:`simulation/host_privacy.py` 新增 `public_hostname()`(返回 `host-<sha256 前12位>` 伪名)与 `redact_sensitive()`;四个 runtime(`electronic/`、`electronic_v2/`、`electronic_v23/`、`electronic_v24/` 的 `measure()`)改用伪名;`scripts/electronic-preflight.py` 主机名改伪名、`executable` 只留文件名;`ldm/training/teacher/llm.py::build_prompt` 对 `task/state/history` 做深度脱敏(hostname→伪名、user→`<user>`、home 路径→`<path>`),并泛化了账号相关的 docstring。`ldm/privacy.py` 为同契约的本地实现。
+2. **`.gitignore` 误伤修复**:`data/`、`runs/`、`data_v2/`、`data_v3_mine/` 改为根锚定 `/data/` 等;补回 `ldm/data/__init__.py`、`exporter.py`、`trajectory.py` 三个源码文件(此前被误忽略,导致 public 仓库 ldm CLI 导入失败)。
+3. **manifest 哈希残留**:`analysis/old_tree_manifest.py` 的 `SOURCE_ROOT_FILES` 移除 `.digital-organism-py`;4 个 `source-sha256-*.json` 删除该键并更新 `file_count`。
+4. **绝对路径**:跟踪面内 `D:\ovis1` → `<workspace>`、`D:\Python\python.exe` → `python`,共 13 个文本文件。
+5. **推送前闸门**:新增 `scripts/privacy-scan.py`(扫描凭据/私钥模式、`C:\Users\<非占位>`、`/home/<非占位>`、`pytest-of-<非占位>`、私有 IP、`DESKTOP-` 主机名及当前机器 hostname/username;合成测试数据有显式 allowlist)与 `.githooks/pre-push`;本地已设 `git config core.hooksPath .githooks`。
+6. **未在本轮处理的低风险项(如实记录)**:① 历史 `artifacts/` 中 Windows/WSL/Ubuntu 内核版本等环境指纹仍在(非身份信息);② `ldm` 采集器本身仍会读取本机 hostname/user 用于本地状态(仅外部 LLM 边界已脱敏);③ 旧 `ldm` 训练注释里的模型名已泛化,其余账号历史不留存。
+
+验证:v3 `cargo test --workspace --offline` 120 项全绿;`ldm/tests/test_llm_teacher.py`、`test_training_teacher.py`、`simulation/tests/test_runtime.py`、`test_electronic_v24.py` 全通过;`scripts/privacy-scan.py` 输出 `privacy scan clean`。

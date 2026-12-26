@@ -15,6 +15,7 @@ import zipfile
 import psutil
 
 from .core import Config, Op, RULE_VERSION
+from ..host_privacy import public_hostname
 from .storage import Store
 
 
@@ -118,7 +119,7 @@ class Runtime:
                      "rss_limit_mb": self.rss_limit_mb,
                      "disk_limit_mb": self.disk_limit_mb,
                      "platform": os.name,
-                     "hostname": platform.node(),
+                     "hostname": public_hostname(),
                      "python": platform.python_version(),
                      "sampled_at": time.time()}
         return self.host

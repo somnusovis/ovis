@@ -38,7 +38,6 @@ SOURCE_ROOT_FILES = [
     "AGENTS.md",
     "README.md",
     "pyproject.toml",
-    ".digital-organism-py",
 ]
 DATA_TREES = ["runs", "data", "data_v2", "data_v3_mine", "artifacts"]
 SKIP_DIRS = {"__pycache__", ".pytest_cache", ".tmp_pytest_cache", ".zcode", ".git"}

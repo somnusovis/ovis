@@ -1,6 +1,6 @@
 # OVIS 共同基质配对复测
 
-来源世界：`D:\ovis1\runs\electronic\first-world`，已提交 T10768。
+来源世界：`<workspace>\runs\electronic\first-world`，已提交 T10768。
 候选为当时主导程序 `65e68cd435bc`：44/129 （34.1%）。
 共 3 对复测，每对运行 300 tick；变异关闭，候选与人工祖先使用相同配置和配对随机种子。
 

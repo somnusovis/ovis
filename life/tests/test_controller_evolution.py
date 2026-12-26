@@ -1,7 +1,7 @@
 """控制器与演化引擎单测:参数往返、结构顺序、确定性、可评估性。
 
 跑法:
-  D:/Python/python.exe -m pytest life/tests/test_controller_evolution.py -q
+  python -m pytest life/tests/test_controller_evolution.py -q
 """
 from __future__ import annotations
 

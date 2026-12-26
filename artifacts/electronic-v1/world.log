@@ -1,4 +1,4 @@
-OVIS persistent electronic world: D:\ovis1\runs\electronic\first-world
+OVIS persistent electronic world: <workspace>\runs\electronic\first-world
 resumed=True; tick=1325; no end time; no network listener
 tick=1549 alive=126 generation=14 types=12 status=running
 tick=1770 alive=119 generation=14 types=11 status=running

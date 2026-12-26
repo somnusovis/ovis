@@ -1,4 +1,5 @@
 """Run on the actual VM before starting an experiment. No installation or mutation."""
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -9,12 +10,19 @@ import sys
 import psutil
 
 
+def _public_hostname():
+    node = platform.node() or ""
+    if not node:
+        return "<host>"
+    return "host-" + hashlib.sha256(node.encode("utf-8")).hexdigest()[:12]
+
+
 def main():
     root = Path(__file__).resolve().parents[1]
     process = psutil.Process()
     report = {
-        "hostname": platform.node(), "platform": platform.platform(),
-        "python": sys.version, "executable": sys.executable,
+        "hostname": _public_hostname(), "platform": platform.platform(),
+        "python": sys.version, "executable": Path(sys.executable).name,
         "cpus": os.cpu_count(), "ram_gib": round(psutil.virtual_memory().total / 2**30, 2),
         "available_ram_gib": round(psutil.virtual_memory().available / 2**30, 2),
         "disk_free_gib": round(shutil.disk_usage(root).free / 2**30, 2),

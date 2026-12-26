@@ -1,8 +1,7 @@
 {
  "created": "2026-10-25T12:11:16",
- "file_count": 373,
+ "file_count": 372,
  "files": {
-  ".digital-organism-py": "349df3d390b66bb751af64b61d45c71812960e4889d416587a54121e0b059d81",
   "AGENTS.md": "6b74bbc63d0a717c2436d025934b31f8cc4318454f9b4d8025ee59c9c276373b",
   "README.md": "530b16227e133838fc6baad7fdf3d8a0aff7c8f1b4199b9185303aef96b30ee3",
   "bridge/__init__.py": "9fbd5ee58c07c182d2beccc477af4af319f2168a2805048c10c275673c46d78e",
@@ -376,5 +375,6 @@
   "soft_environment/tests/test_measured.py": "7315e5154a0c61f074e890b9ff9fadb0481b3ac65e7f95591db5388a58cdfd38",
   "soft_environment/tests/test_ruling5.py": "8b06acce34b5df1a232a2425bbda646946550f97a026f9a14fe620e3c352874c"
  },
+ "note": "local interpreter pointer (.digital-organism-py) removed from manifest",
  "python": "3.13.7"
 }

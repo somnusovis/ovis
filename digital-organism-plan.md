@@ -5381,7 +5381,7 @@ python D:/tmp/probe_move_r4.py         # Step 4/5：参数扫描 + 双向验收
 python -m pytest bridge/tests/test_needs.py -q
 ```
 
-⚠️ 本环境跑这些探针必须用系统 Python（`D:/Python/python.exe`）——
+⚠️ 本环境跑这些探针必须用系统 Python（`python`）——
 托管 `3.13.12` 没有 `pydantic`，任何 `import bridge` 的脚本都起不来。
 
 ### 下一步（按用户既定顺序）
@@ -5473,9 +5473,9 @@ stress=DEFAULT_ORGANISM_RISK_START,          # 原来是 round(st.pressure.envir
 ### 复现
 
 ```bash
-D:/Python/python.exe -m pytest -q --junitxml="D:/tmp/junit_full.xml"
-D:/Python/python.exe -m simulation.cli verify --ticks 1000 --population 0
-D:/Python/python.exe D:/tmp/probe_move_r4.py     # 修复前后 report.json sha256 应相同
+python -m pytest -q --junitxml="D:/tmp/junit_full.xml"
+python -m simulation.cli verify --ticks 1000 --population 0
+python D:/tmp/probe_move_r4.py     # 修复前后 report.json sha256 应相同
 ```
 
 ### 下一步

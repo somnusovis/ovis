@@ -114,7 +114,7 @@ v2.4 在每次基础结构变异时：
 在 Windows PowerShell 中：
 
 ```powershell
-cd D:\ovis1
+cd <workspace>
 $env:PYTHONUTF8='1'
 $env:PYTHONIOENCODING='utf-8'
 python -B scripts/electronic-v24-preflight.py

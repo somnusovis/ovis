@@ -15,8 +15,7 @@
 - `openai`:POST `{base}/chat/completions`,头 `Authorization: Bearer`,
   响应 `choices[0].message.content`。
 
-实测(2026-09-20):StepFun 的 `/v1/chat/completions` 对该账号返回 **402 quota_exceeded**,
-但 `/step_plan/v1/messages`(Anthropic 协议)**可用**,只是限流很紧(频繁 429)——
+端点能力因供应商/套餐而异:部分端点会返回 402 quota_exceeded 或频繁 429,
 因此本实现内置**调用间隔节流 + 429 指数退避**。
 
 凭证(不写进仓库):
@@ -27,6 +26,8 @@
 """
 
 from __future__ import annotations
+
+from ldm.privacy import redact_sensitive
 
 import hashlib
 import json
@@ -150,10 +151,12 @@ class LLMTeacher(Teacher):
             for t in tools
         ]
         payload = {
-            "task": context.get("task") or {},
-            "state": context.get("state") or {},
+            # Anything sent to a third-party model is sanitised: host/user
+            # identifiers become pseudonyms and home paths are masked.
+            "task": redact_sensitive(context.get("task") or {}),
+            "state": redact_sensitive(context.get("state") or {}),
             "available_tools": expanded,
-            "history": context.get("history") or [],
+            "history": redact_sensitive(context.get("history") or []),
         }
         return json.dumps(payload, ensure_ascii=True, separators=(",", ":"))
 

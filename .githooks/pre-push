@@ -1,0 +1,3 @@
+#!/bin/sh
+# Reject a push that would publish host/user/credential strings.
+python scripts/privacy-scan.py || { echo "privacy-scan failed; fix first"; exit 1; }

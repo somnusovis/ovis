@@ -1,7 +1,7 @@
 """生命层单测:确定性、维度、死因、重启替死、姿态循环。
 
 跑法:
-  D:/Python/python.exe -m pytest life/tests/test_life.py -q
+  python -m pytest life/tests/test_life.py -q
 """
 from __future__ import annotations
 

@@ -13,10 +13,10 @@ __pycache__/
 .tmp-v2-longrun-*/
 
 # ---- World databases and runtime worlds (large, machine-local) ----
-runs/
-data/
-data_v2/
-data_v3_mine/
+/runs/
+/data/
+/data_v2/
+/data_v3_mine/
 *.sqlite3
 *.sqlite3-wal
 *.sqlite3-shm

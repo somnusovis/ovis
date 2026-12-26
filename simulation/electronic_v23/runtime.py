@@ -17,6 +17,7 @@ import psutil
 
 from . import RULE_VERSION, SCHEMA_VERSION, STORE_FORMAT
 from .core import Config
+from ..host_privacy import public_hostname
 from .storage import StoreV2
 
 
@@ -157,7 +158,7 @@ class RuntimeV2:
             "rss_limit_mb": self.rss_limit_mb,
             "disk_limit_mb": self.disk_limit_mb,
             "platform": os.name,
-            "hostname": platform.node(),
+            "hostname": public_hostname(),
             "python": platform.python_version(),
             "sampled_at": time.time(),
         }

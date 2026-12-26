@@ -1,3 +1,3 @@
 Electronic life observatory: http://127.0.0.1:8765
-World: D:\ovis1\runs\electronic\first-world; tick=1; resumed=False
+World: <workspace>\runs\electronic\first-world; tick=1; resumed=False
 Persistent service. Ctrl+C saves and stops; restart the same command to resume.

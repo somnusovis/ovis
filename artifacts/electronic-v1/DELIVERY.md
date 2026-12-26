@@ -7,7 +7,7 @@
 原始终端快照：`vm-latest-world.txt`、`vm-latest-resources.txt`。这些是时点证据，不代表已完成长期稳定性验证。
 
 ```powershell
-# 在 D:\ovis1 中运行；SSH 使用交互密码提示，不保存密码
+# 在 <workspace> 中运行；SSH 使用交互密码提示，不保存密码
 .\scripts\watch-vm.ps1
 ```
 

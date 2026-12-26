@@ -43,7 +43,7 @@ read_pointer() {
   [[ -f "${f}" ]] || return 1
   # 取第一个非空、非注释行。
   # **不要用 xargs 裁剪** —— xargs 会做反斜杠转义处理，
-  # 把 Windows 路径 `D:\Python\python.exe` 变成 `D:Pythonpython.exe`（实测踩过）。
+  # 把 Windows 路径 `python` 变成 `D:Pythonpython.exe`（实测踩过）。
   local line
   line="$(grep -vE '^[[:space:]]*(#|$)' "${f}" | head -n1 | tr -d '\r')"
   # 用参数展开裁掉首尾空白（不碰任何字符）
