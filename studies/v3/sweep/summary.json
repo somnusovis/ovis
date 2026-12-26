@@ -1,0 +1,77 @@
+{
+ "note": "Grid: lr in {0.1,0.2,0.4,0.8} x gain in {1.2,2.0,3.0}, snn group, seeds 101,103,107, 1500 ticks. uniform reference: train_tail_brier 0.6667, net -16.1 (10-seed archive).",
+ "rows": [
+  {
+   "config": "lr0.8-g1.2",
+   "train_tail_brier": 0.6911681944386231,
+   "unseen_brier": 0.6891611323477796,
+   "net_energy": -13.133191426595053
+  },
+  {
+   "config": "lr0.4-g1.2",
+   "train_tail_brier": 0.6987889556374364,
+   "unseen_brier": 0.6977499798508612,
+   "net_energy": -12.866522471110025
+  },
+  {
+   "config": "lr0.2-g1.2",
+   "train_tail_brier": 0.7059699524099408,
+   "unseen_brier": 0.7000692948793032,
+   "net_energy": -12.666515350341797
+  },
+  {
+   "config": "lr0.8-g2.0",
+   "train_tail_brier": 0.7078343607705312,
+   "unseen_brier": 0.7073361625922114,
+   "net_energy": -12.599846839904785
+  },
+  {
+   "config": "lr0.1-g1.2",
+   "train_tail_brier": 0.7080076158413856,
+   "unseen_brier": 0.6996418260111225,
+   "net_energy": -11.933176676432291
+  },
+  {
+   "config": "lr0.4-g2.0",
+   "train_tail_brier": 0.7241908527145119,
+   "unseen_brier": 0.7189444115122315,
+   "net_energy": -13.399859110514322
+  },
+  {
+   "config": "lr0.8-g3.0",
+   "train_tail_brier": 0.7315306982164248,
+   "unseen_brier": 0.7319053044055598,
+   "net_energy": -13.199862480163574
+  },
+  {
+   "config": "lr0.2-g2.0",
+   "train_tail_brier": 0.7346295032547389,
+   "unseen_brier": 0.7239859469599756,
+   "net_energy": -12.866525014241537
+  },
+  {
+   "config": "lr0.1-g2.0",
+   "train_tail_brier": 0.7377954830909618,
+   "unseen_brier": 0.7226006160397774,
+   "net_energy": -12.066514650980631
+  },
+  {
+   "config": "lr0.4-g3.0",
+   "train_tail_brier": 0.7544227781811464,
+   "unseen_brier": 0.7478589240980386,
+   "net_energy": -13.19985580444336
+  },
+  {
+   "config": "lr0.2-g3.0",
+   "train_tail_brier": 0.7729864138788201,
+   "unseen_brier": 0.7561959452939228,
+   "net_energy": -12.066516240437826
+  },
+  {
+   "config": "lr0.1-g3.0",
+   "train_tail_brier": 0.7747611566253205,
+   "unseen_brier": 0.751982571419575,
+   "net_energy": -12.599859873453775
+  }
+ ]
+}
